@@ -1,0 +1,140 @@
+{
+  "schema": "atlas-atmosphere-schematic/v1",
+  "generatedAt": "2026-12-10",
+  "disclaimer": "Esquema educativo cualitativo. Las bandas no están a escala, no son superficies medidas y sus fronteras no se usan como datos del modelo interior. Solo la Tierra incluye rangos aproximados de referencia; en los demás cuerpos la ausencia de una frontera numérica publicada se conserva como desconocida.",
+  "bodies": {
+    "sun": {
+      "label": "Atmósfera solar",
+      "summary": "La atmósfera solar se estudia por la radiación que emite; la corona es mucho más caliente que la superficie visible.",
+      "layers": [
+        { "name": "Fotosfera", "color": "#f3b45c", "icon": "sun", "rangeKm": null, "description": "Superficie visible, granular y moteada; aquí se forman las manchas solares.", "example": "Es la luz blanca que llega a la Tierra en unos 8 minutos." },
+        { "name": "Cromosfera", "color": "#e8755f", "icon": "star", "rangeKm": null, "description": "Capa rojiza dominada por hidrógeno; se observa durante los eclipses.", "example": "Las protuberancias y llamaradas asoman por encima de la fotosfera." },
+        { "name": "Corona", "color": "#cfe6f2", "icon": "aurora", "rangeKm": null, "description": "Gas muy tenue y muy caliente que se extiende millones de kilómetros.", "example": "El viento solar nace aquí y modela la heliosfera." }
+      ]
+    },
+    "mercury": {
+      "label": "Exosfera de Mercurio",
+      "summary": "No tiene una atmósfera densa: sus átomos escapan y son repuestos por el viento solar y los impactos.",
+      "layers": [
+        { "name": "Exosfera", "color": "#c9b8a3", "icon": "satellite", "rangeKm": null, "description": "Envoltura extremadamente tenue de sodio, oxígeno, hidrógeno y helio.", "example": "Los átomos se liberan del suelo y vuelven a caer o escapan al espacio." }
+      ]
+    },
+    "venus": {
+      "label": "Atmósfera de Venus",
+      "summary": "Muy densa y caliente: las nubes de ácido sulfúrico y el efecto invernadero dominan el clima.",
+      "layers": [
+        { "name": "Troposfera", "color": "#d9b87a", "icon": "cloud", "rangeKm": null, "description": "Nubes de ácido sulfúrico, vientos rápidos y presión enorme al nivel del suelo.", "example": "Las nubes giran alrededor del planeta en solo unos días." },
+        { "name": "Mesosfera", "color": "#c79b67", "icon": "haze", "rangeKm": null, "description": "Zona intermedia con niebla y fuerte circulación atmosférica.", "example": "Aquí se producen los contrastes que vemos en luz ultravioleta." },
+        { "name": "Termosfera", "color": "#a77e58", "icon": "aurora", "rangeKm": null, "description": "Gas muy tenue y caliente por la radiación solar.", "example": "Las auroras de Venus se observan en longitudes de onda específicas." },
+        { "name": "Exosfera", "color": "#8b7a6b", "icon": "satellite", "rangeKm": null, "description": "Borde exterior donde los átomos pueden escapar.", "example": "El viento solar arrastra parte de esta envoltura." }
+      ]
+    },
+    "earth": {
+      "label": "Atmósfera terrestre",
+      "summary": "Cinco regiones definidas por cómo cambia la temperatura con la altura. Los rangos son aproximados y variables con la latitud y la estación.",
+      "layers": [
+        { "name": "Troposfera", "color": "#6fa8c9", "icon": "cloud", "rangeKm": [0, 12], "description": "Aquí ocurre el tiempo: nubes, lluvia, viento y tormentas.", "example": "Los aviones comerciales vuelan en su parte alta para evitar turbulencias." },
+        { "name": "Estratosfera", "color": "#76b6d2", "icon": "shield", "rangeKm": [12, 50], "description": "Contiene la capa de ozono, que absorbe gran parte de la radiación ultravioleta.", "example": "Sin ozono, la vida en la superficie estaría mucho más expuesta al Sol." },
+        { "name": "Mesosfera", "color": "#5f93b5", "icon": "meteor", "rangeKm": [50, 85], "description": "Capa fría donde la mayoría de los meteoros se queman.", "example": "Las estrellas fugaces que ves de noche ocurren aquí." },
+        { "name": "Termosfera", "color": "#5b7fa3", "icon": "aurora", "rangeKm": [85, 600], "description": "Gas muy tenue; la temperatura sube y se forman auroras.", "example": "La Estación Espacial Internacional orbita dentro de esta capa." },
+        { "name": "Exosfera", "color": "#4a5f78", "icon": "satellite", "rangeKm": [600, null], "description": "Límite difuso con el espacio; las partículas más ligeras escapan.", "example": "Muchos satélites geoestacionarios trabajan aquí." }
+      ]
+    },
+    "mars": {
+      "label": "Atmósfera de Marte",
+      "summary": "Muy tenue, fría y con grandes tormentas de polvo; no puede retener el calor como la Tierra.",
+      "layers": [
+        { "name": "Atmósfera inferior", "color": "#c58c6a", "icon": "wind", "rangeKm": null, "description": "Polvo en suspensión, nubes de hielo de agua y vientos estacionales.", "example": "Las tormentas de polvo pueden cubrir todo el planeta durante semanas." },
+        { "name": "Atmósfera superior", "color": "#9d7f78", "icon": "aurora", "rangeKm": null, "description": "Gas ionizado que interactúa con el viento solar.", "example": "Marte pierde átomos al espacio, sobre todo de hidrógeno y oxígeno." },
+        { "name": "Exosfera", "color": "#6f6f7f", "icon": "satellite", "rangeKm": null, "description": "Borde exterior donde las partículas escapan.", "example": "Los rovers y orbitadores miden esta fuga para reconstruir su clima pasado." }
+      ]
+    },
+    "jupiter": {
+      "label": "Atmósfera de Júpiter",
+      "summary": "Gigante gaseoso sin superficie sólida: bandas de nubes, tormentas y una termosfera caliente por la interacción magnética.",
+      "layers": [
+        { "name": "Troposfera", "color": "#d8b48e", "icon": "cloud", "rangeKm": null, "description": "Bandas de nubes de amoníaco y agua; aquí vive la Gran Mancha Roja.", "example": "Los colores claros y oscuros son corrientes que suben y bajan." },
+        { "name": "Estratosfera", "color": "#b99c7e", "icon": "haze", "rangeKm": null, "description": "Niebla de hidrocarburos y compuestos de azufre.", "example": "La atmósfera superior se calienta por la aurora y las ondas de la tormenta." },
+        { "name": "Termosfera", "color": "#8f7d6d", "icon": "aurora", "rangeKm": null, "description": "Gas muy tenue con temperaturas altas y auroras gigantes.", "example": "Las auroras de Júpiter son cientos de veces más energéticas que las terrestres." },
+        { "name": "Exosfera", "color": "#6d6470", "icon": "satellite", "rangeKm": null, "description": "Límite con la magnetosfera y el plasma circumplanetario.", "example": "La luna Ío alimenta un toro de plasma alrededor de Júpiter." }
+      ]
+    },
+    "saturn": {
+      "label": "Atmósfera de Saturno",
+      "summary": "Bandas más suaves que las de Júpiter, con vientos muy rápidos y una gran corriente en chorro ecuatorial.",
+      "layers": [
+        { "name": "Troposfera", "color": "#dcc89a", "icon": "cloud", "rangeKm": null, "description": "Nubes de amoníaco, brumas y tormentas blancas ocasionales.", "example": "El hexágono polar es una corriente en chorro estable en el polo norte." },
+        { "name": "Estratosfera", "color": "#bda97e", "icon": "haze", "rangeKm": null, "description": "Bruma de hidrocarburos que absorbe luz ultravioleta.", "example": "La bruma da a Saturno su tono pálido y uniforme." },
+        { "name": "Termosfera", "color": "#94836b", "icon": "aurora", "rangeKm": null, "description": "Gas tenue y caliente con auroras cerca de los polos.", "example": "Cassini observó auroras y calentamiento en la atmósfera alta." },
+        { "name": "Exosfera", "color": "#6f6760", "icon": "satellite", "rangeKm": null, "description": "Borde exterior que interactúa con los anillos y las lunas.", "example": "El agua de Encélado termina en la atmósfera y los anillos." }
+      ]
+    },
+    "uranus": {
+      "label": "Atmósfera de Urano",
+      "summary": "Atmósfera fría y tranquila, con metano que le da color azul verdoso y auroras mal conocidas.",
+      "layers": [
+        { "name": "Troposfera", "color": "#8fd0cf", "icon": "cloud", "rangeKm": null, "description": "Metano y nubes de hielo; vientos lentos comparados con Neptuno.", "example": "El metano absorbe el rojo y deja pasar el azul verdoso." },
+        { "name": "Estratosfera", "color": "#79b8bd", "icon": "haze", "rangeKm": null, "description": "Bruma de hidrocarburos y compuestos orgánicos.", "example": "La inclinación extrema del eje cambia las estaciones durante décadas." },
+        { "name": "Termosfera", "color": "#628f9c", "icon": "aurora", "rangeKm": null, "description": "Gas tenue con temperaturas sorprendentemente altas.", "example": "Las auroras de Urano se detectaron con telescopios en infrarrojo." },
+        { "name": "Exosfera", "color": "#526d7c", "icon": "satellite", "rangeKm": null, "description": "Borde exterior hacia la magnetosfera inclinada.", "example": "Su campo magnético está desplazado y muy inclinado respecto al eje." }
+      ]
+    },
+    "neptune": {
+      "label": "Atmósfera de Neptuno",
+      "summary": "La atmósfera más ventosa del Sistema Solar, con metano, brumas y tormentas oscuras.",
+      "layers": [
+        { "name": "Troposfera", "color": "#5f8fdc", "icon": "wind", "rangeKm": null, "description": "Vientos supersónicos y nubes de metano; aparecen manchas oscuras.", "example": "Los vientos pueden superar los 2.000 km/h." },
+        { "name": "Estratosfera", "color": "#4f7bbd", "icon": "haze", "rangeKm": null, "description": "Bruma de hidrocarburos y metano.", "example": "La bruma hace que Neptuno se vea azul intenso desde lejos." },
+        { "name": "Termosfera", "color": "#3f6397", "icon": "aurora", "rangeKm": null, "description": "Gas tenue y caliente, con auroras cerca de los polos.", "example": "JWST detectó auroras y actividad atmosférica en 2023–2025." },
+        { "name": "Exosfera", "color": "#334a6e", "icon": "satellite", "rangeKm": null, "description": "Límite con la magnetosfera y el medio interplanetario.", "example": "Tritón interactúa con esta región y pierde material al espacio." }
+      ]
+    },
+    "moon": {
+      "label": "Exosfera de la Luna",
+      "summary": "Prácticamente no hay atmósfera: una envoltura de átomos extremadamente tenue.",
+      "layers": [
+        { "name": "Exosfera", "color": "#b9b8b2", "icon": "satellite", "rangeKm": null, "description": "Átomos de helio, neón, sodio y potasio; colisiones casi inexistentes.", "example": "Sin aire, el cielo lunar es negro incluso de día." }
+      ]
+    },
+    "io": {
+      "label": "Exosfera de Ío",
+      "summary": "El vulcanismo de Ío alimenta una envoltura tenue de azufre y oxígeno.",
+      "layers": [
+        { "name": "Exosfera", "color": "#d6c36a", "icon": "volcano", "rangeKm": null, "description": "Gas expulsado por los volcanes y arrancado por la magnetosfera de Júpiter.", "example": "Ío alimenta el toro de plasma que brilla alrededor de Júpiter." }
+      ]
+    },
+    "ganymede": {
+      "label": "Exosfera de Ganímedes",
+      "summary": "Envoltura tenue de oxígeno, producto de la interacción del hielo con la radiación.",
+      "layers": [
+        { "name": "Exosfera", "color": "#aebfc6", "icon": "satellite", "rangeKm": null, "description": "Oxígeno molecular muy tenue; Ganímedes tiene su propio campo magnético.", "example": "Es la única luna conocida con magnetosfera propia." }
+      ]
+    },
+    "callisto": {
+      "label": "Exosfera de Calisto",
+      "summary": "Superficie antigua y atmósfera casi inexistente, con dióxido de carbono tenue.",
+      "layers": [
+        { "name": "Exosfera", "color": "#9b9388", "icon": "satellite", "rangeKm": null, "description": "Moléculas de CO₂ y oxígeno liberadas por la radiación.", "example": "Sus cráteres conservan un registro muy antiguo de impactos." }
+      ]
+    },
+    "titan": {
+      "label": "Atmósfera de Titán",
+      "summary": "La única luna con atmósfera densa: nitrógeno, metano y una neblina naranja que oculta la superficie.",
+      "layers": [
+        { "name": "Troposfera", "color": "#d9a45f", "icon": "cloud", "rangeKm": null, "description": "Nubes y lluvia de metano; ríos y lagos en la superficie.", "example": "Titán tiene un ciclo del metano parecido al ciclo del agua terrestre." },
+        { "name": "Estratosfera", "color": "#c08a52", "icon": "haze", "rangeKm": null, "description": "Neblina orgánica que da el color naranja.", "example": "La luz ultravioleta fabrica moléculas complejas en esta capa." },
+        { "name": "Mesosfera", "color": "#a37549", "icon": "haze", "rangeKm": null, "description": "Zona intermedia con aerosoles y circulación lenta.", "example": "La misión Dragonfly estudiará la química de esta región." },
+        { "name": "Termosfera", "color": "#82603f", "icon": "aurora", "rangeKm": null, "description": "Gas tenue calentado por la interacción con Saturno.", "example": "Titán pierde hidrógeno y moléculas orgánicas al espacio." },
+        { "name": "Exosfera", "color": "#5f4b39", "icon": "satellite", "rangeKm": null, "description": "Borde exterior hacia la magnetosfera de Saturno.", "example": "Su atmósfera se extiende más allá de su superficie visible." }
+      ]
+    },
+    "triton": {
+      "label": "Atmósfera de Tritón",
+      "summary": "Atmósfera tenue de nitrógeno, con geiseres y una superficie helada que cambia con las estaciones.",
+      "layers": [
+        { "name": "Atmósfera inferior", "color": "#b9c7d4", "icon": "ice", "rangeKm": null, "description": "Nitrógeno y metano cerca de la superficie helada.", "example": "Los geiseres expulsan material oscuro que cae en penachos." },
+        { "name": "Exosfera", "color": "#7e8fa3", "icon": "satellite", "rangeKm": null, "description": "Borde exterior donde las moléculas escapan.", "example": "Tritón orbita en sentido retrógrado, probablemente capturado." }
+      ]
+    }
+  }
+}

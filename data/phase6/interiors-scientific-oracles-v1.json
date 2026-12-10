@@ -1,0 +1,4788 @@
+{
+  "schema": "atlas-interiors-scientific-oracles-v1",
+  "method": "Transcripción manual independiente de snapshots. Este script no importa ni lee src/interiors-data.json y no llama a interiorModel().",
+  "checks": [
+    {
+      "id": "oracle-0001",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0002",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": 0.25,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0003",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 173925,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0004",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0005",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "render",
+      "expected": true,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0006",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "densityKgM3",
+      "expected": 162200,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0007",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "pressurePa",
+      "expected": 24770000000000000,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0008",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0009",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": 0.7,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0010",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 486989.99999999994,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0011",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0012",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0013",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": 695700,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0014",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0015",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 695700,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0016",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0017",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0018",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "sun-nssdc",
+      "locator": "Bulk parameters; Model values at center of Sun; Solar Atmosphere (presiones, temperaturas y espesores)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0019",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "sun-nssdc",
+      "locator": "Bulk parameters; Model values at center of Sun; Solar Atmosphere (presiones, temperaturas y espesores)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0020",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "resolvedOuterRadiusKm",
+      "expected": null,
+      "sourceId": "sun-nssdc",
+      "locator": "Bulk parameters; Model values at center of Sun; Solar Atmosphere (presiones, temperaturas y espesores)",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0021",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "sun-nssdc",
+      "locator": "Bulk parameters; Model values at center of Sun; Solar Atmosphere (presiones, temperaturas y espesores)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0022",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "render",
+      "expected": false,
+      "sourceId": "sun-nssdc",
+      "locator": "Bulk parameters; Model values at center of Sun; Solar Atmosphere (presiones, temperaturas y espesores)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0023",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "sun-nssdc",
+      "locator": "Bulk parameters; Model values at center of Sun; Solar Atmosphere (presiones, temperaturas y espesores)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0024",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "sun-nssdc",
+      "locator": "Bulk parameters; Model values at center of Sun; Solar Atmosphere (presiones, temperaturas y espesores)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0025",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "resolvedOuterRadiusKm",
+      "expected": null,
+      "sourceId": "sun-nssdc",
+      "locator": "Bulk parameters; Model values at center of Sun; Solar Atmosphere (presiones, temperaturas y espesores)",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0026",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "sun-nssdc",
+      "locator": "Bulk parameters; Model values at center of Sun; Solar Atmosphere (presiones, temperaturas y espesores)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0027",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "render",
+      "expected": false,
+      "sourceId": "sun-nssdc",
+      "locator": "Bulk parameters; Model values at center of Sun; Solar Atmosphere (presiones, temperaturas y espesores)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0028",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 5,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "sun-msfc-corona",
+      "locator": "The Emission Line Corona: gases a más de 1.000.000 °C; morfología variable",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0029",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 5,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "sun-msfc-corona",
+      "locator": "The Emission Line Corona: gases a más de 1.000.000 °C; morfología variable",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0030",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 5,
+      "field": "resolvedOuterRadiusKm",
+      "expected": null,
+      "sourceId": "sun-msfc-corona",
+      "locator": "The Emission Line Corona: gases a más de 1.000.000 °C; morfología variable",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0031",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 5,
+      "field": "provenance",
+      "expected": "lower-bound",
+      "sourceId": "sun-msfc-corona",
+      "locator": "The Emission Line Corona: gases a más de 1.000.000 °C; morfología variable",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0032",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 5,
+      "field": "render",
+      "expected": false,
+      "sourceId": "sun-msfc-corona",
+      "locator": "The Emission Line Corona: gases a más de 1.000.000 °C; morfología variable",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0033",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": 595.5,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0034",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0035",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 595.5,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0036",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "range-endpoint",
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0037",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "render",
+      "expected": false,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0038",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 1389.5,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0039",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0040",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1389.5,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0041",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "range-endpoint",
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0042",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "render",
+      "expected": false,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0043",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": 1985,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0044",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0045",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1985,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0046",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0047",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0048",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusKm",
+      "expected": 2439.7,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0049",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0050",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 2439.7,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0051",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0052",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "render",
+      "expected": true,
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0053",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0054",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0055",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": null,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0056",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0057",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 0,
+      "field": "render",
+      "expected": false,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0058",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 3147.1,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0059",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0060",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 3147.1,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0061",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0062",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0063",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": 6051.8,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0064",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0065",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 6051.8,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0066",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0067",
+      "bodyId": "venus",
+      "solutionId": "earth-like-3147",
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0068",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": 2000,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0069",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0070",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 2000,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0071",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "lower-bound",
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0072",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 0,
+      "field": "render",
+      "expected": false,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0073",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 4000,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0074",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0075",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 4000,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0076",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0077",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0078",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": 6051.8,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0079",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0080",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 6051.8,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0081",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0082",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0093",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": 1830,
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0094",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0095",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1830,
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0096",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0097",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 0,
+      "field": "render",
+      "expected": true,
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0098",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 3389.5,
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0099",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0100",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 3389.5,
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0101",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0102",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0103",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": 1650,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0104",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0105",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1650,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0106",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0107",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 0,
+      "field": "render",
+      "expected": true,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0108",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 0,
+      "field": "densityKgM3",
+      "expected": 6470,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0109",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 1780,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0110",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0111",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1780,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0112",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0113",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0114",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": 3389.5,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0115",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0116",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 3389.5,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0117",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0118",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0119",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": 1675,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0120",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0121",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1675,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0122",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0123",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 0,
+      "field": "render",
+      "expected": true,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0124",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 0,
+      "field": "densityKgM3",
+      "expected": 6650,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0125",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 1825,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0126",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0127",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1825,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0128",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "derived",
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0129",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0130",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 1,
+      "field": "densityKgM3",
+      "expected": 4050,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0131",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": 3389.5,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0132",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0133",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 3389.5,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0134",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0135",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0136",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0137",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": 0.41,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0138",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 29311.719999999998,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0139",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0140",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "render",
+      "expected": true,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0141",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "pressurePa",
+      "expected": 2054000000000,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0142",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0143",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": 0.63,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0144",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 45039.96,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0145",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0146",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0147",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "pressurePa",
+      "expected": 784000000000,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0148",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0149",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": 0.72,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0150",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 51474.24,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0151",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0152",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0153",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "pressurePa",
+      "expected": 443200000000,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0154",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0155",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusFraction",
+      "expected": 0.83,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0156",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 59338.36,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0157",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0158",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "render",
+      "expected": true,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0159",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "pressurePa",
+      "expected": 93100000000,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0160",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0161",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "outerRadiusFraction",
+      "expected": 1,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0162",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 71492,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0163",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0164",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "render",
+      "expected": true,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0165",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "pressurePa",
+      "expected": 100000,
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0166",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0167",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": 0.59,
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0168",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 35558.119999999995,
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0169",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0170",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "render",
+      "expected": true,
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0171",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0172",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": 1,
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0173",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 60268,
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0174",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0175",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0176",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "pressurePa",
+      "expected": 100000,
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0177",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0178",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0179",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0180",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0181",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "render",
+      "expected": false,
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0182",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "pressurePa",
+      "expected": 799000000000,
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0183",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0184",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": 0.1471,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0185",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 3759.7289,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0186",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0187",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0188",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "pressurePa",
+      "expected": 609000000000,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0189",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0190",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": 0.4897,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0191",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 12516.2423,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0192",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0193",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0194",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "pressurePa",
+      "expected": 222000000000,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0195",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0196",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusFraction",
+      "expected": 0.8156,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0197",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 20845.9204,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0198",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0199",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0200",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "pressurePa",
+      "expected": 6700000000,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0201",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0202",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "outerRadiusFraction",
+      "expected": 1,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0203",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 25559,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0204",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0205",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0206",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "pressurePa",
+      "expected": 100000,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0207",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0208",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0209",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0210",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0211",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "render",
+      "expected": false,
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0212",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "pressurePa",
+      "expected": 1341000000000,
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0213",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0214",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": 0.2159,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0215",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 5346.9794,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0216",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0217",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0218",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "pressurePa",
+      "expected": 838000000000,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0219",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0220",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": 0.5232,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0221",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 12957.5712,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0222",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0223",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0224",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "pressurePa",
+      "expected": 266000000000,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0225",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0226",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusFraction",
+      "expected": 0.8858,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0227",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 21937.7228,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0228",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0229",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0230",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "pressurePa",
+      "expected": 3600000000,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0231",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0232",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "outerRadiusFraction",
+      "expected": 1,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0233",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 24766,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0234",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0235",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0236",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "pressurePa",
+      "expected": 100000,
+      "sourceId": "ice-giants-militzer-2024",
+      "locator": "Table 1 y §Predictions from Interior Models: cuatro capas y radios r1/r2/r3; radios ecuatoriales 25559/24766 km",
+      "tolerance": {
+        "absolute": 1,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0237",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": 240,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0238",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0239",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 240,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0240",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0241",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "render",
+      "expected": true,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0242",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "densityKgM3",
+      "expected": 8000,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0243",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 330,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0244",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0245",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 330,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0246",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0247",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0248",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "densityKgM3",
+      "expected": 5100,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0249",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": 480,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0250",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0251",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 480,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0252",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0253",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0254",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusKm",
+      "expected": 1737.4,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0255",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0256",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1737.4,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0257",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0258",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "render",
+      "expected": true,
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0259",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0260",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": 0.37,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0261",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 673.992,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0262",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "range-endpoint",
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0263",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "render",
+      "expected": false,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0264",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0265",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": 0.52,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0266",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 947.232,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0267",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "range-endpoint",
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0268",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "render",
+      "expected": false,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0269",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": null,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0270",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": 0.5,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0271",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 910.8,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0272",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0273",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0274",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusKm",
+      "expected": 1821.6,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0275",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0276",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1821.6,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0277",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0278",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "render",
+      "expected": true,
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0279",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": 650,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0280",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0281",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 650,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0282",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "range-endpoint",
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0283",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 0,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0284",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 1731.2,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0285",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0286",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1731.2,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0287",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "derived",
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0288",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0289",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": 2631.2,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0290",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0291",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 2631.2,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0292",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0293",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0294",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": 900,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0295",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0296",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 900,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0297",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "range-endpoint",
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0298",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 0,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0299",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 1731.2,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0300",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0301",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1731.2,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0302",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "derived",
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0303",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0304",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": 2631.2,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0305",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0306",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 2631.2,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0307",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0308",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0309",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": 600,
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0310",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0311",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 600,
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0312",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "upper-bound",
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0313",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "render",
+      "expected": false,
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0314",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 2410.3,
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0315",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0316",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 2410.3,
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0317",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0318",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0319",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": 2026,
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0320",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0321",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 2026,
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0322",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0323",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "render",
+      "expected": true,
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0324",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 2404,
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0325",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0326",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 2404,
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0327",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "derived",
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0328",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0329",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": 2575,
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0330",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0331",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 2575,
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0332",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0333",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0334",
+      "bodyId": "triton",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": 950,
+      "sourceId": "triton-gaeman-2012",
+      "locator": "§3 Model formulations y Table 1: núcleo 950 km; océano NH3–H2O + hielo H2O, espesor combinado 403 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0335",
+      "bodyId": "triton",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "triton-gaeman-2012",
+      "locator": "§3 Model formulations y Table 1: núcleo 950 km; océano NH3–H2O + hielo H2O, espesor combinado 403 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0336",
+      "bodyId": "triton",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 950,
+      "sourceId": "triton-gaeman-2012",
+      "locator": "§3 Model formulations y Table 1: núcleo 950 km; océano NH3–H2O + hielo H2O, espesor combinado 403 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0337",
+      "bodyId": "triton",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "triton-gaeman-2012",
+      "locator": "§3 Model formulations y Table 1: núcleo 950 km; océano NH3–H2O + hielo H2O, espesor combinado 403 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0338",
+      "bodyId": "triton",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "render",
+      "expected": true,
+      "sourceId": "triton-gaeman-2012",
+      "locator": "§3 Model formulations y Table 1: núcleo 950 km; océano NH3–H2O + hielo H2O, espesor combinado 403 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0339",
+      "bodyId": "triton",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 1353,
+      "sourceId": "triton-gaeman-2012",
+      "locator": "§3 Model formulations y Table 1: núcleo 950 km; océano NH3–H2O + hielo H2O, espesor combinado 403 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0340",
+      "bodyId": "triton",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "triton-gaeman-2012",
+      "locator": "§3 Model formulations y Table 1: núcleo 950 km; océano NH3–H2O + hielo H2O, espesor combinado 403 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0341",
+      "bodyId": "triton",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1353,
+      "sourceId": "triton-gaeman-2012",
+      "locator": "§3 Model formulations y Table 1: núcleo 950 km; océano NH3–H2O + hielo H2O, espesor combinado 403 km",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-0342",
+      "bodyId": "triton",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "approximate",
+      "sourceId": "triton-gaeman-2012",
+      "locator": "§3 Model formulations y Table 1: núcleo 950 km; océano NH3–H2O + hielo H2O, espesor combinado 403 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0343",
+      "bodyId": "triton",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "triton-gaeman-2012",
+      "locator": "§3 Model formulations y Table 1: núcleo 950 km; océano NH3–H2O + hielo H2O, espesor combinado 403 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0344",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "state",
+      "expected": "Plasma en fusión nuclear",
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0345",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "temperature",
+      "expected": "1.571×10⁷ K en el centro (NSSDCA)",
+      "sourceId": "sun-nssdc",
+      "locator": "Bulk parameters; Model values at center of Sun; Solar Atmosphere (presiones, temperaturas y espesores)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0346",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "density",
+      "expected": "20 → 0.2 g/cm³ de la base al techo",
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0347",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "temperature",
+      "expected": "7.000.000 → 2.000.000 °C de la base al techo",
+      "sourceId": "sun-msfc-interior",
+      "locator": "The Core; The Radiative Zone; The Convection Zone (fracciones, densidades y temperaturas)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0348",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "temperature",
+      "expected": "4400 K arriba; 6600 K abajo; temperatura efectiva 5772 K",
+      "sourceId": "sun-nssdc",
+      "locator": "Bulk parameters; Model values at center of Sun; Solar Atmosphere (presiones, temperaturas y espesores)",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0349",
+      "bodyId": "sun",
+      "solutionId": null,
+      "layerIndex": 5,
+      "field": "temperature",
+      "expected": ">1.000.000 °C",
+      "sourceId": "sun-msfc-corona",
+      "locator": "The Emission Line Corona: gases a más de 1.000.000 °C; morfología variable",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0350",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "formula",
+      "expected": "0.3 × 1985 km",
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0351",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "formula",
+      "expected": "0.7 × 1985 km",
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0352",
+      "bodyId": "mercury",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "uncertainty",
+      "expected": "Frontera externa 1985±39 km (1σ); la frontera interna queda en rango y no se renderiza",
+      "sourceId": "mercury-genova-2019",
+      "locator": "§3 Interior Modeling Results y Fig. 3B–C: roc=1985±39 km y razón ric/roc",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0353",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 0,
+      "field": "state",
+      "expected": "Núcleo interno permitido por el escenario enriquecido",
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0354",
+      "bodyId": "venus",
+      "solutionId": "light-enriched-4000",
+      "layerIndex": 1,
+      "field": "uncertainty",
+      "expected": "Radio exterior aproximado de escenario; contiene el registro interno >2000 km sin separarlo geométricamente",
+      "sourceId": "venus-oneill-2021",
+      "locator": "Abstract; Fig. 1 y §resultados: escenarios 3147.1±16.8 km y núcleos ligeros ~4000/>2000 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0359",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 0,
+      "field": "density",
+      "expected": "5.7–6.3 g/cm³ de densidad media del núcleo",
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0360",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 0,
+      "field": "pressure",
+      "expected": "18–19 GPa en la CMB",
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0361",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 0,
+      "field": "pressurePa",
+      "expected": null,
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0362",
+      "bodyId": "mars",
+      "solutionId": "stahler-1830",
+      "layerIndex": 0,
+      "field": "temperature",
+      "expected": "≈1900–2000 K en la CMB",
+      "sourceId": "mars-stahler-2021",
+      "locator": "Abstract y resultados: núcleo 1830±40 km, densidad 5.7–6.3 g/cm³, CMB 18–19 GPa y ~1900–2000 K",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0363",
+      "bodyId": "mars",
+      "solutionId": "samuel-1650-bml",
+      "layerIndex": 1,
+      "field": "formula",
+      "expected": "Rl publicado; Rl−Rc=130 km nominales, no una medición independiente",
+      "sourceId": "mars-samuel-2023",
+      "locator": "Abstract; Fig. 1–2 y resultados: Rc=1650±20 km, Rl=1780±20 km, densidad 6470±60 kg/m³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0364",
+      "bodyId": "mars",
+      "solutionId": "khan-1675-lsl",
+      "layerIndex": 1,
+      "field": "formula",
+      "expected": "1675 km + 150 km",
+      "sourceId": "mars-khan-2023",
+      "locator": "Abstract y Fig. 2–3: núcleo 1675±30 km, LSL 150±15 km, densidades 6.65±0.1 y 4.05±0.05 g/cm³",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0365",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "composition",
+      "expected": "Z≈0.183; H/He y elementos pesados",
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0366",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "uncertainty",
+      "expected": "Frontera 0.41±0.03 RJ (aproximadamente 80% del ensemble)",
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0367",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "uncertainty",
+      "expected": "Frontera 0.63±0.01 RJ (aproximadamente 80% del ensemble)",
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0368",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "composition",
+      "expected": "Z≈0.0156; Y1=0.2332; H/He molecular",
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0369",
+      "bodyId": "jupiter",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "temperature",
+      "expected": "166.1 K a 1 bar",
+      "sourceId": "jupiter-militzer-2022",
+      "locator": "Table 2; Fig. 2 y Fig. 6; §2.3: radios, presiones, Z1/Z2 e incertidumbres del modelo A",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0370",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "pressure",
+      "expected": "El gradiente ocupa aproximadamente 1–10 Mbar; no es una isobara de frontera",
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0371",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "pressurePa",
+      "expected": null,
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0372",
+      "bodyId": "saturn",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "uncertainty",
+      "expected": "Frontera 0.59±0.01 RS (media y desviación estándar); presión exterior no publicada como valor único",
+      "sourceId": "saturn-mankovich-2021",
+      "locator": "Resultados y Fig. 2: rout=0.59±0.01 R; Methods: equatorial radius 60268 km; gradiente P≈1–10 Mbar",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0373",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "pressure",
+      "expected": "≈799 GPa en el centro; no es presión de una frontera",
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0374",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "pressure",
+      "expected": "≈1341 GPa en el centro; no es presión de una frontera",
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0375",
+      "bodyId": "uranus",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "temperature",
+      "expected": "76 K",
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0376",
+      "bodyId": "neptune",
+      "solutionId": null,
+      "layerIndex": 4,
+      "field": "temperature",
+      "expected": "72 K",
+      "sourceId": "ice-giants-militzer-2024-fig05",
+      "locator": "Fig. 5B–C: presiones y temperaturas de interfaz y presión central de Urano/Neptuno",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0377",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "state",
+      "expected": "Manto profundo parcialmente fundido",
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0378",
+      "bodyId": "moon",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "uncertainty",
+      "expected": "Frontera exterior ≈480 km (PMB); no se agrupa con el núcleo externo",
+      "sourceId": "moon-weber-2011",
+      "locator": "Resultados y Fig. 3: ICB≈240±10 km, CMB≈330±20 km y PMB≈480 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0379",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "state",
+      "expected": "Estado no determinado; probablemente líquido por el manto caliente",
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0380",
+      "bodyId": "io",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "uncertainty",
+      "expected": "Caso didáctico aproximado 0.5 R dentro del rango 0.37–0.52 R; no radio exacto",
+      "sourceId": "io-moore-2007",
+      "locator": "§5.7–5.9 y Summary: núcleo 0.37–0.52 R, estado probablemente líquido y manto parcialmente fundido",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0381",
+      "bodyId": "ganymede",
+      "solutionId": "core-650",
+      "layerIndex": 1,
+      "field": "composition",
+      "expected": "Olivino como aproximación dominante",
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0382",
+      "bodyId": "ganymede",
+      "solutionId": "core-900",
+      "layerIndex": 1,
+      "field": "formula",
+      "expected": "2631.2 − 900 km",
+      "sourceId": "ganymede-schubert-2004",
+      "locator": "§13.6 y Fig. 13.5: núcleo 650–900 km, manto de olivino y corteza de hielo ≈900 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0383",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "formula",
+      "expected": "≈0.25 × 2410.3 km ≈ 600 km",
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0384",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "uncertainty",
+      "expected": "Cota aproximada derivada de ≈25% de 2410.3 km; no frontera confirmada",
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0385",
+      "bodyId": "callisto",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "state",
+      "expected": "Mezcla hielo-roca/metal con diferenciación parcial",
+      "sourceId": "callisto-anderson-2001",
+      "locator": "Resultados y §3: cuerpo parcialmente diferenciado; núcleo rocoso >25% R considerado improbable; R=2410.3±1.5 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0386",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "state",
+      "expected": "Hielo HP próximo a fusión; posibles bolsas de fundido, sin océano global",
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0387",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "formula",
+      "expected": "2026 + 378 km",
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0388",
+      "bodyId": "titan",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "uncertainty",
+      "expected": "Espesor publicado 170±17 km (2σ); radio total 2575 km. Los redondeos publicados no se fuerzan a una aritmética exacta",
+      "sourceId": "titan-petricca-2025",
+      "locator": "Resultados: núcleo 2026±147 km, hielo HP 378±151 km, Ih 170±17 km; Methods: R=2575 km y ausencia de océano global",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0389",
+      "bodyId": "triton",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "composition",
+      "expected": "NH3-H2O y hielo H2O",
+      "sourceId": "triton-gaeman-2012",
+      "locator": "§3 Model formulations y Table 1: núcleo 950 km; océano NH3–H2O + hielo H2O, espesor combinado 403 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-0390",
+      "bodyId": "triton",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "uncertainty",
+      "expected": "Espesor combinado ≈403 km; no se separa océano/corteza con una frontera única",
+      "sourceId": "triton-gaeman-2012",
+      "locator": "§3 Model formulations y Table 1: núcleo 950 km; océano NH3–H2O + hielo H2O, espesor combinado 403 km",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-001",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusKm",
+      "expected": 1221.5,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-earth-prem-002",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-003",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 1221.5,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-earth-prem-004",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-005",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "render",
+      "expected": true,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-006",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "state",
+      "expected": "Sólido",
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-007",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "composition",
+      "expected": "Fe-Ni; densidad central 13,09 g/cm³ (PREM)",
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-008",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "pressurePa",
+      "expected": 329000000000,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-earth-prem-009",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 0,
+      "field": "densityKgM3",
+      "expected": 13088.5,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-earth-prem-010",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusKm",
+      "expected": 3480,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-earth-prem-011",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-012",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 3480,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-earth-prem-013",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-014",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "render",
+      "expected": true,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-015",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "state",
+      "expected": "Líquido",
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-016",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "composition",
+      "expected": "Fe-Ni con elementos ligeros; densidad 9,9–12,2 g/cm³ (PREM)",
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-017",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 1,
+      "field": "pressurePa",
+      "expected": 135800000000,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-earth-prem-018",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusKm",
+      "expected": 6346.6,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-earth-prem-019",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-020",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 6346.6,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-earth-prem-021",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-022",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "render",
+      "expected": true,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-023",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "state",
+      "expected": "Sólido silicatado; zonas reológicas distintas no separadas aquí",
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-024",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "composition",
+      "expected": "Silicatos; densidad 3,38–5,57 g/cm³ (PREM)",
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-025",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 2,
+      "field": "pressurePa",
+      "expected": 600000000,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-earth-prem-026",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusKm",
+      "expected": 6371,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-earth-prem-027",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "outerRadiusFraction",
+      "expected": null,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-028",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "resolvedOuterRadiusKm",
+      "expected": 6371,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": {
+        "absolute": 1e-9,
+        "relative": 0
+      }
+    },
+    {
+      "id": "oracle-earth-prem-029",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "provenance",
+      "expected": "published",
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-030",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "render",
+      "expected": true,
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-031",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "state",
+      "expected": "Sólido; corteza oceánica y continental agrupadas",
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    },
+    {
+      "id": "oracle-earth-prem-032",
+      "bodyId": "earth",
+      "solutionId": null,
+      "layerIndex": 3,
+      "field": "composition",
+      "expected": "Silicatos; densidad 2,6–2,9 g/cm³ (PREM)",
+      "sourceId": "earth-prem-1981",
+      "locator": "Table I: inner core 0–1221.5 km; outer core 1221.5–3480 km; mantle 3480–6346.6 km; crust 6346.6–6371 km; density/pressure profiles in the same table",
+      "tolerance": null
+    }
+  ],
+  "realMobileValidated": false,
+  "physicalMemoryCertified": false,
+  "atlas100": false
+}

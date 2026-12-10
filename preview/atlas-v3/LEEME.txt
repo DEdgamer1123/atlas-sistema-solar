@@ -1,0 +1,73 @@
+ATLAS DEL SISTEMA SOLAR — VISTA PREVIA LOCAL
+============================================
+
+Esta carpeta contiene una vista previa de la aplicación modular con las
+correcciones del 2026-12-10. NO es una publicación oficial y NO declara
+100/100: Makemake sigue bloqueado por falta de un perfil radial admisible.
+
+CÓMO ABRIRLA
+------------
+Opción 1 (la más simple):
+  Haz doble clic en `index.html`.
+  Se abrirá en tu navegador. Recomendado: Chrome o Edge actualizados.
+  No necesitas Internet: los paquetes están enlazados localmente.
+
+Opción 2 (si el navegador bloquea Workers o scripts locales):
+  Abre una terminal en esta carpeta y ejecuta:
+      python -m http.server 8765
+  Luego abre:
+      http://localhost:8765/
+
+QUÉ PUEDES REVISAR
+-------------------
+- 21 cuerpos en la escena: 17 SPK + Ceres, Haumea, Makemake y Eris por SBDB.
+- Malla gravitatoria: activa el interruptor «Malla gravitatoria».
+  Verás una sola superficie de 480 divisiones con los 35 pozos y borde
+  radial suavizado. La malla se oculta al enfocar un cuerpo para no
+  dibujarse sobre su disco; vuelve con «Vista del sistema».
+- Heliosfera: activa el interruptor «Heliosfera». Es una burbuja
+  esquemática con ~30.000 polígonos, viento solar y rayos cósmicos
+  animados. Al activarla se encuadra completa; si enfocas un cuerpo se
+  oculta y «Ver heliosfera completa» la vuelve a encuadrar. La cáscara
+  exterior es la heliopausa y la interior el choque de terminación.
+  Modula la radiación; no es un escudo total ni una superficie medida.
+- Capas: selecciona un cuerpo y pulsa «Capas». La Tierra usa cuatro capas
+  composicionales PREM: núcleo interno, núcleo externo, manto y corteza.
+  El corte es un plano frontal que muestra la tapa completa de cada capa;
+  la superficie exterior texturizada queda detrás. A 0 % se ve el corte
+  limpio y a 100 % las capas se separan lado a lado con la cámara
+  recentrada. Toca una etiqueta, una capa o la leyenda para abrir su ficha
+  corta.
+- Capas externas: en la pestaña «Capas» hay una ilustración por cuerpo con
+  las capas del cielo (troposfera, estratosfera, mesosfera, termosfera,
+  exosfera, etc.), ejemplos y notas. Son bandas cualitativas, no fronteras
+  medidas; solo la Tierra lleva rangos aproximados de referencia.
+- Contexto galáctico: selecciona «Contexto galáctico · Gaia DR3».
+  El reloj galáctico responde a play/pausa, dirección y velocidad; es un
+  time-lapse de presentación, no la fecha TDB. La órbita 3D tiene
+  oscilación vertical W=7,25 km/s, z×20 de presentación, y un orrery
+  etiquetado «SISTEMA SOLAR».
+- Fórmulas: la pestaña «Órbita» usa MathML nativo; no es texto plano.
+- Cámara: al enfocar se ocultan catálogo, órbitas y etiquetas ajenas; el
+  Sol sigue protegido contra penetración.
+
+NOTA SOBRE LA TIERRA «TRANSPARENTE»
+-----------------------------------
+El disco azulado que aparecía sobre la Tierra era la malla gravitatoria
+dibujada por delante del planeta, no la superficie terrestre. Además, el
+shader propio de la Tierra no escribía la profundidad logarítmica, así que
+los planetas lejanos podían dibujarse a través del disco. Ahora el shader
+escribe profundidad correctamente, la malla y la heliosfera se ocultan al
+enfocar un cuerpo y la Tierra es opaca tanto en escala didáctica como real.
+Con «Vista del sistema» vuelven las capas globales.
+
+CAPTURAS
+--------
+La subcarpeta `screenshots` contiene capturas de la malla, las capas, la
+heliosfera y la QA en varios ángulos y escalas.
+
+NOTA SOBRE LA CARPETA `packages`
+--------------------------------
+`packages` es un enlace directo (junction) a los paquetes congelados de
+`research/phase2b-modular/packages`. Si mueves esta carpeta de sitio, el
+enlace dejará de funcionar; vuelve a crearlo o copia los paquetes.

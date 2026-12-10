@@ -1,0 +1,3588 @@
+{
+  "schema": "atlas-modular-browser/v2",
+  "generatedAt": "2026-12-01T18:50:54.618Z",
+  "originalHTML": {
+    "sha256Before": "168fcab1d1addef1373e4901611f66a0129460de281af5402171d71b3b060c31",
+    "sha256After": "168fcab1d1addef1373e4901611f66a0129460de281af5402171d71b3b060c31",
+    "unchanged": true
+  },
+  "applicationSHA256": "0ab881b50c19ede0b2697cdb388babc78c451200d75c39c77ca0698e8735e3e6",
+  "positionWorkerSHA256": "aa2f08ac8738c1f3af9ce247f0f94482df3fdc8278842f66b32964d3832e1f99",
+  "realMobileValidated": false,
+  "physicalMemoryCertified": false,
+  "results": [
+    {
+      "type": "modular",
+      "profile": "desktop",
+      "run": 1,
+      "readyMs": 27884.0283,
+      "qa": {
+        "phase2": {
+          "total": 6,
+          "superadas": 6,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "La integración conserva exactamente 17 cuerpos Nivel A",
+              "pass": true
+            },
+            {
+              "name": "Snapshot y referencias Horizons disponibles sin red",
+              "pass": true,
+              "details": {
+                "total": 48,
+                "passed": 48,
+                "failed": 0,
+                "maxEpochPositionAU": 2.6822079065754134e-8,
+                "maxEpochVelocityAUDay": 1.907195542100419e-9,
+                "maxPlus30PositionDeltaAU": 0.00044104671427692944,
+                "maxEpochPositionKM": 4.012525915983863
+              }
+            },
+            {
+              "name": "48 registros reales SBDB × dos fechas en navegador, sin NaN",
+              "pass": true,
+              "details": {
+                "failures": [],
+                "maxEpochPositionAU": 2.6822079065754134e-8,
+                "maxEpochVelocityAUDay": 1.907195542100419e-9
+              }
+            },
+            {
+              "name": "Ramas elíptica, parabólica e hiperbólica representadas con datos reales",
+              "pass": true,
+              "details": [
+                "elliptic",
+                "hyperbolic",
+                "parabolic"
+              ]
+            },
+            {
+              "name": "Equinoccio desconocido/no soportado produce error explícito",
+              "pass": true
+            },
+            {
+              "name": "Umbrales Horizons de época sin relajación en navegador",
+              "pass": true,
+              "details": {
+                "epochPositionAU": 0.000001,
+                "epochVelocityAUDay": 1e-8,
+                "finiteAtEpochPlus30Days": true
+              }
+            }
+          ]
+        },
+        "phase1": {
+          "total": 7,
+          "superadas": 7,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "68 orientaciones PCK en escena coinciden con la matriz completa",
+              "pass": true,
+              "details": {
+                "maxMatrixError": 5.551115123125783e-16,
+                "failures": []
+              }
+            },
+            {
+              "name": "22 texturas activas tienen rol y cobertura auditados",
+              "pass": true,
+              "details": 22
+            },
+            {
+              "name": "Albedos sin grandes fondos negros conectados al borde",
+              "pass": true
+            },
+            {
+              "name": "Plutón activo es PIA11707 a 4096×2048",
+              "pass": true
+            },
+            {
+              "name": "Tritón declara hemisferio norte no observado y máscara",
+              "pass": true
+            },
+            {
+              "name": "Fuente visible corregida: pluto",
+              "pass": true,
+              "details": {
+                "required": "PIA11707",
+                "forbidden": "PIA19956"
+              }
+            },
+            {
+              "name": "Fuente visible corregida: triton",
+              "pass": true,
+              "details": {
+                "required": "hemisferio norte",
+                "forbidden": "zonas oscuras"
+              }
+            }
+          ]
+        },
+        "functional": {
+          "total": 27,
+          "superadas": 27,
+          "fallidas": 0,
+          "failures": [],
+          "results": [
+            {
+              "name": "17 cuerpos y un canvas WebGL",
+              "pass": true
+            },
+            {
+              "name": "Estado inicial finito",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Avance inverso Kepler",
+              "pass": true,
+              "details": {
+                "antes": 2451545,
+                "despues": 2451392.9098999994
+              }
+            },
+            {
+              "name": "Kepler inverso sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Límite superior Kepler 2050",
+              "pass": true,
+              "details": {
+                "jd": 2470172.4993055556,
+                "esperado": 2470172.4993055556,
+                "fecha": "2050-12-31"
+              }
+            },
+            {
+              "name": "Límite superior Kepler sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Límite inferior Kepler 1800",
+              "pass": true,
+              "details": {
+                "jd": 2378497.5,
+                "esperado": 2378497.5,
+                "fecha": "1800-01-02"
+              }
+            },
+            {
+              "name": "Límite inferior Kepler sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "N-cuerpos inicializa Sol + 9 cuerpos",
+              "pass": true,
+              "details": {
+                "estados": 10
+              }
+            },
+            {
+              "name": "N-cuerpos avanza e integra",
+              "pass": true,
+              "details": {
+                "dias": 0.4166000015102327,
+                "deltaAU": 0.0072884731042946954
+              }
+            },
+            {
+              "name": "N-cuerpos directo sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "N-cuerpos avance inverso",
+              "pass": true,
+              "details": {
+                "antes": 2451545.4166000015,
+                "despues": 2451544.9998999997
+              }
+            },
+            {
+              "name": "N-cuerpos inverso sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Límite superior N-cuerpos",
+              "pass": true,
+              "details": {
+                "jd": 2470172.4993055556,
+                "esperado": 2470172.4993055556
+              }
+            },
+            {
+              "name": "N-cuerpos integra el paso parcial hasta 2050",
+              "pass": true,
+              "details": {
+                "deltaAU": 0.0017485925831345667
+              }
+            },
+            {
+              "name": "Límite superior N-cuerpos sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Límite inferior N-cuerpos",
+              "pass": true,
+              "details": {
+                "jd": 2378497.5,
+                "esperado": 2378497.5
+              }
+            },
+            {
+              "name": "N-cuerpos integra el paso parcial hasta 1800",
+              "pass": true,
+              "details": {
+                "deltaAU": 0.0017494997148977183
+              }
+            },
+            {
+              "name": "Límite inferior N-cuerpos sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Cobertura mínima explícita 1800-01-02",
+              "pass": true,
+              "details": {
+                "minJD": 2378497.5,
+                "cobertura": 2378497.5,
+                "minInput": "1800-01-02"
+              }
+            },
+            {
+              "name": "Escala real: 17 radios volumétricos a la misma escala",
+              "pass": true,
+              "details": {
+                "errores": []
+              }
+            },
+            {
+              "name": "Escala real: posición heliocéntrica 1 UA = 20 unidades",
+              "pass": true,
+              "details": {
+                "razon": 19.999999999999996
+              }
+            },
+            {
+              "name": "Escala real sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Escala real: enfoque finito en los 17 objetos",
+              "pass": true,
+              "details": {
+                "errores": []
+              }
+            },
+            {
+              "name": "17 fichas completas en Resumen/Física/Órbita/Fuentes",
+              "pass": true,
+              "details": {
+                "errores": []
+              }
+            },
+            {
+              "name": "Las 17 fichas tienen fuentes HTTPS visibles",
+              "pass": true,
+              "details": {
+                "fuentes": [
+                  {
+                    "id": "sun",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "mercury",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "venus",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "earth",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "mars",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "jupiter",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "saturn",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "uranus",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "neptune",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "pluto",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "moon",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "io",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "europa",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "ganymede",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "callisto",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "titan",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "triton",
+                    "fuentes": 5
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Estado finito tras todas las interacciones",
+              "pass": true,
+              "details": []
+            }
+          ]
+        },
+        "ephemeris": {
+          "total": 12,
+          "superadas": 12,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "SPK es el modelo predeterminado",
+              "pass": true
+            },
+            {
+              "name": "Activo SPK cubre 17 objetos y siete kernels",
+              "pass": true,
+              "details": {
+                "planetas": 9,
+                "lunas": 7,
+                "kernels": [
+                  "de440.bsp",
+                  "mar099.bsp",
+                  "jup365.bsp",
+                  "sat441.bsp",
+                  "ura184_part-3.bsp",
+                  "nep098_part-1.bsp",
+                  "plu060.bsp"
+                ]
+              }
+            },
+            {
+              "name": "Informe Horizons incrustado",
+              "pass": true,
+              "details": {
+                "muestras": 80,
+                "maxKM": 0.01856619369832404
+              }
+            },
+            {
+              "name": "La cobertura incluye el final real de 2050",
+              "pass": true,
+              "details": {
+                "finAsset": 2470172.5,
+                "finInterfaz": 2470172.4993055556
+              }
+            },
+            {
+              "name": "Estados SPK y órbitas finitas en las fechas cubiertas",
+              "pass": true,
+              "details": {
+                "fechas": 5,
+                "evaluaciones": 85,
+                "errores": []
+              }
+            },
+            {
+              "name": "Selector manual de fecha TDB sin ReferenceError",
+              "pass": true,
+              "details": {
+                "jd": 2451910.5
+              }
+            },
+            {
+              "name": "Ahora convierte UTC a TDB",
+              "pass": true,
+              "details": {
+                "jd": 2461376.280243532,
+                "aproximacionUTC": 2461376.279442882
+              }
+            },
+            {
+              "name": "68 vistas de fichas SPK y fuentes con validación",
+              "pass": true,
+              "details": {
+                "errores": []
+              }
+            },
+            {
+              "name": "Encuadres completos en fechas extremas y dos escalas",
+              "pass": true,
+              "details": {
+                "errores": [],
+                "total": 0
+              }
+            },
+            {
+              "name": "Malla SPK global finita",
+              "pass": true
+            },
+            {
+              "name": "Malla local de Plutón atraviesa su plano",
+              "pass": true,
+              "details": {
+                "y": 21.412199020385742,
+                "plano": 22.351818626854545
+              }
+            },
+            {
+              "name": "Sin recursos de red durante la ejecución SPK",
+              "pass": true,
+              "details": {
+                "recursos": 0
+              }
+            }
+          ]
+        }
+      },
+      "modular": {
+        "sohoCandidates": 1465,
+        "plutoStatus": "unique",
+        "numeric301Candidates": 2,
+        "residentCatalogBytes": 285494477,
+        "loadedSPKBytes": 339500622,
+        "naturalRows": 461,
+        "smallRows": 537,
+        "showerRows": 1079,
+        "showerSolutions": 2199,
+        "showerLinks": 1952,
+        "releasedBlocks": true
+      },
+      "performance": {
+        "frames": 120,
+        "fps": 59.72823652399383,
+        "meanFrameMs": 16.74249999995033,
+        "p95FrameMs": 17,
+        "maxFrameMs": 17.19999999999709,
+        "over500ms": 0
+      },
+      "readyMemory": {
+        "process": {
+          "privateBytes": 1894551552,
+          "workingSetBytes": 2159312896,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 126,
+          "Nodes": 1351,
+          "JSHeapUsedSize": 10188144,
+          "JSHeapTotalSize": 14008320
+        }
+      },
+      "loadedMemory": {
+        "process": {
+          "privateBytes": 1813831680,
+          "workingSetBytes": 2084171776,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 105,
+          "Nodes": 1175,
+          "JSHeapUsedSize": 22780824,
+          "JSHeapTotalSize": 27402240
+        }
+      },
+      "maxObservedProcess": {
+        "privateBytes": 2371035136,
+        "workingSetBytes": 2562551808,
+        "processCount": 7
+      },
+      "observed": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "network": [],
+        "requestFailures": [],
+        "fileRequests": [
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/atlas-light.html",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/manifest.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/modular-runtime.iife.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/position-worker.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-001/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-003/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-004/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-005/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-006/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-007/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-008/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-009/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-010/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-199/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-299/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-301/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-399/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-504/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-504/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-599/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-599/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-606/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-606/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-799/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-799/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-899/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-899/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-999/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-999/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-009.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-010.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-011.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-012.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-013.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-014.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-015.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-016.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-017.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-018.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-019.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-020.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-021.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-022.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-023.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-024.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-025.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-026.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-027.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-028.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-029.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-030.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-000/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-001/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-003/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-004/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-005/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-006/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-007/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-008/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-009/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-010/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-011/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-012/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-013/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-014/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-015/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-016/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-017/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-018/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-019/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-020/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-021/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-022/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-023/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-024/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-025/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-026/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-027/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-028/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-029/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-030/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-031/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-000/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-031/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/natural-satellites/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/small-body-satellites/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/iau-mdc-showers/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/iau-mdc-showers/chunk-001.js"
+        ]
+      },
+      "screenshot": "C:\\Users\\Pc\\Downloads\\sistema solar\\.build\\research\\phase2b-modular\\desktop-1440x900.png",
+      "realDevice": false,
+      "realMobileValidated": false,
+      "physicalMemoryCertified": false,
+      "deviceClass": "desktop-Chrome"
+    },
+    {
+      "type": "monolith",
+      "profile": "desktop",
+      "run": 1,
+      "readyMs": 19933.701600000008,
+      "memory": {
+        "process": {
+          "privateBytes": 1151610880,
+          "workingSetBytes": 1414893568,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 86,
+          "Nodes": 1034,
+          "JSHeapUsedSize": 5985336,
+          "JSHeapTotalSize": 7987200
+        }
+      },
+      "maxObservedProcess": {
+        "privateBytes": 1874423808,
+        "workingSetBytes": 2132160512,
+        "processCount": 7
+      },
+      "performance": {
+        "frames": 120,
+        "fps": 59.93706608079379,
+        "meanFrameMs": 16.684166666616996,
+        "p95FrameMs": 17,
+        "maxFrameMs": 18.299999999999272,
+        "over500ms": 0
+      },
+      "observed": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "network": [],
+        "requestFailures": [],
+        "fileRequests": [
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/sistema_solar.html"
+        ]
+      },
+      "realDevice": false,
+      "realMobileValidated": false,
+      "physicalMemoryCertified": false
+    },
+    {
+      "type": "modular",
+      "profile": "mobile",
+      "run": 1,
+      "readyMs": 31543.49650000001,
+      "qa": {
+        "phase2": {
+          "total": 6,
+          "superadas": 6,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "La integración conserva exactamente 17 cuerpos Nivel A",
+              "pass": true
+            },
+            {
+              "name": "Snapshot y referencias Horizons disponibles sin red",
+              "pass": true,
+              "details": {
+                "total": 48,
+                "passed": 48,
+                "failed": 0,
+                "maxEpochPositionAU": 2.6822079065754134e-8,
+                "maxEpochVelocityAUDay": 1.907195542100419e-9,
+                "maxPlus30PositionDeltaAU": 0.00044104671427692944,
+                "maxEpochPositionKM": 4.012525915983863
+              }
+            },
+            {
+              "name": "48 registros reales SBDB × dos fechas en navegador, sin NaN",
+              "pass": true,
+              "details": {
+                "failures": [],
+                "maxEpochPositionAU": 2.6822079065754134e-8,
+                "maxEpochVelocityAUDay": 1.907195542100419e-9
+              }
+            },
+            {
+              "name": "Ramas elíptica, parabólica e hiperbólica representadas con datos reales",
+              "pass": true,
+              "details": [
+                "elliptic",
+                "hyperbolic",
+                "parabolic"
+              ]
+            },
+            {
+              "name": "Equinoccio desconocido/no soportado produce error explícito",
+              "pass": true
+            },
+            {
+              "name": "Umbrales Horizons de época sin relajación en navegador",
+              "pass": true,
+              "details": {
+                "epochPositionAU": 0.000001,
+                "epochVelocityAUDay": 1e-8,
+                "finiteAtEpochPlus30Days": true
+              }
+            }
+          ]
+        },
+        "phase1": {
+          "total": 7,
+          "superadas": 7,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "68 orientaciones PCK en escena coinciden con la matriz completa",
+              "pass": true,
+              "details": {
+                "maxMatrixError": 5.551115123125783e-16,
+                "failures": []
+              }
+            },
+            {
+              "name": "22 texturas activas tienen rol y cobertura auditados",
+              "pass": true,
+              "details": 22
+            },
+            {
+              "name": "Albedos sin grandes fondos negros conectados al borde",
+              "pass": true
+            },
+            {
+              "name": "Plutón activo es PIA11707 a 4096×2048",
+              "pass": true
+            },
+            {
+              "name": "Tritón declara hemisferio norte no observado y máscara",
+              "pass": true
+            },
+            {
+              "name": "Fuente visible corregida: pluto",
+              "pass": true,
+              "details": {
+                "required": "PIA11707",
+                "forbidden": "PIA19956"
+              }
+            },
+            {
+              "name": "Fuente visible corregida: triton",
+              "pass": true,
+              "details": {
+                "required": "hemisferio norte",
+                "forbidden": "zonas oscuras"
+              }
+            }
+          ]
+        },
+        "mobile": {
+          "total": 15,
+          "superadas": 15,
+          "fallidas": 0,
+          "failures": [],
+          "results": [
+            {
+              "name": "Viewport móvil 390 × 844",
+              "pass": true,
+              "details": [
+                390,
+                844
+              ]
+            },
+            {
+              "name": "Sin desbordamiento horizontal del documento",
+              "pass": true,
+              "details": {
+                "html": 390,
+                "body": 390
+              }
+            },
+            {
+              "name": "Canvas ocupa exactamente la escena móvil",
+              "pass": true,
+              "details": {
+                "escena": [
+                  390,
+                  616
+                ],
+                "canvas": [
+                  390,
+                  616
+                ]
+              }
+            },
+            {
+              "name": "Controles principales dentro del viewport",
+              "pass": true
+            },
+            {
+              "name": "El botón de ficha cierra el panel móvil",
+              "pass": true
+            },
+            {
+              "name": "El catálogo móvil abre dentro del viewport",
+              "pass": true,
+              "details": {
+                "x": 0,
+                "y": 54,
+                "width": 260,
+                "height": 616,
+                "top": 54,
+                "right": 260,
+                "bottom": 670,
+                "left": 0
+              }
+            },
+            {
+              "name": "Búsqueda del catálogo en móvil",
+              "pass": true,
+              "details": {
+                "resultados": [
+                  "saturn",
+                  "titan"
+                ]
+              }
+            },
+            {
+              "name": "Selección móvil abre Saturno y cierra catálogo",
+              "pass": true
+            },
+            {
+              "name": "Fuentes de Saturno visibles en móvil",
+              "pass": true
+            },
+            {
+              "name": "Ficha móvil sin desbordamiento horizontal",
+              "pass": true,
+              "details": {
+                "scroll": 358,
+                "cliente": 358
+              }
+            },
+            {
+              "name": "Metodología modal cabe en móvil",
+              "pass": true,
+              "details": {
+                "abierto": true,
+                "scroll": 356,
+                "cliente": 356
+              }
+            },
+            {
+              "name": "Metodología se cierra correctamente",
+              "pass": true
+            },
+            {
+              "name": "Controles de capas responden en móvil",
+              "pass": true
+            },
+            {
+              "name": "Escala real + N-cuerpos + foco móvil sin NaN",
+              "pass": true,
+              "details": {
+                "noFinito": null
+              }
+            },
+            {
+              "name": "Restauración móvil sin desbordamiento ni NaN",
+              "pass": true
+            }
+          ]
+        }
+      },
+      "modular": {
+        "sohoCandidates": 1465,
+        "plutoStatus": "unique",
+        "numeric301Candidates": 2,
+        "residentCatalogBytes": 285494477,
+        "loadedSPKBytes": 339500622,
+        "naturalRows": 461,
+        "smallRows": 537,
+        "showerRows": 1079,
+        "showerSolutions": 2199,
+        "showerLinks": 1952,
+        "releasedBlocks": true
+      },
+      "performance": {
+        "frames": 120,
+        "fps": 59.55926146568642,
+        "meanFrameMs": 16.789999999850988,
+        "p95FrameMs": 16.90000000000873,
+        "maxFrameMs": 18,
+        "over500ms": 0
+      },
+      "readyMemory": {
+        "process": {
+          "privateBytes": 1802997760,
+          "workingSetBytes": 2073616384,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 120,
+          "Nodes": 1429,
+          "JSHeapUsedSize": 10034324,
+          "JSHeapTotalSize": 14270464
+        }
+      },
+      "loadedMemory": {
+        "process": {
+          "privateBytes": 1740341248,
+          "workingSetBytes": 2017808384,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 105,
+          "Nodes": 1201,
+          "JSHeapUsedSize": 23399488,
+          "JSHeapTotalSize": 27664384
+        }
+      },
+      "maxObservedProcess": {
+        "privateBytes": 2387243008,
+        "workingSetBytes": 2591653888,
+        "processCount": 7
+      },
+      "observed": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "network": [],
+        "requestFailures": [],
+        "fileRequests": [
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/atlas-light.html",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/manifest.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/modular-runtime.iife.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/position-worker.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-001/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-003/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-004/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-005/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-006/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-007/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-008/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-009/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-010/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-199/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-299/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-301/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-399/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-504/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-504/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-599/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-599/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-606/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-606/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-799/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-799/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-899/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-899/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-999/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-999/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-009.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-010.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-011.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-012.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-013.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-014.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-015.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-016.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-017.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-018.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-019.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-020.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-021.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-022.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-023.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-024.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-025.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-026.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-027.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-028.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-029.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-030.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-000/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-001/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-003/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-004/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-005/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-006/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-007/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-008/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-009/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-010/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-011/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-012/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-013/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-014/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-015/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-016/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-017/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-018/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-019/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-020/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-021/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-022/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-023/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-024/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-025/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-026/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-027/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-028/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-029/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-030/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-031/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-000/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-031/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/natural-satellites/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/small-body-satellites/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/iau-mdc-showers/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/iau-mdc-showers/chunk-001.js"
+        ]
+      },
+      "screenshot": "C:\\Users\\Pc\\Downloads\\sistema solar\\.build\\research\\phase2b-modular\\mobile-390x844.png",
+      "realDevice": false,
+      "realMobileValidated": false,
+      "physicalMemoryCertified": false,
+      "deviceClass": "mobile-emulation-390x844"
+    },
+    {
+      "type": "monolith",
+      "profile": "mobile",
+      "run": 1,
+      "readyMs": 11683.966799999995,
+      "memory": {
+        "process": {
+          "privateBytes": 1159401472,
+          "workingSetBytes": 1422168064,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 86,
+          "Nodes": 972,
+          "JSHeapUsedSize": 5570940,
+          "JSHeapTotalSize": 7725056
+        }
+      },
+      "maxObservedProcess": {
+        "privateBytes": 2089709568,
+        "workingSetBytes": 2215542784,
+        "processCount": 7
+      },
+      "performance": {
+        "frames": 120,
+        "fps": 59.796691249395636,
+        "meanFrameMs": 16.723333333432674,
+        "p95FrameMs": 16.799999999999272,
+        "maxFrameMs": 16.899999999999636,
+        "over500ms": 0
+      },
+      "observed": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "network": [],
+        "requestFailures": [],
+        "fileRequests": [
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/sistema_solar.html"
+        ]
+      },
+      "realDevice": false,
+      "realMobileValidated": false,
+      "physicalMemoryCertified": false
+    },
+    {
+      "type": "modular",
+      "profile": "desktop",
+      "run": 2,
+      "readyMs": 40443.88620000001,
+      "qa": {
+        "phase2": {
+          "total": 6,
+          "superadas": 6,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "La integración conserva exactamente 17 cuerpos Nivel A",
+              "pass": true
+            },
+            {
+              "name": "Snapshot y referencias Horizons disponibles sin red",
+              "pass": true,
+              "details": {
+                "total": 48,
+                "passed": 48,
+                "failed": 0,
+                "maxEpochPositionAU": 2.6822079065754134e-8,
+                "maxEpochVelocityAUDay": 1.907195542100419e-9,
+                "maxPlus30PositionDeltaAU": 0.00044104671427692944,
+                "maxEpochPositionKM": 4.012525915983863
+              }
+            },
+            {
+              "name": "48 registros reales SBDB × dos fechas en navegador, sin NaN",
+              "pass": true,
+              "details": {
+                "failures": [],
+                "maxEpochPositionAU": 2.6822079065754134e-8,
+                "maxEpochVelocityAUDay": 1.907195542100419e-9
+              }
+            },
+            {
+              "name": "Ramas elíptica, parabólica e hiperbólica representadas con datos reales",
+              "pass": true,
+              "details": [
+                "elliptic",
+                "hyperbolic",
+                "parabolic"
+              ]
+            },
+            {
+              "name": "Equinoccio desconocido/no soportado produce error explícito",
+              "pass": true
+            },
+            {
+              "name": "Umbrales Horizons de época sin relajación en navegador",
+              "pass": true,
+              "details": {
+                "epochPositionAU": 0.000001,
+                "epochVelocityAUDay": 1e-8,
+                "finiteAtEpochPlus30Days": true
+              }
+            }
+          ]
+        },
+        "phase1": {
+          "total": 7,
+          "superadas": 7,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "68 orientaciones PCK en escena coinciden con la matriz completa",
+              "pass": true,
+              "details": {
+                "maxMatrixError": 5.551115123125783e-16,
+                "failures": []
+              }
+            },
+            {
+              "name": "22 texturas activas tienen rol y cobertura auditados",
+              "pass": true,
+              "details": 22
+            },
+            {
+              "name": "Albedos sin grandes fondos negros conectados al borde",
+              "pass": true
+            },
+            {
+              "name": "Plutón activo es PIA11707 a 4096×2048",
+              "pass": true
+            },
+            {
+              "name": "Tritón declara hemisferio norte no observado y máscara",
+              "pass": true
+            },
+            {
+              "name": "Fuente visible corregida: pluto",
+              "pass": true,
+              "details": {
+                "required": "PIA11707",
+                "forbidden": "PIA19956"
+              }
+            },
+            {
+              "name": "Fuente visible corregida: triton",
+              "pass": true,
+              "details": {
+                "required": "hemisferio norte",
+                "forbidden": "zonas oscuras"
+              }
+            }
+          ]
+        },
+        "functional": {
+          "total": 27,
+          "superadas": 27,
+          "fallidas": 0,
+          "failures": [],
+          "results": [
+            {
+              "name": "17 cuerpos y un canvas WebGL",
+              "pass": true
+            },
+            {
+              "name": "Estado inicial finito",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Avance inverso Kepler",
+              "pass": true,
+              "details": {
+                "antes": 2451545,
+                "despues": 2451398.9365249993
+              }
+            },
+            {
+              "name": "Kepler inverso sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Límite superior Kepler 2050",
+              "pass": true,
+              "details": {
+                "jd": 2470172.4993055556,
+                "esperado": 2470172.4993055556,
+                "fecha": "2050-12-31"
+              }
+            },
+            {
+              "name": "Límite superior Kepler sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Límite inferior Kepler 1800",
+              "pass": true,
+              "details": {
+                "jd": 2378497.5,
+                "esperado": 2378497.5,
+                "fecha": "1800-01-02"
+              }
+            },
+            {
+              "name": "Límite inferior Kepler sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "N-cuerpos inicializa Sol + 9 cuerpos",
+              "pass": true,
+              "details": {
+                "estados": 10
+              }
+            },
+            {
+              "name": "N-cuerpos avanza e integra",
+              "pass": true,
+              "details": {
+                "dias": 0.45030000153928995,
+                "deltaAU": 0.007878057056596464
+              }
+            },
+            {
+              "name": "N-cuerpos directo sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "N-cuerpos avance inverso",
+              "pass": true,
+              "details": {
+                "antes": 2451545.4503000015,
+                "despues": 2451545.0506
+              }
+            },
+            {
+              "name": "N-cuerpos inverso sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Límite superior N-cuerpos",
+              "pass": true,
+              "details": {
+                "jd": 2470172.4993055556,
+                "esperado": 2470172.4993055556
+              }
+            },
+            {
+              "name": "N-cuerpos integra el paso parcial hasta 2050",
+              "pass": true,
+              "details": {
+                "deltaAU": 0.0017485925831345667
+              }
+            },
+            {
+              "name": "Límite superior N-cuerpos sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Límite inferior N-cuerpos",
+              "pass": true,
+              "details": {
+                "jd": 2378497.5,
+                "esperado": 2378497.5
+              }
+            },
+            {
+              "name": "N-cuerpos integra el paso parcial hasta 1800",
+              "pass": true,
+              "details": {
+                "deltaAU": 0.0017494997148977183
+              }
+            },
+            {
+              "name": "Límite inferior N-cuerpos sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Cobertura mínima explícita 1800-01-02",
+              "pass": true,
+              "details": {
+                "minJD": 2378497.5,
+                "cobertura": 2378497.5,
+                "minInput": "1800-01-02"
+              }
+            },
+            {
+              "name": "Escala real: 17 radios volumétricos a la misma escala",
+              "pass": true,
+              "details": {
+                "errores": []
+              }
+            },
+            {
+              "name": "Escala real: posición heliocéntrica 1 UA = 20 unidades",
+              "pass": true,
+              "details": {
+                "razon": 19.999999999999996
+              }
+            },
+            {
+              "name": "Escala real sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Escala real: enfoque finito en los 17 objetos",
+              "pass": true,
+              "details": {
+                "errores": []
+              }
+            },
+            {
+              "name": "17 fichas completas en Resumen/Física/Órbita/Fuentes",
+              "pass": true,
+              "details": {
+                "errores": []
+              }
+            },
+            {
+              "name": "Las 17 fichas tienen fuentes HTTPS visibles",
+              "pass": true,
+              "details": {
+                "fuentes": [
+                  {
+                    "id": "sun",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "mercury",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "venus",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "earth",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "mars",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "jupiter",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "saturn",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "uranus",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "neptune",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "pluto",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "moon",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "io",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "europa",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "ganymede",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "callisto",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "titan",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "triton",
+                    "fuentes": 5
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Estado finito tras todas las interacciones",
+              "pass": true,
+              "details": []
+            }
+          ]
+        },
+        "ephemeris": {
+          "total": 12,
+          "superadas": 12,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "SPK es el modelo predeterminado",
+              "pass": true
+            },
+            {
+              "name": "Activo SPK cubre 17 objetos y siete kernels",
+              "pass": true,
+              "details": {
+                "planetas": 9,
+                "lunas": 7,
+                "kernels": [
+                  "de440.bsp",
+                  "mar099.bsp",
+                  "jup365.bsp",
+                  "sat441.bsp",
+                  "ura184_part-3.bsp",
+                  "nep098_part-1.bsp",
+                  "plu060.bsp"
+                ]
+              }
+            },
+            {
+              "name": "Informe Horizons incrustado",
+              "pass": true,
+              "details": {
+                "muestras": 80,
+                "maxKM": 0.01856619369832404
+              }
+            },
+            {
+              "name": "La cobertura incluye el final real de 2050",
+              "pass": true,
+              "details": {
+                "finAsset": 2470172.5,
+                "finInterfaz": 2470172.4993055556
+              }
+            },
+            {
+              "name": "Estados SPK y órbitas finitas en las fechas cubiertas",
+              "pass": true,
+              "details": {
+                "fechas": 5,
+                "evaluaciones": 85,
+                "errores": []
+              }
+            },
+            {
+              "name": "Selector manual de fecha TDB sin ReferenceError",
+              "pass": true,
+              "details": {
+                "jd": 2451910.5
+              }
+            },
+            {
+              "name": "Ahora convierte UTC a TDB",
+              "pass": true,
+              "details": {
+                "jd": 2461376.2825126173,
+                "aproximacionUTC": 2461376.281712002
+              }
+            },
+            {
+              "name": "68 vistas de fichas SPK y fuentes con validación",
+              "pass": true,
+              "details": {
+                "errores": []
+              }
+            },
+            {
+              "name": "Encuadres completos en fechas extremas y dos escalas",
+              "pass": true,
+              "details": {
+                "errores": [],
+                "total": 0
+              }
+            },
+            {
+              "name": "Malla SPK global finita",
+              "pass": true
+            },
+            {
+              "name": "Malla local de Plutón atraviesa su plano",
+              "pass": true,
+              "details": {
+                "y": 21.412199020385742,
+                "plano": 22.351818626854545
+              }
+            },
+            {
+              "name": "Sin recursos de red durante la ejecución SPK",
+              "pass": true,
+              "details": {
+                "recursos": 0
+              }
+            }
+          ]
+        }
+      },
+      "modular": {
+        "sohoCandidates": 1465,
+        "plutoStatus": "unique",
+        "numeric301Candidates": 2,
+        "residentCatalogBytes": 285494477,
+        "loadedSPKBytes": 339500622,
+        "naturalRows": 461,
+        "smallRows": 537,
+        "showerRows": 1079,
+        "showerSolutions": 2199,
+        "showerLinks": 1952,
+        "releasedBlocks": true
+      },
+      "performance": {
+        "frames": 120,
+        "fps": 59.43242038549564,
+        "meanFrameMs": 16.82583333328366,
+        "p95FrameMs": 18,
+        "maxFrameMs": 27.90000000000873,
+        "over500ms": 0
+      },
+      "readyMemory": {
+        "process": {
+          "privateBytes": 1897684992,
+          "workingSetBytes": 2155782144,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 120,
+          "Nodes": 1307,
+          "JSHeapUsedSize": 10114704,
+          "JSHeapTotalSize": 13746176
+        }
+      },
+      "loadedMemory": {
+        "process": {
+          "privateBytes": 1813680128,
+          "workingSetBytes": 2081411072,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 105,
+          "Nodes": 1159,
+          "JSHeapUsedSize": 22904412,
+          "JSHeapTotalSize": 27402240
+        }
+      },
+      "maxObservedProcess": {
+        "privateBytes": 3222908928,
+        "workingSetBytes": 3458002944,
+        "processCount": 7
+      },
+      "observed": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "network": [],
+        "requestFailures": [],
+        "fileRequests": [
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/atlas-light.html",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/manifest.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/modular-runtime.iife.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/position-worker.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-001/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-003/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-004/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-005/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-006/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-007/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-008/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-009/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-010/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-199/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-299/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-301/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-399/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-504/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-504/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-599/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-599/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-606/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-606/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-799/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-799/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-899/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-899/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-999/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-999/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-009.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-010.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-011.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-012.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-013.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-014.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-015.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-016.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-017.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-018.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-019.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-020.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-021.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-022.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-023.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-024.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-025.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-026.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-027.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-028.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-029.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-030.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-000/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-001/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-003/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-004/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-005/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-006/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-007/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-008/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-009/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-010/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-011/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-012/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-013/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-014/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-015/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-016/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-017/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-018/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-019/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-020/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-021/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-022/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-023/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-024/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-025/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-026/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-027/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-028/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-029/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-030/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-031/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-000/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-031/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/natural-satellites/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/small-body-satellites/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/iau-mdc-showers/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/iau-mdc-showers/chunk-001.js"
+        ]
+      },
+      "screenshot": "C:\\Users\\Pc\\Downloads\\sistema solar\\.build\\research\\phase2b-modular\\desktop-1440x900.png",
+      "realDevice": false,
+      "realMobileValidated": false,
+      "physicalMemoryCertified": false,
+      "deviceClass": "desktop-Chrome"
+    },
+    {
+      "type": "monolith",
+      "profile": "desktop",
+      "run": 2,
+      "readyMs": 12126.872200000042,
+      "memory": {
+        "process": {
+          "privateBytes": 1150939136,
+          "workingSetBytes": 1413308416,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 86,
+          "Nodes": 974,
+          "JSHeapUsedSize": 5284244,
+          "JSHeapTotalSize": 7987200
+        }
+      },
+      "maxObservedProcess": {
+        "privateBytes": 1883017216,
+        "workingSetBytes": 2140594176,
+        "processCount": 7
+      },
+      "performance": {
+        "frames": 120,
+        "fps": 59.74310465018227,
+        "meanFrameMs": 16.738333333283663,
+        "p95FrameMs": 16.80000000000291,
+        "maxFrameMs": 17.700000000000728,
+        "over500ms": 0
+      },
+      "observed": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "network": [],
+        "requestFailures": [],
+        "fileRequests": [
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/sistema_solar.html"
+        ]
+      },
+      "realDevice": false,
+      "realMobileValidated": false,
+      "physicalMemoryCertified": false
+    },
+    {
+      "type": "modular",
+      "profile": "mobile",
+      "run": 2,
+      "readyMs": 43927.71789999999,
+      "qa": {
+        "phase2": {
+          "total": 6,
+          "superadas": 6,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "La integración conserva exactamente 17 cuerpos Nivel A",
+              "pass": true
+            },
+            {
+              "name": "Snapshot y referencias Horizons disponibles sin red",
+              "pass": true,
+              "details": {
+                "total": 48,
+                "passed": 48,
+                "failed": 0,
+                "maxEpochPositionAU": 2.6822079065754134e-8,
+                "maxEpochVelocityAUDay": 1.907195542100419e-9,
+                "maxPlus30PositionDeltaAU": 0.00044104671427692944,
+                "maxEpochPositionKM": 4.012525915983863
+              }
+            },
+            {
+              "name": "48 registros reales SBDB × dos fechas en navegador, sin NaN",
+              "pass": true,
+              "details": {
+                "failures": [],
+                "maxEpochPositionAU": 2.6822079065754134e-8,
+                "maxEpochVelocityAUDay": 1.907195542100419e-9
+              }
+            },
+            {
+              "name": "Ramas elíptica, parabólica e hiperbólica representadas con datos reales",
+              "pass": true,
+              "details": [
+                "elliptic",
+                "hyperbolic",
+                "parabolic"
+              ]
+            },
+            {
+              "name": "Equinoccio desconocido/no soportado produce error explícito",
+              "pass": true
+            },
+            {
+              "name": "Umbrales Horizons de época sin relajación en navegador",
+              "pass": true,
+              "details": {
+                "epochPositionAU": 0.000001,
+                "epochVelocityAUDay": 1e-8,
+                "finiteAtEpochPlus30Days": true
+              }
+            }
+          ]
+        },
+        "phase1": {
+          "total": 7,
+          "superadas": 7,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "68 orientaciones PCK en escena coinciden con la matriz completa",
+              "pass": true,
+              "details": {
+                "maxMatrixError": 5.551115123125783e-16,
+                "failures": []
+              }
+            },
+            {
+              "name": "22 texturas activas tienen rol y cobertura auditados",
+              "pass": true,
+              "details": 22
+            },
+            {
+              "name": "Albedos sin grandes fondos negros conectados al borde",
+              "pass": true
+            },
+            {
+              "name": "Plutón activo es PIA11707 a 4096×2048",
+              "pass": true
+            },
+            {
+              "name": "Tritón declara hemisferio norte no observado y máscara",
+              "pass": true
+            },
+            {
+              "name": "Fuente visible corregida: pluto",
+              "pass": true,
+              "details": {
+                "required": "PIA11707",
+                "forbidden": "PIA19956"
+              }
+            },
+            {
+              "name": "Fuente visible corregida: triton",
+              "pass": true,
+              "details": {
+                "required": "hemisferio norte",
+                "forbidden": "zonas oscuras"
+              }
+            }
+          ]
+        },
+        "mobile": {
+          "total": 15,
+          "superadas": 15,
+          "fallidas": 0,
+          "failures": [],
+          "results": [
+            {
+              "name": "Viewport móvil 390 × 844",
+              "pass": true,
+              "details": [
+                390,
+                844
+              ]
+            },
+            {
+              "name": "Sin desbordamiento horizontal del documento",
+              "pass": true,
+              "details": {
+                "html": 390,
+                "body": 390
+              }
+            },
+            {
+              "name": "Canvas ocupa exactamente la escena móvil",
+              "pass": true,
+              "details": {
+                "escena": [
+                  390,
+                  616
+                ],
+                "canvas": [
+                  390,
+                  616
+                ]
+              }
+            },
+            {
+              "name": "Controles principales dentro del viewport",
+              "pass": true
+            },
+            {
+              "name": "El botón de ficha cierra el panel móvil",
+              "pass": true
+            },
+            {
+              "name": "El catálogo móvil abre dentro del viewport",
+              "pass": true,
+              "details": {
+                "x": 0,
+                "y": 54,
+                "width": 260,
+                "height": 616,
+                "top": 54,
+                "right": 260,
+                "bottom": 670,
+                "left": 0
+              }
+            },
+            {
+              "name": "Búsqueda del catálogo en móvil",
+              "pass": true,
+              "details": {
+                "resultados": [
+                  "saturn",
+                  "titan"
+                ]
+              }
+            },
+            {
+              "name": "Selección móvil abre Saturno y cierra catálogo",
+              "pass": true
+            },
+            {
+              "name": "Fuentes de Saturno visibles en móvil",
+              "pass": true
+            },
+            {
+              "name": "Ficha móvil sin desbordamiento horizontal",
+              "pass": true,
+              "details": {
+                "scroll": 358,
+                "cliente": 358
+              }
+            },
+            {
+              "name": "Metodología modal cabe en móvil",
+              "pass": true,
+              "details": {
+                "abierto": true,
+                "scroll": 356,
+                "cliente": 356
+              }
+            },
+            {
+              "name": "Metodología se cierra correctamente",
+              "pass": true
+            },
+            {
+              "name": "Controles de capas responden en móvil",
+              "pass": true
+            },
+            {
+              "name": "Escala real + N-cuerpos + foco móvil sin NaN",
+              "pass": true,
+              "details": {
+                "noFinito": null
+              }
+            },
+            {
+              "name": "Restauración móvil sin desbordamiento ni NaN",
+              "pass": true
+            }
+          ]
+        }
+      },
+      "modular": {
+        "sohoCandidates": 1465,
+        "plutoStatus": "unique",
+        "numeric301Candidates": 2,
+        "residentCatalogBytes": 285494477,
+        "loadedSPKBytes": 339500622,
+        "naturalRows": 461,
+        "smallRows": 537,
+        "showerRows": 1079,
+        "showerSolutions": 2199,
+        "showerLinks": 1952,
+        "releasedBlocks": true
+      },
+      "performance": {
+        "frames": 120,
+        "fps": 59.677740203435015,
+        "meanFrameMs": 16.756666666517656,
+        "p95FrameMs": 17.30000000000291,
+        "maxFrameMs": 18,
+        "over500ms": 0
+      },
+      "readyMemory": {
+        "process": {
+          "privateBytes": 1815748608,
+          "workingSetBytes": 2084163584,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 122,
+          "Nodes": 1489,
+          "JSHeapUsedSize": 9000176,
+          "JSHeapTotalSize": 14008320
+        }
+      },
+      "loadedMemory": {
+        "process": {
+          "privateBytes": 1718280192,
+          "workingSetBytes": 1993478144,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 105,
+          "Nodes": 1209,
+          "JSHeapUsedSize": 23055656,
+          "JSHeapTotalSize": 27926528
+        }
+      },
+      "maxObservedProcess": {
+        "privateBytes": 3005153280,
+        "workingSetBytes": 3252207616,
+        "processCount": 7
+      },
+      "observed": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "network": [],
+        "requestFailures": [],
+        "fileRequests": [
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/atlas-light.html",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/manifest.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/modular-runtime.iife.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/position-worker.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-001/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-003/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-004/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-005/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-006/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-007/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-008/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-009/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-010/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-199/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-299/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-301/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-399/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-504/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-504/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-599/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-599/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-606/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-606/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-799/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-799/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-899/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-899/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-999/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-999/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-009.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-010.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-011.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-012.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-013.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-014.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-015.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-016.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-017.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-018.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-019.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-020.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-021.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-022.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-023.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-024.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-025.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-026.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-027.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-028.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-029.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-030.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-000/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-001/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-003/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-004/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-005/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-006/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-007/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-008/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-009/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-010/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-011/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-012/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-013/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-014/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-015/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-016/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-017/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-018/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-019/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-020/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-021/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-022/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-023/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-024/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-025/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-026/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-027/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-028/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-029/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-030/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-031/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-000/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-031/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/natural-satellites/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/small-body-satellites/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/iau-mdc-showers/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/iau-mdc-showers/chunk-001.js"
+        ]
+      },
+      "screenshot": "C:\\Users\\Pc\\Downloads\\sistema solar\\.build\\research\\phase2b-modular\\mobile-390x844.png",
+      "realDevice": false,
+      "realMobileValidated": false,
+      "physicalMemoryCertified": false,
+      "deviceClass": "mobile-emulation-390x844"
+    },
+    {
+      "type": "monolith",
+      "profile": "mobile",
+      "run": 2,
+      "readyMs": 10816.249500000034,
+      "memory": {
+        "process": {
+          "privateBytes": 1160646656,
+          "workingSetBytes": 1425461248,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 86,
+          "Nodes": 968,
+          "JSHeapUsedSize": 6624972,
+          "JSHeapTotalSize": 10084352
+        }
+      },
+      "maxObservedProcess": {
+        "privateBytes": 2130313216,
+        "workingSetBytes": 2146435072,
+        "processCount": 7
+      },
+      "performance": {
+        "frames": 120,
+        "fps": 59.64807634918428,
+        "meanFrameMs": 16.76500000009934,
+        "p95FrameMs": 17.200000000000728,
+        "maxFrameMs": 18.400000000001455,
+        "over500ms": 0
+      },
+      "observed": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "network": [],
+        "requestFailures": [],
+        "fileRequests": [
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/sistema_solar.html"
+        ]
+      },
+      "realDevice": false,
+      "realMobileValidated": false,
+      "physicalMemoryCertified": false
+    },
+    {
+      "type": "modular",
+      "profile": "desktop",
+      "run": 3,
+      "readyMs": 29862.505999999994,
+      "qa": {
+        "phase2": {
+          "total": 6,
+          "superadas": 6,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "La integración conserva exactamente 17 cuerpos Nivel A",
+              "pass": true
+            },
+            {
+              "name": "Snapshot y referencias Horizons disponibles sin red",
+              "pass": true,
+              "details": {
+                "total": 48,
+                "passed": 48,
+                "failed": 0,
+                "maxEpochPositionAU": 2.6822079065754134e-8,
+                "maxEpochVelocityAUDay": 1.907195542100419e-9,
+                "maxPlus30PositionDeltaAU": 0.00044104671427692944,
+                "maxEpochPositionKM": 4.012525915983863
+              }
+            },
+            {
+              "name": "48 registros reales SBDB × dos fechas en navegador, sin NaN",
+              "pass": true,
+              "details": {
+                "failures": [],
+                "maxEpochPositionAU": 2.6822079065754134e-8,
+                "maxEpochVelocityAUDay": 1.907195542100419e-9
+              }
+            },
+            {
+              "name": "Ramas elíptica, parabólica e hiperbólica representadas con datos reales",
+              "pass": true,
+              "details": [
+                "elliptic",
+                "hyperbolic",
+                "parabolic"
+              ]
+            },
+            {
+              "name": "Equinoccio desconocido/no soportado produce error explícito",
+              "pass": true
+            },
+            {
+              "name": "Umbrales Horizons de época sin relajación en navegador",
+              "pass": true,
+              "details": {
+                "epochPositionAU": 0.000001,
+                "epochVelocityAUDay": 1e-8,
+                "finiteAtEpochPlus30Days": true
+              }
+            }
+          ]
+        },
+        "phase1": {
+          "total": 7,
+          "superadas": 7,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "68 orientaciones PCK en escena coinciden con la matriz completa",
+              "pass": true,
+              "details": {
+                "maxMatrixError": 5.551115123125783e-16,
+                "failures": []
+              }
+            },
+            {
+              "name": "22 texturas activas tienen rol y cobertura auditados",
+              "pass": true,
+              "details": 22
+            },
+            {
+              "name": "Albedos sin grandes fondos negros conectados al borde",
+              "pass": true
+            },
+            {
+              "name": "Plutón activo es PIA11707 a 4096×2048",
+              "pass": true
+            },
+            {
+              "name": "Tritón declara hemisferio norte no observado y máscara",
+              "pass": true
+            },
+            {
+              "name": "Fuente visible corregida: pluto",
+              "pass": true,
+              "details": {
+                "required": "PIA11707",
+                "forbidden": "PIA19956"
+              }
+            },
+            {
+              "name": "Fuente visible corregida: triton",
+              "pass": true,
+              "details": {
+                "required": "hemisferio norte",
+                "forbidden": "zonas oscuras"
+              }
+            }
+          ]
+        },
+        "functional": {
+          "total": 27,
+          "superadas": 27,
+          "fallidas": 0,
+          "failures": [],
+          "results": [
+            {
+              "name": "17 cuerpos y un canvas WebGL",
+              "pass": true
+            },
+            {
+              "name": "Estado inicial finito",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Avance inverso Kepler",
+              "pass": true,
+              "details": {
+                "antes": 2451545,
+                "despues": 2451398.899999999
+              }
+            },
+            {
+              "name": "Kepler inverso sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Límite superior Kepler 2050",
+              "pass": true,
+              "details": {
+                "jd": 2470172.4993055556,
+                "esperado": 2470172.4993055556,
+                "fecha": "2050-12-31"
+              }
+            },
+            {
+              "name": "Límite superior Kepler sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Límite inferior Kepler 1800",
+              "pass": true,
+              "details": {
+                "jd": 2378497.5,
+                "esperado": 2378497.5,
+                "fecha": "1800-01-02"
+              }
+            },
+            {
+              "name": "Límite inferior Kepler sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "N-cuerpos inicializa Sol + 9 cuerpos",
+              "pass": true,
+              "details": {
+                "estados": 10
+              }
+            },
+            {
+              "name": "N-cuerpos avanza e integra",
+              "pass": true,
+              "details": {
+                "dias": 0.43330000014975667,
+                "deltaAU": 0.007580640839729271
+              }
+            },
+            {
+              "name": "N-cuerpos directo sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "N-cuerpos avance inverso",
+              "pass": true,
+              "details": {
+                "antes": 2451545.4333,
+                "despues": 2451545.0331999986
+              }
+            },
+            {
+              "name": "N-cuerpos inverso sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Límite superior N-cuerpos",
+              "pass": true,
+              "details": {
+                "jd": 2470172.4993055556,
+                "esperado": 2470172.4993055556
+              }
+            },
+            {
+              "name": "N-cuerpos integra el paso parcial hasta 2050",
+              "pass": true,
+              "details": {
+                "deltaAU": 0.0017485925831345667
+              }
+            },
+            {
+              "name": "Límite superior N-cuerpos sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Límite inferior N-cuerpos",
+              "pass": true,
+              "details": {
+                "jd": 2378497.5,
+                "esperado": 2378497.5
+              }
+            },
+            {
+              "name": "N-cuerpos integra el paso parcial hasta 1800",
+              "pass": true,
+              "details": {
+                "deltaAU": 0.0017494997148977183
+              }
+            },
+            {
+              "name": "Límite inferior N-cuerpos sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Cobertura mínima explícita 1800-01-02",
+              "pass": true,
+              "details": {
+                "minJD": 2378497.5,
+                "cobertura": 2378497.5,
+                "minInput": "1800-01-02"
+              }
+            },
+            {
+              "name": "Escala real: 17 radios volumétricos a la misma escala",
+              "pass": true,
+              "details": {
+                "errores": []
+              }
+            },
+            {
+              "name": "Escala real: posición heliocéntrica 1 UA = 20 unidades",
+              "pass": true,
+              "details": {
+                "razon": 19.999999999999996
+              }
+            },
+            {
+              "name": "Escala real sin NaN",
+              "pass": true,
+              "details": []
+            },
+            {
+              "name": "Escala real: enfoque finito en los 17 objetos",
+              "pass": true,
+              "details": {
+                "errores": []
+              }
+            },
+            {
+              "name": "17 fichas completas en Resumen/Física/Órbita/Fuentes",
+              "pass": true,
+              "details": {
+                "errores": []
+              }
+            },
+            {
+              "name": "Las 17 fichas tienen fuentes HTTPS visibles",
+              "pass": true,
+              "details": {
+                "fuentes": [
+                  {
+                    "id": "sun",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "mercury",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "venus",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "earth",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "mars",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "jupiter",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "saturn",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "uranus",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "neptune",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "pluto",
+                    "fuentes": 4
+                  },
+                  {
+                    "id": "moon",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "io",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "europa",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "ganymede",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "callisto",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "titan",
+                    "fuentes": 5
+                  },
+                  {
+                    "id": "triton",
+                    "fuentes": 5
+                  }
+                ]
+              }
+            },
+            {
+              "name": "Estado finito tras todas las interacciones",
+              "pass": true,
+              "details": []
+            }
+          ]
+        },
+        "ephemeris": {
+          "total": 12,
+          "superadas": 12,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "SPK es el modelo predeterminado",
+              "pass": true
+            },
+            {
+              "name": "Activo SPK cubre 17 objetos y siete kernels",
+              "pass": true,
+              "details": {
+                "planetas": 9,
+                "lunas": 7,
+                "kernels": [
+                  "de440.bsp",
+                  "mar099.bsp",
+                  "jup365.bsp",
+                  "sat441.bsp",
+                  "ura184_part-3.bsp",
+                  "nep098_part-1.bsp",
+                  "plu060.bsp"
+                ]
+              }
+            },
+            {
+              "name": "Informe Horizons incrustado",
+              "pass": true,
+              "details": {
+                "muestras": 80,
+                "maxKM": 0.01856619369832404
+              }
+            },
+            {
+              "name": "La cobertura incluye el final real de 2050",
+              "pass": true,
+              "details": {
+                "finAsset": 2470172.5,
+                "finInterfaz": 2470172.4993055556
+              }
+            },
+            {
+              "name": "Estados SPK y órbitas finitas en las fechas cubiertas",
+              "pass": true,
+              "details": {
+                "fechas": 5,
+                "evaluaciones": 85,
+                "errores": []
+              }
+            },
+            {
+              "name": "Selector manual de fecha TDB sin ReferenceError",
+              "pass": true,
+              "details": {
+                "jd": 2451910.5
+              }
+            },
+            {
+              "name": "Ahora convierte UTC a TDB",
+              "pass": true,
+              "details": {
+                "jd": 2461376.284742594,
+                "aproximacionUTC": 2461376.2839420023
+              }
+            },
+            {
+              "name": "68 vistas de fichas SPK y fuentes con validación",
+              "pass": true,
+              "details": {
+                "errores": []
+              }
+            },
+            {
+              "name": "Encuadres completos en fechas extremas y dos escalas",
+              "pass": true,
+              "details": {
+                "errores": [],
+                "total": 0
+              }
+            },
+            {
+              "name": "Malla SPK global finita",
+              "pass": true
+            },
+            {
+              "name": "Malla local de Plutón atraviesa su plano",
+              "pass": true,
+              "details": {
+                "y": 21.412199020385742,
+                "plano": 22.351818626854545
+              }
+            },
+            {
+              "name": "Sin recursos de red durante la ejecución SPK",
+              "pass": true,
+              "details": {
+                "recursos": 0
+              }
+            }
+          ]
+        }
+      },
+      "modular": {
+        "sohoCandidates": 1465,
+        "plutoStatus": "unique",
+        "numeric301Candidates": 2,
+        "residentCatalogBytes": 285494477,
+        "loadedSPKBytes": 339500622,
+        "naturalRows": 461,
+        "smallRows": 537,
+        "showerRows": 1079,
+        "showerSolutions": 2199,
+        "showerLinks": 1952,
+        "releasedBlocks": true
+      },
+      "performance": {
+        "frames": 120,
+        "fps": 59.86530306809678,
+        "meanFrameMs": 16.704166666666666,
+        "p95FrameMs": 16.80000000000291,
+        "maxFrameMs": 17,
+        "over500ms": 0
+      },
+      "readyMemory": {
+        "process": {
+          "privateBytes": 1901146112,
+          "workingSetBytes": 2166775808,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 124,
+          "Nodes": 1415,
+          "JSHeapUsedSize": 9643476,
+          "JSHeapTotalSize": 14270464
+        }
+      },
+      "loadedMemory": {
+        "process": {
+          "privateBytes": 1794351104,
+          "workingSetBytes": 2069843968,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 105,
+          "Nodes": 1227,
+          "JSHeapUsedSize": 23963460,
+          "JSHeapTotalSize": 28188672
+        }
+      },
+      "maxObservedProcess": {
+        "privateBytes": 2784440320,
+        "workingSetBytes": 2972430336,
+        "processCount": 7
+      },
+      "observed": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "network": [],
+        "requestFailures": [],
+        "fileRequests": [
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/atlas-light.html",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/manifest.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/modular-runtime.iife.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/position-worker.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-001/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-003/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-004/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-005/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-006/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-007/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-008/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-009/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-010/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-199/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-299/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-301/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-399/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-504/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-504/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-599/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-599/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-606/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-606/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-799/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-799/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-899/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-899/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-999/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-999/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-009.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-010.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-011.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-012.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-013.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-014.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-015.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-016.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-017.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-018.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-019.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-020.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-021.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-022.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-023.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-024.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-025.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-026.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-027.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-028.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-029.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-030.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-000/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-001/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-003/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-004/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-005/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-006/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-007/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-008/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-009/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-010/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-011/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-012/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-013/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-014/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-015/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-016/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-017/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-018/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-019/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-020/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-021/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-022/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-023/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-024/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-025/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-026/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-027/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-028/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-029/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-030/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-031/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-000/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-031/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/natural-satellites/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/small-body-satellites/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/iau-mdc-showers/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/iau-mdc-showers/chunk-001.js"
+        ]
+      },
+      "screenshot": "C:\\Users\\Pc\\Downloads\\sistema solar\\.build\\research\\phase2b-modular\\desktop-1440x900.png",
+      "realDevice": false,
+      "realMobileValidated": false,
+      "physicalMemoryCertified": false,
+      "deviceClass": "desktop-Chrome"
+    },
+    {
+      "type": "monolith",
+      "profile": "desktop",
+      "run": 3,
+      "readyMs": 10186.234800000035,
+      "memory": {
+        "process": {
+          "privateBytes": 1192038400,
+          "workingSetBytes": 1454669824,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 86,
+          "Nodes": 986,
+          "JSHeapUsedSize": 5603192,
+          "JSHeapTotalSize": 9822208
+        }
+      },
+      "maxObservedProcess": {
+        "privateBytes": 2143731712,
+        "workingSetBytes": 2161020928,
+        "processCount": 7
+      },
+      "performance": {
+        "frames": 120,
+        "fps": 59.707433575126,
+        "meanFrameMs": 16.748333333432676,
+        "p95FrameMs": 16.80000000000109,
+        "maxFrameMs": 16.900000000001455,
+        "over500ms": 0
+      },
+      "observed": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "network": [],
+        "requestFailures": [],
+        "fileRequests": [
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/sistema_solar.html"
+        ]
+      },
+      "realDevice": false,
+      "realMobileValidated": false,
+      "physicalMemoryCertified": false
+    },
+    {
+      "type": "modular",
+      "profile": "mobile",
+      "run": 3,
+      "readyMs": 28095.260499999975,
+      "qa": {
+        "phase2": {
+          "total": 6,
+          "superadas": 6,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "La integración conserva exactamente 17 cuerpos Nivel A",
+              "pass": true
+            },
+            {
+              "name": "Snapshot y referencias Horizons disponibles sin red",
+              "pass": true,
+              "details": {
+                "total": 48,
+                "passed": 48,
+                "failed": 0,
+                "maxEpochPositionAU": 2.6822079065754134e-8,
+                "maxEpochVelocityAUDay": 1.907195542100419e-9,
+                "maxPlus30PositionDeltaAU": 0.00044104671427692944,
+                "maxEpochPositionKM": 4.012525915983863
+              }
+            },
+            {
+              "name": "48 registros reales SBDB × dos fechas en navegador, sin NaN",
+              "pass": true,
+              "details": {
+                "failures": [],
+                "maxEpochPositionAU": 2.6822079065754134e-8,
+                "maxEpochVelocityAUDay": 1.907195542100419e-9
+              }
+            },
+            {
+              "name": "Ramas elíptica, parabólica e hiperbólica representadas con datos reales",
+              "pass": true,
+              "details": [
+                "elliptic",
+                "hyperbolic",
+                "parabolic"
+              ]
+            },
+            {
+              "name": "Equinoccio desconocido/no soportado produce error explícito",
+              "pass": true
+            },
+            {
+              "name": "Umbrales Horizons de época sin relajación en navegador",
+              "pass": true,
+              "details": {
+                "epochPositionAU": 0.000001,
+                "epochVelocityAUDay": 1e-8,
+                "finiteAtEpochPlus30Days": true
+              }
+            }
+          ]
+        },
+        "phase1": {
+          "total": 7,
+          "superadas": 7,
+          "fallidas": 0,
+          "results": [
+            {
+              "name": "68 orientaciones PCK en escena coinciden con la matriz completa",
+              "pass": true,
+              "details": {
+                "maxMatrixError": 5.551115123125783e-16,
+                "failures": []
+              }
+            },
+            {
+              "name": "22 texturas activas tienen rol y cobertura auditados",
+              "pass": true,
+              "details": 22
+            },
+            {
+              "name": "Albedos sin grandes fondos negros conectados al borde",
+              "pass": true
+            },
+            {
+              "name": "Plutón activo es PIA11707 a 4096×2048",
+              "pass": true
+            },
+            {
+              "name": "Tritón declara hemisferio norte no observado y máscara",
+              "pass": true
+            },
+            {
+              "name": "Fuente visible corregida: pluto",
+              "pass": true,
+              "details": {
+                "required": "PIA11707",
+                "forbidden": "PIA19956"
+              }
+            },
+            {
+              "name": "Fuente visible corregida: triton",
+              "pass": true,
+              "details": {
+                "required": "hemisferio norte",
+                "forbidden": "zonas oscuras"
+              }
+            }
+          ]
+        },
+        "mobile": {
+          "total": 15,
+          "superadas": 15,
+          "fallidas": 0,
+          "failures": [],
+          "results": [
+            {
+              "name": "Viewport móvil 390 × 844",
+              "pass": true,
+              "details": [
+                390,
+                844
+              ]
+            },
+            {
+              "name": "Sin desbordamiento horizontal del documento",
+              "pass": true,
+              "details": {
+                "html": 390,
+                "body": 390
+              }
+            },
+            {
+              "name": "Canvas ocupa exactamente la escena móvil",
+              "pass": true,
+              "details": {
+                "escena": [
+                  390,
+                  616
+                ],
+                "canvas": [
+                  390,
+                  616
+                ]
+              }
+            },
+            {
+              "name": "Controles principales dentro del viewport",
+              "pass": true
+            },
+            {
+              "name": "El botón de ficha cierra el panel móvil",
+              "pass": true
+            },
+            {
+              "name": "El catálogo móvil abre dentro del viewport",
+              "pass": true,
+              "details": {
+                "x": 0,
+                "y": 54,
+                "width": 260,
+                "height": 616,
+                "top": 54,
+                "right": 260,
+                "bottom": 670,
+                "left": 0
+              }
+            },
+            {
+              "name": "Búsqueda del catálogo en móvil",
+              "pass": true,
+              "details": {
+                "resultados": [
+                  "saturn",
+                  "titan"
+                ]
+              }
+            },
+            {
+              "name": "Selección móvil abre Saturno y cierra catálogo",
+              "pass": true
+            },
+            {
+              "name": "Fuentes de Saturno visibles en móvil",
+              "pass": true
+            },
+            {
+              "name": "Ficha móvil sin desbordamiento horizontal",
+              "pass": true,
+              "details": {
+                "scroll": 358,
+                "cliente": 358
+              }
+            },
+            {
+              "name": "Metodología modal cabe en móvil",
+              "pass": true,
+              "details": {
+                "abierto": true,
+                "scroll": 356,
+                "cliente": 356
+              }
+            },
+            {
+              "name": "Metodología se cierra correctamente",
+              "pass": true
+            },
+            {
+              "name": "Controles de capas responden en móvil",
+              "pass": true
+            },
+            {
+              "name": "Escala real + N-cuerpos + foco móvil sin NaN",
+              "pass": true,
+              "details": {
+                "noFinito": null
+              }
+            },
+            {
+              "name": "Restauración móvil sin desbordamiento ni NaN",
+              "pass": true
+            }
+          ]
+        }
+      },
+      "modular": {
+        "sohoCandidates": 1465,
+        "plutoStatus": "unique",
+        "numeric301Candidates": 2,
+        "residentCatalogBytes": 285494477,
+        "loadedSPKBytes": 339500622,
+        "naturalRows": 461,
+        "smallRows": 537,
+        "showerRows": 1079,
+        "showerSolutions": 2199,
+        "showerLinks": 1952,
+        "releasedBlocks": true
+      },
+      "performance": {
+        "frames": 120,
+        "fps": 59.93107925938753,
+        "meanFrameMs": 16.685833333184323,
+        "p95FrameMs": 16.80000000000291,
+        "maxFrameMs": 17.200000000004366,
+        "over500ms": 0
+      },
+      "readyMemory": {
+        "process": {
+          "privateBytes": 1855471616,
+          "workingSetBytes": 2117595136,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 124,
+          "Nodes": 1277,
+          "JSHeapUsedSize": 9136236,
+          "JSHeapTotalSize": 14008320
+        }
+      },
+      "loadedMemory": {
+        "process": {
+          "privateBytes": 1779097600,
+          "workingSetBytes": 2046959616,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 105,
+          "Nodes": 1249,
+          "JSHeapUsedSize": 22961424,
+          "JSHeapTotalSize": 27926528
+        }
+      },
+      "maxObservedProcess": {
+        "privateBytes": 2904129536,
+        "workingSetBytes": 3140325376,
+        "processCount": 7
+      },
+      "observed": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "network": [],
+        "requestFailures": [],
+        "fileRequests": [
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/atlas-light.html",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/manifest.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/modular-runtime.iife.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/position-worker.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-001/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-003/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-004/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-005/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-006/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-007/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-008/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-009/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-010/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-199/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-299/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-301/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-399/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-499/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-501/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-502/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-503/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-504/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-504/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-599/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-599/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-606/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-606/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-699/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-799/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-799/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-801/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-899/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-899/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-999/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/spk-target-999/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-003.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-004.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-005.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-006.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-007.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-008.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-009.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-010.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-011.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-012.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-013.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-014.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-015.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-016.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-017.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-018.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-019.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-020.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-021.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-022.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-023.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-024.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-025.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-026.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-027.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-028.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-029.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/identity/chunk-030.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-000/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-001/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-003/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-004/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-005/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-006/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-007/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-008/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-009/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-010/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-011/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-012/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-013/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-014/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-015/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-016/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-017/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-018/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-019/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-020/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-021/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-022/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-023/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-024/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-025/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-026/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-027/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-028/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-029/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-030/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-031/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-001.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/ficha-002/chunk-002.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-000/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/orbit-031/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/natural-satellites/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/small-body-satellites/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/iau-mdc-showers/chunk-000.js",
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/.build/research/phase2b-modular/packages/iau-mdc-showers/chunk-001.js"
+        ]
+      },
+      "screenshot": "C:\\Users\\Pc\\Downloads\\sistema solar\\.build\\research\\phase2b-modular\\mobile-390x844.png",
+      "realDevice": false,
+      "realMobileValidated": false,
+      "physicalMemoryCertified": false,
+      "deviceClass": "mobile-emulation-390x844"
+    },
+    {
+      "type": "monolith",
+      "profile": "mobile",
+      "run": 3,
+      "readyMs": 10289.191899999976,
+      "memory": {
+        "process": {
+          "privateBytes": 1157210112,
+          "workingSetBytes": 1424678912,
+          "processCount": 7
+        },
+        "heap": {
+          "Documents": 2,
+          "JSEventListeners": 86,
+          "Nodes": 948,
+          "JSHeapUsedSize": 5303228,
+          "JSHeapTotalSize": 7987200
+        }
+      },
+      "maxObservedProcess": {
+        "privateBytes": 2153017344,
+        "workingSetBytes": 2197041152,
+        "processCount": 7
+      },
+      "performance": {
+        "frames": 120,
+        "fps": 59.59179619552784,
+        "meanFrameMs": 16.780833333482345,
+        "p95FrameMs": 16.899999999999636,
+        "maxFrameMs": 17.200000000000728,
+        "over500ms": 0
+      },
+      "observed": {
+        "consoleErrors": [],
+        "pageErrors": [],
+        "network": [],
+        "requestFailures": [],
+        "fileRequests": [
+          "file:///C:/Users/Pc/Downloads/sistema%20solar/sistema_solar.html"
+        ]
+      },
+      "realDevice": false,
+      "realMobileValidated": false,
+      "physicalMemoryCertified": false
+    }
+  ],
+  "summary": {
+    "modularRuns": 6,
+    "monolithRuns": 6,
+    "maxReadyMs": 43927.71789999999,
+    "minModularFPS": 59.43242038549564,
+    "maxResidentCatalogBytes": 285494477,
+    "maxObservedPrivateBytes": 3222908928,
+    "maxObservedWorkingSetBytes": 3458002944,
+    "memoryCaveat": "Máximo muestreado cada 500 ms en el árbol Chrome, no pico absoluto. Procesos nuevos no prueban caché de disco fría del SO.",
+    "zeroErrorsAndNetwork": true,
+    "realMobileValidated": false,
+    "physicalMemoryCertified": false,
+    "distributionApproval": "approved-modular-offline-by-user"
+  },
+  "pass": true
+}

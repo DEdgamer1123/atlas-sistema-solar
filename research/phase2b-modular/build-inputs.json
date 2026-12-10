@@ -1,0 +1,525 @@
+{
+  "schema": "atlas-phase2b-build-inputs/v1",
+  "policy": "Snapshot de inputs reales esbuild metafile:true, shell, toolchain y manifiestos. Toda la regresión debe conservar estos bytes. Este archivo no se incluye en su propio hash.",
+  "reproducibleBuild": true,
+  "buildSessionFile": "build-session.json",
+  "esbuildMetafile": true,
+  "esbuildInputs": {
+    "runtime": [
+      "research/phase2b-modular-browser-entry.js",
+      "src/identity-crosswalk.js",
+      "src/modular-binary.js"
+    ],
+    "positionWorker": [
+      "src/astro.js",
+      "src/catalog-position-worker.js",
+      "src/small-body.js"
+    ],
+    "app": [
+      "assets/2k_earth_clouds.jpg",
+      "assets/2k_earth_daymap.jpg",
+      "assets/2k_earth_nightmap.jpg",
+      "assets/2k_jupiter.jpg",
+      "assets/2k_mars.jpg",
+      "assets/2k_mercury.jpg",
+      "assets/2k_moon.jpg",
+      "assets/2k_neptune.jpg",
+      "assets/2k_saturn.jpg",
+      "assets/2k_saturn_ring_alpha.png",
+      "assets/2k_stars_milky_way.jpg",
+      "assets/2k_sun.jpg",
+      "assets/2k_uranus.jpg",
+      "assets/2k_venus_atmosphere.jpg",
+      "assets/2k_venus_surface.jpg",
+      "assets/callisto.jpg",
+      "assets/europa.jpg",
+      "assets/ganymede.jpg",
+      "assets/io.jpg",
+      "assets/manifest/textures-v3.json",
+      "assets/pluto.jpg",
+      "assets/titan.jpg",
+      "assets/triton.jpg",
+      "data/phase4/mwpotential2014-validation-v1.json",
+      "ephemeris/horizons-validation.json",
+      "node_modules/three/build/three.module.js",
+      "node_modules/three/examples/jsm/controls/OrbitControls.js",
+      "src/astro.js",
+      "src/camera-safety.js",
+      "src/catalog-layer.js",
+      "src/catalog-ui.js",
+      "src/data.js",
+      "src/ephemeris.js",
+      "src/galactic.js",
+      "src/galaxy-layer.js",
+      "src/gizmo.js",
+      "src/gravity-field.js",
+      "src/gravity-masses.json",
+      "src/gravity.js",
+      "src/identity-crosswalk.js",
+      "src/interior-layer.js",
+      "src/interiors-data.json",
+      "src/main.js",
+      "src/modular-binary.js",
+      "src/rotation-models.json",
+      "src/rotation.js",
+      "src/scene.js",
+      "src/small-body.js",
+      "src/sources.js",
+      "src/textures.js",
+      "src/time.js"
+    ]
+  },
+  "explicitInputs": [
+    "../sistema_solar.html",
+    "node_modules/@esbuild/win32-x64/esbuild.exe",
+    "node_modules/@esbuild/win32-x64/package.json",
+    "node_modules/esbuild/lib/main.js",
+    "node_modules/esbuild/package.json",
+    "node_modules/three/package.json",
+    "package-lock.json",
+    "package.json",
+    "research/phase2b-modular/packages/iau-mdc-showers/manifest.json",
+    "research/phase2b-modular/packages/identity/manifest.json",
+    "research/phase2b-modular/packages/natural-satellites/manifest.json",
+    "research/phase2b-modular/packages/small-body-satellites/manifest.json",
+    "research/phase2b-modular/packages/spk/manifest.json",
+    "research/phase2b-modular/reports/sbdb-packages.json",
+    "research/phase4/packages/gaia-dr3/manifest.json",
+    "src/build-phase2b-modular.mjs",
+    "src/phase2-evidence-lib.mjs",
+    "src/phase2b-bundle-lib.mjs",
+    "src/styles.css",
+    "src/template.html"
+  ],
+  "inputs": [
+    {
+      "path": "assets/2k_earth_clouds.jpg",
+      "bytes": 965676,
+      "sha256": "fffd7f68d41b37274822150e54a6ef605af1d3ec35624d9f628c3b896bfa42ed"
+    },
+    {
+      "path": "assets/2k_earth_daymap.jpg",
+      "bytes": 463087,
+      "sha256": "767ee1dc6eb3802699bfccf6f264880f8acd0b80de3191cd24984fe279b07b7c"
+    },
+    {
+      "path": "assets/2k_earth_nightmap.jpg",
+      "bytes": 255287,
+      "sha256": "c16fd1bc096ab91a5c5265c6ff9847c43f489f2e2ee790ccdbcbd03251cf3a5a"
+    },
+    {
+      "path": "assets/2k_jupiter.jpg",
+      "bytes": 498976,
+      "sha256": "b0f04d005350252636b0e3396fc592548cbd9e9126b269d32d5c6abd4b0e4f2b"
+    },
+    {
+      "path": "assets/2k_mars.jpg",
+      "bytes": 750547,
+      "sha256": "2d187f3e77a98eaa8cea5f4cc722f633c122ef170b9e94ace6b5fb6cbc3f8e01"
+    },
+    {
+      "path": "assets/2k_mercury.jpg",
+      "bytes": 872555,
+      "sha256": "5a5c80607f643496bac9a631e71957def35ed788895f18b678ac849c2b38e48a"
+    },
+    {
+      "path": "assets/2k_moon.jpg",
+      "bytes": 1053869,
+      "sha256": "2764ba6535ea0481a062846ee033cc7a909dae05b31a8fd13f3e98f3a7fd92bd"
+    },
+    {
+      "path": "assets/2k_neptune.jpg",
+      "bytes": 241580,
+      "sha256": "cb42ea82709741d28b0af44d8b283cbc6dbd0c521a7f0e1e1e010ade00977df6"
+    },
+    {
+      "path": "assets/2k_saturn.jpg",
+      "bytes": 199916,
+      "sha256": "54a900ca9bf7ab62e70f862852759abdf342e6d6436a95a2fe9ebdb6bcd3bbac"
+    },
+    {
+      "path": "assets/2k_saturn_ring_alpha.png",
+      "bytes": 12119,
+      "sha256": "4b0644b2f3ef259fd0bfaedd9dc52f9e7d9738f65f50363e8c4dd19f650d7334"
+    },
+    {
+      "path": "assets/2k_stars_milky_way.jpg",
+      "bytes": 251454,
+      "sha256": "ec2240e6f3784d962ab81609b228bfd470e87c86d1fed5e99134d4cd3de24239"
+    },
+    {
+      "path": "assets/2k_sun.jpg",
+      "bytes": 822427,
+      "sha256": "ff0f076ba65e03b5ab518451bc96699325be38e3ccbdd5869ee1c00f3a0c8816"
+    },
+    {
+      "path": "assets/2k_uranus.jpg",
+      "bytes": 77751,
+      "sha256": "d15239d46f82d3ea13d2b260b5b29b2a382f42f2916dae0694d0387b1204a09d"
+    },
+    {
+      "path": "assets/2k_venus_atmosphere.jpg",
+      "bytes": 229696,
+      "sha256": "225012ad4911730605c4e189ca2a3bf674fce50cc48aab4102b936b47d6991ac"
+    },
+    {
+      "path": "assets/2k_venus_surface.jpg",
+      "bytes": 885075,
+      "sha256": "dbe5db1c794a8ab4cbf7dd6bf193540c400fc833ce1e6cc399318aa68026278b"
+    },
+    {
+      "path": "assets/callisto.jpg",
+      "bytes": 473930,
+      "sha256": "cb1cc13b83cdfcadea3124d6fbbc7b442cf2ac410db463de38cbb83a20a4e764"
+    },
+    {
+      "path": "assets/europa.jpg",
+      "bytes": 316296,
+      "sha256": "2741783c585c54ea7a3b0165aa7a77c4afaa6da5dc36cdc28ffa606fd434532d"
+    },
+    {
+      "path": "assets/ganymede.jpg",
+      "bytes": 335648,
+      "sha256": "41518ac35c9200475dbef30d59e2d772bcce3f1a626565e1b36c726d161eb852"
+    },
+    {
+      "path": "assets/io.jpg",
+      "bytes": 292288,
+      "sha256": "578305aead161c485b5f9a0fdae756689a0f0ae9723e0b4d8df302f084e590e0"
+    },
+    {
+      "path": "assets/manifest/textures-v3.json",
+      "bytes": 12934,
+      "sha256": "9d92489ae99ecd9d783a13fbf3b3833da506ba3a43025be9e817608c5ad708b3"
+    },
+    {
+      "path": "assets/pluto.jpg",
+      "bytes": 1518488,
+      "sha256": "7d58cd5a5f328f5b0105867a6c59c396d0d43f6b677b37bd3c741d7df9fa72aa"
+    },
+    {
+      "path": "assets/titan.jpg",
+      "bytes": 73914,
+      "sha256": "f45a7a0332e4f8929b09e6873d46db3ef68a03c22aabe942bbdfdaaad7c5e5d2"
+    },
+    {
+      "path": "assets/triton.jpg",
+      "bytes": 1095425,
+      "sha256": "866161c5b16116df982daebfecd78f24cdd946d466feab65b1ece3197383f0e5"
+    },
+    {
+      "path": "data/phase4/mwpotential2014-validation-v1.json",
+      "bytes": 170398,
+      "sha256": "6505ade299729c3cfc73ffc14b2fe8e1f29e9ef391dc78acc5bf5999eacfc64d"
+    },
+    {
+      "path": "ephemeris/horizons-validation.json",
+      "bytes": 98860,
+      "sha256": "c6e0659252c0d309092fe4266a45959763ae1b2f49cf4301d117d6788b5e11e2"
+    },
+    {
+      "path": "node_modules/@esbuild/win32-x64/esbuild.exe",
+      "bytes": 11694592,
+      "sha256": "c7bee37877d0aa6a046e52783fa0a2cf1a9ce5579d68bb3083bda99d4bff18ef"
+    },
+    {
+      "path": "node_modules/@esbuild/win32-x64/package.json",
+      "bytes": 374,
+      "sha256": "89382df45735edcd917c492a810ab514920fa07d36c653cdc122bdfd8f526964"
+    },
+    {
+      "path": "node_modules/esbuild/lib/main.js",
+      "bytes": 97463,
+      "sha256": "61ec0ba144ff93f4bf0e96ad6fab6f430ede0aa13e27ace8063ed63ba416b3cd"
+    },
+    {
+      "path": "node_modules/esbuild/package.json",
+      "bytes": 3980,
+      "sha256": "9d0bc453f4e791553c4cc2298ba023b409241fd9801e494741666eb0f6051490"
+    },
+    {
+      "path": "node_modules/three/build/three.module.js",
+      "bytes": 1274691,
+      "sha256": "a97ec6852978949b7941c070b81292b842473a37549222353fa0a70c18d7285a"
+    },
+    {
+      "path": "node_modules/three/examples/jsm/controls/OrbitControls.js",
+      "bytes": 32250,
+      "sha256": "f260591ef315aa04888152e7f121865214e33fb54727145cf4e4445058db1297"
+    },
+    {
+      "path": "node_modules/three/package.json",
+      "bytes": 4167,
+      "sha256": "de347731cf61fe027c5123835804358c7386ff4374e32a7d8ec0654b86006a0d"
+    },
+    {
+      "path": "package-lock.json",
+      "bytes": 16112,
+      "sha256": "78899ceca5aa6eae8c7e9c619c74e552935d67c630e48ae572b70627631f10d4"
+    },
+    {
+      "path": "package.json",
+      "bytes": 3304,
+      "sha256": "57cf04a391f948e7a9dffae309afaaaa631b07b6d541e33a6368fdec37e9fb35"
+    },
+    {
+      "path": "research/phase2b-modular-browser-entry.js",
+      "bytes": 23988,
+      "sha256": "cc50fc0e9d580c8f9922a9944b3d5b439f0169b8367beeb4cee523e6f19715b9"
+    },
+    {
+      "path": "research/phase2b-modular/packages/iau-mdc-showers/manifest.json",
+      "bytes": 2792,
+      "sha256": "4cf31b0318801373834708f94be03af11cc6f2f135429417d51e59e868ac26d4"
+    },
+    {
+      "path": "research/phase2b-modular/packages/identity/manifest.json",
+      "bytes": 17000,
+      "sha256": "2eb9749a91b8b86b9e5f4d7a031ea89f1c9680c899a1d5878e421c92b9025d20"
+    },
+    {
+      "path": "research/phase2b-modular/packages/natural-satellites/manifest.json",
+      "bytes": 1736,
+      "sha256": "d668adcdc2401f88e4dd6d860c70bdb860db4cb09971ea7733a4a7359a36684a"
+    },
+    {
+      "path": "research/phase2b-modular/packages/small-body-satellites/manifest.json",
+      "bytes": 1837,
+      "sha256": "28c5419232a703bd65c9305570889b3b7810afdc0b4d2dd9409098a179b108fd"
+    },
+    {
+      "path": "research/phase2b-modular/packages/spk/manifest.json",
+      "bytes": 98013,
+      "sha256": "d054913e660e748d378a08f93c5e4761f309e7fef494fbfcf81a47ce5121497b"
+    },
+    {
+      "path": "research/phase2b-modular/reports/sbdb-packages.json",
+      "bytes": 173567,
+      "sha256": "6f0033b0aea7d83a3b83cffaee9c9e9123089942a59620d1195693b5fd05f91f"
+    },
+    {
+      "path": "research/phase4/packages/gaia-dr3/manifest.json",
+      "bytes": 2581,
+      "sha256": "d7bc9e801d9947236f6e7293213f7d4070465035ecf12841d3487919bf607a93"
+    },
+    {
+      "path": "src/astro.js",
+      "bytes": 8875,
+      "sha256": "ee7bc202d04cdf6b3878bbda05bf6c96e47d51e049c1883b91c2b0bc39a4eee5"
+    },
+    {
+      "path": "src/build-phase2b-modular.mjs",
+      "bytes": 13084,
+      "sha256": "af761f36c9854da1e95af880764bee6a87d43b36d8bbd408ada19109576a939d"
+    },
+    {
+      "path": "src/camera-safety.js",
+      "bytes": 1648,
+      "sha256": "ea2896f031ffcc3b37577ea9df2e2d85d0a3828f750732082f1748bec69f0551"
+    },
+    {
+      "path": "src/catalog-layer.js",
+      "bytes": 26840,
+      "sha256": "4d711fae58d47a6d313145cee4830ffe73b8e831adfac482b1ca2d241448a6af"
+    },
+    {
+      "path": "src/catalog-position-worker.js",
+      "bytes": 1507,
+      "sha256": "e7a3516ae77fb95af682e18dca229590d3a73498ef91912c24fb08db99e30f39"
+    },
+    {
+      "path": "src/catalog-ui.js",
+      "bytes": 28594,
+      "sha256": "33cdb72019f2140857fe5f6756b29c667d7db17aa9fd43bd9e9b74ff3df468e3"
+    },
+    {
+      "path": "src/data.js",
+      "bytes": 16695,
+      "sha256": "62787ca9d7a106ca5b7e32907430eff1d7c4a78754fd3c26ceca22709d38ad38"
+    },
+    {
+      "path": "src/ephemeris.js",
+      "bytes": 17461,
+      "sha256": "172b10d16119852fc8ce2b9e1a145238cbe0287cf64276c6c04ca24639ef4468"
+    },
+    {
+      "path": "src/galactic.js",
+      "bytes": 1784,
+      "sha256": "1e78152c374dc31029842d4442875756192183e33fcf119132148703e551a16a"
+    },
+    {
+      "path": "src/galaxy-layer.js",
+      "bytes": 4250,
+      "sha256": "adfee5e7991604a700f7c8f71a3ff37655e1877f3891d672dec279f8a78a307c"
+    },
+    {
+      "path": "src/gizmo.js",
+      "bytes": 1718,
+      "sha256": "ad7c3ff7acd8ec1fbb2784ed0bc9291c7171c1b2b517035c5784c9c7c98c8c71"
+    },
+    {
+      "path": "src/gravity-field.js",
+      "bytes": 7472,
+      "sha256": "3252a31ba9b29a990295fb65a8d93e41647eba18c0d488de82eddacac99e0067"
+    },
+    {
+      "path": "src/gravity-masses.json",
+      "bytes": 29396,
+      "sha256": "06711daa995bc518463d5d84f6c2238f09217f802053dd59feb53a2190a93ef3"
+    },
+    {
+      "path": "src/gravity.js",
+      "bytes": 6247,
+      "sha256": "8413d07d62f963f3f64ae6833ac6b3bca0688c2dc6b686394eeb1428dc501e0c"
+    },
+    {
+      "path": "src/identity-crosswalk.js",
+      "bytes": 2846,
+      "sha256": "c09acabbf10420d7116b9eea0ea5688c7403c9edb837a382a2204d2f1f953902"
+    },
+    {
+      "path": "src/interior-layer.js",
+      "bytes": 11281,
+      "sha256": "34315c2d7183eafa941cf6ced211ab6ef4933f8eab0094dd82005ca3a468e595"
+    },
+    {
+      "path": "src/interiors-data.json",
+      "bytes": 22275,
+      "sha256": "72c3c65e20909864f60b62ac063e38ae5cecd18d9b622146e5adc31a45677e44"
+    },
+    {
+      "path": "src/main.js",
+      "bytes": 46449,
+      "sha256": "e0d2e707647137b4f572de8186849e9403bde47e53d3d3123c1e072e2d06e51d"
+    },
+    {
+      "path": "src/modular-binary.js",
+      "bytes": 8517,
+      "sha256": "6090c5957e966c2f3872b9735e8ca19bca00f43ffaf6295223a635ccdbd80006"
+    },
+    {
+      "path": "src/phase2-evidence-lib.mjs",
+      "bytes": 7701,
+      "sha256": "6c35a6f381a4d84b8e50fdb939b8cbf805ec46c7c5ada6f74d2ed333c882987b"
+    },
+    {
+      "path": "src/phase2b-bundle-lib.mjs",
+      "bytes": 8077,
+      "sha256": "1c600c5ca64c14ee853a06488c1657c22fc47672f33de85e695dbb5b930235d9"
+    },
+    {
+      "path": "src/rotation-models.json",
+      "bytes": 18201,
+      "sha256": "7cec3ff1a4dfaeab5fb8b4608e54489f69ad1ac26bb726c42aa6e2a1250bbf6b"
+    },
+    {
+      "path": "src/rotation.js",
+      "bytes": 3596,
+      "sha256": "aaabac8560f37f560c88d4e81d51689daeaa56e0323acb93cac97d144ae775d8"
+    },
+    {
+      "path": "src/scene.js",
+      "bytes": 34607,
+      "sha256": "9ea93372171b238e91cde06753d7900c512c9006e20467143ec78fb6aa6b86cb"
+    },
+    {
+      "path": "src/small-body.js",
+      "bytes": 10306,
+      "sha256": "6479370edb3e40f37a4f16e40c225ecf490f47932a706e05f7e5db745c9f5f42"
+    },
+    {
+      "path": "src/sources.js",
+      "bytes": 8191,
+      "sha256": "63c88d150bdad0198b193237850361686b9b86cf156ba1be1340143d5e987d0e"
+    },
+    {
+      "path": "src/styles.css",
+      "bytes": 25748,
+      "sha256": "8a67f7d835fc00e4efe98bc90334d4dd8e8963ec831097e754de157d4949d11f"
+    },
+    {
+      "path": "src/template.html",
+      "bytes": 23374,
+      "sha256": "4852aaea35381e16008915a0b12c8547bb8e1381fecae41c6c980f6994a47c90"
+    },
+    {
+      "path": "src/textures.js",
+      "bytes": 1645,
+      "sha256": "0261d240c2e0088f3efa04189b58f4ecf16ad26a352772c80dd3c5b7de6f3e9d"
+    },
+    {
+      "path": "src/time.js",
+      "bytes": 2042,
+      "sha256": "3e533c395b13b273d9648cd876f04c8709448d2fa1a22153f5581b0de6913df0"
+    },
+    {
+      "path": "../sistema_solar.html",
+      "bytes": 468944154,
+      "sha256": "168fcab1d1addef1373e4901611f66a0129460de281af5402171d71b3b060c31"
+    }
+  ],
+  "inputHashesAfterSecondBuildUnchanged": true,
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "reproducibility": {
+    "consecutiveBuilds": 2,
+    "identical": true,
+    "fullBuildSHA256": "e0f6b16a90a024bf5eb91008c67abfb781bc6ee38c60504e467c1b399ed73544",
+    "first": {
+      "application": "8c91bd877c061851c34c54be3022dbc94119d0c1c8d60c80236ecc70e6edd1aa",
+      "positionWorker": "aa2f08ac8738c1f3af9ce247f0f94482df3fdc8278842f66b32964d3832e1f99",
+      "runtime": "941a2dbe3fd451cea5ee0b20e4fb6daed0e0b4d48ba7bb6afbf12488fc9272a6"
+    },
+    "second": {
+      "application": "8c91bd877c061851c34c54be3022dbc94119d0c1c8d60c80236ecc70e6edd1aa",
+      "positionWorker": "aa2f08ac8738c1f3af9ce247f0f94482df3fdc8278842f66b32964d3832e1f99",
+      "runtime": "941a2dbe3fd451cea5ee0b20e4fb6daed0e0b4d48ba7bb6afbf12488fc9272a6"
+    }
+  },
+  "generatedArtifacts": [
+    {
+      "path": "atlas-light.html",
+      "bytes": 16508376,
+      "sha256": "8c91bd877c061851c34c54be3022dbc94119d0c1c8d60c80236ecc70e6edd1aa"
+    },
+    {
+      "path": "manifest.js",
+      "bytes": 269407,
+      "sha256": "c3617bf2bdd6176350d408348e8496d70a34202468dcc7c0d7180fea8f10d6f2"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 361154,
+      "sha256": "960ad11aa1eb7ce1247b9fc99130ebad10d8f68fb327e637485962f67378988e"
+    },
+    {
+      "path": "modular-runtime.iife.js",
+      "bytes": 19917,
+      "sha256": "941a2dbe3fd451cea5ee0b20e4fb6daed0e0b4d48ba7bb6afbf12488fc9272a6"
+    },
+    {
+      "path": "position-worker.js",
+      "bytes": 6189,
+      "sha256": "aa2f08ac8738c1f3af9ce247f0f94482df3fdc8278842f66b32964d3832e1f99"
+    },
+    {
+      "path": "reports/distribution.json",
+      "bytes": 1481,
+      "sha256": "f4944a3694eb9e9f29dc2f1216815c7c15109d5f6912877e0b76e4ad09e8d196"
+    },
+    {
+      "path": "reports/esbuild-metafile.json",
+      "bytes": 26799,
+      "sha256": "4b59013c3e6b693edad37e8f94d909a4e4d3b72089f1439ac03f2edb029f61f5"
+    }
+  ],
+  "originalHTML": {
+    "bytes": 468944154,
+    "sha256": "168fcab1d1addef1373e4901611f66a0129460de281af5402171d71b3b060c31"
+  },
+  "realMobileValidated": false,
+  "physicalMemoryCertified": false
+}

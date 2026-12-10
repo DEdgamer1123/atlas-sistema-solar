@@ -1,0 +1,503 @@
+{
+  "schema": "atlas-interior-coverage-v1",
+  "policy": "21 registros Nivel A. La cobertura no se declara completa por contar geometrías. Las ausencias y bloqueos son explícitos.",
+  "records": [
+    {
+      "id": "sun",
+      "name": "Sol",
+      "canonicalId": "atlas:sun",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "sun-msfc-interior",
+        "sun-nssdc"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "mercury",
+      "name": "Mercurio",
+      "canonicalId": "atlas:mercury",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "mercury-genova-2019",
+        "mercury-nssdc"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "venus",
+      "name": "Venus",
+      "canonicalId": "atlas:venus",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "venus-oneill-2021"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "earth",
+      "name": "Tierra",
+      "canonicalId": "atlas:earth",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "earth-prem-1981",
+        "earth-nssdc"
+      ],
+      "reason": "Modelo PREM de cuatro capas composicionales con fuente congelada; promedio 1D, no medición única.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "mars",
+      "name": "Marte",
+      "canonicalId": "atlas:mars",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "mars-stahler-2021",
+        "mars-samuel-2023",
+        "mars-khan-2023"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "jupiter",
+      "name": "Júpiter",
+      "canonicalId": "atlas:jupiter",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "jupiter-militzer-2022"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "saturn",
+      "name": "Saturno",
+      "canonicalId": "atlas:saturn",
+      "interactiveModel": true,
+      "groupedModel": true,
+      "publishedAbsence": false,
+      "conformityStatus": "blocked-missing-complete-pressure-profile",
+      "sourceIds": [
+        "saturn-mankovich-2021"
+      ],
+      "reason": "Falta un perfil completo congelado con presión única publicada en cada interfaz; 1–10 Mbar no se convierte en isobara.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "uranus",
+      "name": "Urano",
+      "canonicalId": "atlas:uranus",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "ice-giants-militzer-2024",
+        "ice-giants-militzer-2024-fig05"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "neptune",
+      "name": "Neptuno",
+      "canonicalId": "atlas:neptune",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "ice-giants-militzer-2024",
+        "ice-giants-militzer-2024-fig05"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "ceres",
+      "name": "Ceres",
+      "canonicalId": "sbdb:20000001",
+      "interactiveModel": false,
+      "groupedModel": false,
+      "publishedAbsence": true,
+      "conformityStatus": "pending-independent-absence-interpretation",
+      "sourceIds": [
+        "ceres-sbdb"
+      ],
+      "reason": "El snapshot SBDB no contiene un modelo radial único. La ausencia es declarada solo para este snapshot y necesita aprobación independiente de si satisface la matriz Nivel A.",
+      "representation": {
+        "texture": false,
+        "mesh": false,
+        "catalogPoint": true
+      },
+      "layersButton": {
+        "show": true,
+        "action": "explain-absence"
+      },
+      "noModelText": "Sin modelo de diferenciación único publicado en este snapshot; no se infieren núcleo, capas, océano ni composición interna."
+    },
+    {
+      "id": "pluto",
+      "name": "Plutón",
+      "canonicalId": "atlas:pluto",
+      "interactiveModel": false,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "blocked-verified-core-source-unavailable",
+      "sourceIds": [
+        "pluto-mckinnon-2017",
+        "pluto-mcgovern-2024"
+      ],
+      "reason": "McGovern & Nguyen quedó metadata-only; McKinnon publica modelos no únicos pero no justifica convertir ≈900 km en el perfil exigido.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "explain-absence"
+      },
+      "noModelText": "Modelo interior no activado: falta documento completo congelado que respalde el núcleo ≈900 km y el perfil agrupado exigido; no se toma el centro de un rango."
+    },
+    {
+      "id": "haumea",
+      "name": "Haumea",
+      "canonicalId": "sbdb:20136108",
+      "interactiveModel": false,
+      "groupedModel": false,
+      "publishedAbsence": true,
+      "conformityStatus": "pending-independent-absence-interpretation",
+      "sourceIds": [
+        "haumea-sbdb"
+      ],
+      "reason": "El snapshot SBDB no contiene un modelo radial único. La ausencia es declarada solo para este snapshot y necesita aprobación independiente de si satisface la matriz Nivel A.",
+      "representation": {
+        "texture": false,
+        "mesh": false,
+        "catalogPoint": true
+      },
+      "layersButton": {
+        "show": true,
+        "action": "explain-absence"
+      },
+      "noModelText": "Sin modelo de diferenciación único publicado en este snapshot; no se infieren núcleo, capas, océano ni composición interna."
+    },
+    {
+      "id": "makemake",
+      "name": "Makemake",
+      "canonicalId": "sbdb:20136472",
+      "interactiveModel": false,
+      "groupedModel": false,
+      "publishedAbsence": true,
+      "conformityStatus": "pending-independent-absence-interpretation",
+      "sourceIds": [
+        "makemake-sbdb"
+      ],
+      "reason": "El snapshot SBDB no contiene un modelo radial único. La ausencia es declarada solo para este snapshot y necesita aprobación independiente de si satisface la matriz Nivel A.",
+      "representation": {
+        "texture": false,
+        "mesh": false,
+        "catalogPoint": true
+      },
+      "layersButton": {
+        "show": true,
+        "action": "explain-absence"
+      },
+      "noModelText": "Sin modelo de diferenciación único publicado en este snapshot; no se infieren núcleo, capas, océano ni composición interna."
+    },
+    {
+      "id": "eris",
+      "name": "Eris",
+      "canonicalId": "sbdb:20136199",
+      "interactiveModel": false,
+      "groupedModel": false,
+      "publishedAbsence": true,
+      "conformityStatus": "pending-independent-absence-interpretation",
+      "sourceIds": [
+        "eris-sbdb"
+      ],
+      "reason": "El snapshot SBDB no contiene un modelo radial único. La ausencia es declarada solo para este snapshot y necesita aprobación independiente de si satisface la matriz Nivel A.",
+      "representation": {
+        "texture": false,
+        "mesh": false,
+        "catalogPoint": true
+      },
+      "layersButton": {
+        "show": true,
+        "action": "explain-absence"
+      },
+      "noModelText": "Sin modelo de diferenciación único publicado en este snapshot; no se infieren núcleo, capas, océano ni composición interna."
+    },
+    {
+      "id": "moon",
+      "name": "Luna",
+      "canonicalId": "atlas:moon",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "moon-weber-2011",
+        "moon-nssdc"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "io",
+      "name": "Ío",
+      "canonicalId": "atlas:io",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "io-moore-2007"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "europa",
+      "name": "Europa",
+      "canonicalId": "atlas:europa",
+      "interactiveModel": false,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "blocked-full-chen-snapshot-unavailable",
+      "sourceIds": [
+        "europa-chen-2026",
+        "europa-howell-2021"
+      ],
+      "reason": "Chen et al. es metadata-only en este snapshot: Wiley 403, Sinica 404 y ESSO challenge. Howell sí está congelado, pero no basta para el perfil completo exigido.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "explain-absence"
+      },
+      "noModelText": "Modelo interior no activado: falta un snapshot completo verificable de Chen et al. para el núcleo e hidrosfera; no se sustituyen valores por registros indexados."
+    },
+    {
+      "id": "ganymede",
+      "name": "Ganimedes",
+      "canonicalId": "atlas:ganymede",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "ganymede-schubert-2004"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "callisto",
+      "name": "Calisto",
+      "canonicalId": "atlas:callisto",
+      "interactiveModel": true,
+      "groupedModel": true,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "callisto-anderson-2001"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "titan",
+      "name": "Titán",
+      "canonicalId": "atlas:titan",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "titan-petricca-2025",
+        "titan-goossens-2024"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    },
+    {
+      "id": "triton",
+      "name": "Tritón",
+      "canonicalId": "atlas:triton",
+      "interactiveModel": true,
+      "groupedModel": false,
+      "publishedAbsence": false,
+      "conformityStatus": "local-evidence-complete",
+      "sourceIds": [
+        "triton-gaeman-2012"
+      ],
+      "reason": "Modelo parcial o completo limitado a los snapshots enlazados; incertidumbres y campos desconocidos se conservan.",
+      "representation": {
+        "texture": true,
+        "mesh": true,
+        "catalogPoint": false
+      },
+      "layersButton": {
+        "show": true,
+        "action": "open-model"
+      },
+      "noModelText": null
+    }
+  ],
+  "realMobileValidated": false,
+  "physicalMemoryCertified": false,
+  "atlas100": false
+}

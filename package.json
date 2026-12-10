@@ -1,0 +1,48 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node src/build.mjs",
+    "test": "npm run test:node && npm run test:textures && npm run test:spk",
+    "test:node": "node src/test.mjs && node src/test-time.mjs && node src/test-gravity.mjs && node src/test-rotation.mjs && node src/test-small-body.mjs",
+    "test:textures": "python audit_textures.py",
+    "test:spk": "cd ephemeris/tests && node --no-warnings ./node-tests.mjs && node --no-warnings ./horizons-compare.mjs && node --no-warnings ./nbody-spk-energy.mjs && node --no-warnings ./esbuild-smoke.mjs",
+    "test:phase1": "node research/run-phase1.mjs",
+    "data:textures": "python process_scientific_textures.py && python audit_textures.py",
+    "data:rotation": "python extract_rotation_models.py && .\\ephemeris\\.venv\\Scripts\\python.exe generate_rotation_reference.py",
+    "data:phase2": "node src/snapshot-phase2.mjs acquire && node src/reconcile-phase2.mjs && node src/audit-phase2-sources.mjs",
+    "data:phase3:masses": "node src/create-phase3-masses.mjs",
+    "data:phase4:gaia": "node src/snapshot-phase4-gaia.mjs && node src/pack-phase4-gaia.mjs",
+    "verify:phase4:gaia": "node src/snapshot-phase4-gaia.mjs --verify",
+    "test:phase2:data": "node src/snapshot-phase2.mjs verify && node src/test-small-body.mjs",
+    "test:phase2:browser": "node research/run-phase2.mjs",
+    "test:phase2": "npm run test:phase2:data && node src/validate-phase2-horizons.mjs --offline --check && npm run test:phase2:browser",
+    "test:phase2b": "npm run test:phase2b:evidence && npm run test:phase2b:binary && npm run test:phase2b:browser",
+    "test:phase2b:evidence": "node src/test-phase2b-crosswalk.mjs && node --max-old-space-size=4096 src/test-phase2-massive.mjs && python verify_near_parabolic_mpmath.py && node --max-old-space-size=4096 src/verify-phase2-evidence.mjs",
+    "test:phase2b:near-parabolic": "python verify_near_parabolic_mpmath.py",
+    "test:phase2b2": "node --max-old-space-size=4096 research/run-phase2b2-qa.mjs",
+    "test:phase2b3:pure": "node src/test-catalog-picking.mjs",
+    "test:phase2b3:browser": "node --max-old-space-size=4096 research/run-phase2b3-qa.mjs",
+    "test:phase2b3": "npm run test:phase2b3:pure && npm run build:phase2b:modular && npm run test:phase2b3:browser",
+    "verify:phase2b3:closure": "node src/verify-phase2b3-closure.mjs",
+    "test:phase2b:binary": "node --max-old-space-size=8192 src/test-phase2b-catalog-binary.mjs",
+    "test:phase2b:browser": "node --max-old-space-size=4096 research/run-phase2b1-prototype.mjs --runs=3",
+    "test:features": "node src/test-gravity.mjs && node src/test-galaxy-layout.mjs && node src/test-galaxy-vertical.mjs && node src/test-phase5-camera.mjs",
+    "test:phase2b:modular": "node src/test-phase2b-identity.mjs && node --max-old-space-size=8192 src/test-phase2b-sbdb.mjs && node src/test-phase2b-aux.mjs",
+    "test:phase2b:modular:browser": "node --max-old-space-size=4096 research/run-phase2b-modular.mjs --runs=3",
+    "verify:phase2b:modular": "node --max-old-space-size=8192 src/verify-phase2b-modular.mjs",
+    "build:phase2b:modular": "node src/build-phase2b-modular.mjs",
+    "report:phase2b:modular": "node src/report-phase2b-modular.mjs",
+    "inventory:phase2b:code": "node src/create-phase2b-code-inventory.mjs",
+    "report:phase2b": "node --max-old-space-size=4096 src/report-phase2b.mjs",
+    "data:phase2:validate": ".\\ephemeris\\.venv\\Scripts\\python.exe generate_pluto_conics_reference.py && node src/validate-phase2-horizons.mjs"
+  },
+  "dependencies": {
+    "esbuild": "^0.28.2",
+    "three": "^0.164.1"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "playwright": "^1.58.2"
+  }
+}

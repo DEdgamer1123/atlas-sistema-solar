@@ -1,0 +1,16 @@
+{
+  "schema": "atlas-phase6-coverage-route/v1",
+  "route": "A-models-required",
+  "interactiveModels": 21,
+  "acceptedAbsences": 0,
+  "status": "selected",
+  "rationale": "Se elige la ruta A porque la revisión independiente concluyó models-required para Ceres, Haumea, Makemake y Eris. Los 21 cuerpos Nivel A deben tener modelos interactivos con fuentes completas. No se aprueba ninguna ausencia y no se adopta la ruta B.",
+  "independentReview": {
+    "status": "models-required",
+    "decisionPath": "research/phase6/ABSENCE_POLICY_DECISION.json",
+    "reviewPath": "research/phase6/ABSENCE_POLICY_REVIEW.json",
+    "reviewerWroteArtifact": false,
+    "note": "La revisión fue independiente; los artefactos actuales son transcripción del implementador porque el revisor era read-only. No se altera reviewerWroteArtifact."
+  },
+  "atlas100": false
+}

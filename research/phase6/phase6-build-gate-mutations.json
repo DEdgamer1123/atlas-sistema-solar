@@ -1,0 +1,206 @@
+{
+  "schema": "atlas-phase6-build-gate-mutations/v1",
+  "generatedAt": "2026-12-10T04:57:45.301Z",
+  "meaning": "Los casos verdes demuestran rechazo de mutaciones inválidas; no significan preparación científica ni independencia criptográfica.",
+  "matrix": {
+    "saturn-current-requires-interface-pressure": true,
+    "saturn-approval-without-pressure-rejected": true,
+    "saturn-numeric-without-evidence-rejected": true,
+    "all-giants-require-pressure-evidence": true,
+    "saturn-structured-fixture-valid": true,
+    "interactive-id-substitution-rejected": true,
+    "current-exact-id-list-rejected": true,
+    "interactive-without-mesh-rejected": true,
+    "absence-procedural-fixture-valid": true,
+    "absence-approved-without-real-review": true,
+    "absence-json-approval-without-valid-log": true,
+    "absence-decision-hash-link-required": true,
+    "absence-route-mixing-rejected": true,
+    "absence-models-required-procedural-valid": true,
+    "publication-current-fixture-valid": true,
+    "publication-old-build-new-inputs-rejected": true,
+    "publication-current-project-stale-rejected": true,
+    "build-gate-current-project-rejected": true
+  },
+  "results": {
+    "saturn-current-requires-interface-pressure": {
+      "pass": true,
+      "details": {
+        "failures": [
+          "Saturno sigue bloqueado: Falta un perfil completo congelado con presión única publicada en cada interfaz; 1–10 Mbar no se convierte en isobara.",
+          "Saturno/base/Región central y transición estable agrupadas: pressurePa debe ser numérico >0; texto/rango/null no es una presión de interfaz",
+          "Saturno/base/Región central y transición estable agrupadas: un rango no puede presentarse como isobara",
+          "Saturno/base/Región central y transición estable agrupadas: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Saturno/base/Envoltura convectiva exterior hasta 1 bar: falta pressureEvidence con sourceId y locator específicos de esta frontera"
+        ],
+        "missingNeedles": []
+      }
+    },
+    "saturn-approval-without-pressure-rejected": {
+      "pass": true,
+      "details": {
+        "failures": [
+          "Saturno/base/Región central y transición estable agrupadas: pressurePa debe ser numérico >0; texto/rango/null no es una presión de interfaz",
+          "Saturno/base/Región central y transición estable agrupadas: un rango no puede presentarse como isobara",
+          "Saturno/base/Región central y transición estable agrupadas: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Saturno/base/Envoltura convectiva exterior hasta 1 bar: falta pressureEvidence con sourceId y locator específicos de esta frontera"
+        ],
+        "missingNeedles": []
+      }
+    },
+    "saturn-numeric-without-evidence-rejected": {
+      "pass": true,
+      "details": {
+        "failures": [
+          "Saturno/base/Región central y transición estable agrupadas: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Saturno/base/Envoltura convectiva exterior hasta 1 bar: falta pressureEvidence con sourceId y locator específicos de esta frontera"
+        ],
+        "missingNeedles": []
+      }
+    },
+    "all-giants-require-pressure-evidence": {
+      "pass": true,
+      "details": {
+        "failures": [
+          "Júpiter/base/Región central uniforme: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Júpiter/base/Transición estable de núcleo diluido: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Júpiter/base/Hidrógeno metálico convectivo: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Júpiter/base/Región de lluvia de helio: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Júpiter/base/Envoltura molecular exterior: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Saturno sigue bloqueado: Falta un perfil completo congelado con presión única publicada en cada interfaz; 1–10 Mbar no se convierte en isobara.",
+          "Saturno/base/Región central y transición estable agrupadas: pressurePa debe ser numérico >0; texto/rango/null no es una presión de interfaz",
+          "Saturno/base/Región central y transición estable agrupadas: un rango no puede presentarse como isobara",
+          "Saturno/base/Región central y transición estable agrupadas: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Saturno/base/Envoltura convectiva exterior hasta 1 bar: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Urano/base/Núcleo rocoso: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Urano/base/C-N-H estable: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Urano/base/Agua/hidrógeno convectivo: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Urano/base/H-He exterior: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Neptuno/base/Núcleo rocoso: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Neptuno/base/C-N-H estable: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Neptuno/base/Agua/hidrógeno convectivo: falta pressureEvidence con sourceId y locator específicos de esta frontera",
+          "Neptuno/base/H-He exterior: falta pressureEvidence con sourceId y locator específicos de esta frontera"
+        ],
+        "missingNeedles": []
+      }
+    },
+    "saturn-structured-fixture-valid": {
+      "pass": true,
+      "details": []
+    },
+    "interactive-id-substitution-rejected": {
+      "pass": true,
+      "details": {
+        "failures": [
+          "IDs interactivos incorrectos; faltan=[europa,pluto]; sobran=[enceladus,rhea]",
+          "IDs en DATA incorrectos; faltan=[europa,pluto]; sobran=[enceladus,rhea]"
+        ],
+        "missingNeedles": []
+      }
+    },
+    "current-exact-id-list-rejected": {
+      "pass": true,
+      "details": {
+        "failures": [
+          "IDs interactivos incorrectos; faltan=[ceres,eris,europa,haumea,makemake,pluto]; sobran=[]",
+          "IDs en DATA incorrectos; faltan=[ceres,eris,europa,haumea,makemake,pluto]; sobran=[]"
+        ],
+        "missingNeedles": []
+      }
+    },
+    "interactive-without-mesh-rejected": {
+      "pass": true,
+      "details": {
+        "failures": [
+          "coverage.records[0]: modelo interactivo sin malla 3D declarada"
+        ],
+        "missingNeedles": []
+      }
+    },
+    "absence-procedural-fixture-valid": {
+      "pass": true,
+      "details": []
+    },
+    "absence-approved-without-real-review": {
+      "pass": true,
+      "details": {
+        "failures": [
+          "Artefacto independiente de revisión de ausencias ausente"
+        ],
+        "missingNeedles": []
+      }
+    },
+    "absence-json-approval-without-valid-log": {
+      "pass": true,
+      "details": {
+        "failures": [
+          "Hash/bytes del log de revisión no coinciden"
+        ],
+        "missingNeedles": []
+      }
+    },
+    "absence-decision-hash-link-required": {
+      "pass": true,
+      "details": {
+        "failures": [
+          "Hash de decisión no coincide con ABSENCE_POLICY_DECISION.json"
+        ],
+        "missingNeedles": []
+      }
+    },
+    "absence-route-mixing-rejected": {
+      "pass": true,
+      "details": {
+        "failures": [
+          "Decisión de ausencias no tiene estado models-required ni revisión escrita",
+          "ceres: falta model-required con justificación",
+          "haumea: falta model-required con justificación",
+          "makemake: falta model-required con justificación",
+          "eris: falta model-required con justificación",
+          "Revisión de ausencias no tiene estado models-required"
+        ],
+        "missingNeedles": []
+      }
+    },
+    "absence-models-required-procedural-valid": {
+      "pass": true,
+      "details": []
+    },
+    "publication-current-fixture-valid": {
+      "pass": true,
+      "details": {
+        "current": true,
+        "applicationSHA256": "86ed0b99b99852888c053c4fe0312a2f5020b86afa39bfae628ac4f26b29c243",
+        "buildInputsSHA256": "c6c69cfbf6b19afeb676d4e932975b031d5eb7c960b40db0179fed0f4f044c59",
+        "requiredGateInputs": 8
+      }
+    },
+    "publication-old-build-new-inputs-rejected": {
+      "pass": true,
+      "details": {
+        "message": "Inputs del build modificados tras la build: [{\"path\":\"src/current.txt\",\"expectedBytes\":13,\"actualBytes\":25,\"expectedSHA256\":\"9a050412f9097068907d6cd749559276b264dac5a660f1a88a49adc660fef5b0\",\"actualSHA256\":\"812c31404e22c2cb35505853f7205f23cc3fa00b988336d7ceda04d26ea65404\"}]\n\n1 !== 0\n",
+        "missingNeedles": []
+      }
+    },
+    "publication-current-project-stale-rejected": {
+      "pass": true,
+      "details": {
+        "message": "Inputs del build modificados tras la build: [{\"path\":\"package.json\",\"expectedBytes\":3304,\"actualBytes\":3690,\"expectedSHA256\":\"57cf04a391f948e7a9dffae309afaaaa631b07b6d541e33a6368fdec37e9fb35\",\"actualSHA256\":\"aa57414aa59b5ea2bf7f5515b0f3b73eb06ab2f8b0789eaab35a5bf87196dea6\"},{\"path\":\"src/build-phase2b-modular.mjs\",\"expectedBytes\":13084,\"actualBytes\":13724,\"expectedSHA256\":\"af761f36c9854da1e95af880764bee6a87d43b36d8bbd408ada19109576a939d\",\"actualSHA256\":\"f22f2be14dda1f15d7a4278f11b221ffb996210d884b6a7c713ace9663da4984\"},{\"path\":\"src/camera-safety.js\",\"expectedBytes\":1648,\"actualBytes\":3031,\"expectedSHA256\":\"ea2896f031ffcc3b37577ea9df2e2d85d0a3828f750732082f1748bec69f0551\",\"actualSHA256\":\"6d07e1e0c6e6a1e3b2c2b432a6eddfced1c7d2f1adee6fe9993feedec494ca86\"},{\"path\":\"src/catalog-layer.js\",\"expectedBytes\":26840,\"actualBytes\":27342,\"expectedSHA256\":\"4d711fae58d47a6d313145cee4830ffe73b8e831adfac482b1ca2d241448a6af\",\"actualSHA256\":\"4ae65bbef22be397e6739d80a836b6b27a32a8cafe9c9ae88f205085e42fe675\"},{\"path\":\"src/catalog-ui.js\",\"expectedBytes\":28594,\"actualBytes\":29723,\"expectedSHA256\":\"33cdb72019f2140857fe5f6756b29c667d7db17aa9fd43bd9e9b74ff3df468e3\",\"actualSHA256\":\"95488f0cac4673324ea6e06de80bf8c62a5ba80ab4594d75e843a5469abdddd9\"},{\"path\":\"src/data.js\",\"expectedBytes\":16695,\"actualBytes\":20279,\"expectedSHA256\":\"62787ca9d7a106ca5b7e32907430eff1d7c4a78754fd3c26ceca22709d38ad38\",\"actualSHA256\":\"7192d8dd0710abfbcbfeb9886f5c00e1c9a42cf414d115655cb1edffa338825c\"},{\"path\":\"src/galaxy-layer.js\",\"expectedBytes\":4250,\"actualBytes\":11884,\"expectedSHA256\":\"adfee5e7991604a700f7c8f71a3ff37655e1877f3891d672dec279f8a78a307c\",\"actualSHA256\":\"8c2afff58149a26c2d145250b16ae0c1d5125d8c3205c28b11c2aec5e2f34e0e\"},{\"path\":\"src/gravity.js\",\"expectedBytes\":6247,\"actualBytes\":7304,\"expectedSHA256\":\"8413d07d62f963f3f64ae6833ac6b3bca0688c2dc6b686394eeb1428dc501e0c\",\"actualSHA256\":\"97f53444fa3935d737aa4ff0829d00b520e3115e4706070742f51650a8b63a00\"},{\"path\":\"src/interior-layer.js\",\"expectedBytes\":11281,\"actualBytes\":19870,\"expectedSHA256\":\"34315c2d7183eafa941cf6ced211ab6ef4933f8eab0094dd82005ca3a468e595\",\"actualSHA256\":\"5a36a1999e0dc6db4779f88a3d74a1d3280384d42c4249516c0c97784e1b9958\"},{\"path\":\"src/interiors-data.json\",\"expectedBytes\":22275,\"actualBytes\":87813,\"expectedSHA256\":\"72c3c65e20909864f60b62ac063e38ae5cecd18d9b622146e5adc31a45677e44\",\"actualSHA256\":\"6318d82adcf562b5828452bc7d64fb4608c5aee378b832a6c41438b1a0969d6a\"},{\"path\":\"src/main.js\",\"expectedBytes\":46449,\"actualBytes\":68068,\"expectedSHA256\":\"e0d2e707647137b4f572de8186849e9403bde47e53d3d3123c1e072e2d06e51d\",\"actualSHA256\":\"65198cb1b24d8b744fab8795c94efd3f14d5ff233139dfe11880fe62130b9618\"},{\"path\":\"src/scene.js\",\"expectedBytes\":34607,\"actualBytes\":42722,\"expectedSHA256\":\"9ea93372171b238e91cde06753d7900c512c9006e20467143ec78fb6aa6b86cb\",\"actualSHA256\":\"58079df976f4d8a9503466d8da8f44e20013d53805aeedc8ac744fc6fb2c5f38\"},{\"path\":\"src/styles.css\",\"expectedBytes\":25748,\"actualBytes\":33783,\"expectedSHA256\":\"8a67f7d835fc00e4efe98bc90334d4dd8e8963ec831097e754de157d4949d11f\",\"actualSHA256\":\"9909d8eaa6905fa4ba7adc33e6994cb9c0544f10603731f6f2bd2735ef56ff00\"},{\"path\":\"src/template.html\",\"expectedBytes\":23374,\"actualBytes\":27165,\"expectedSHA256\":\"4852aaea35381e16008915a0b12c8547bb8e1381fecae41c6c980f6994a47c90\",\"actualSHA256\":\"470a382f7dce38e594ef11fa5449374503ed95245263f69aea6a8f95fab390ac\"}]\n\n14 !== 0\n",
+        "missingNeedles": []
+      }
+    },
+    "build-gate-current-project-rejected": {
+      "pass": true,
+      "details": {
+        "message": "Fase 6 no está lista para build/publicación:\n- IDs interactivos incorrectos; faltan=[ceres,eris,europa,haumea,makemake,pluto]; sobran=[]\n- IDs en DATA incorrectos; faltan=[ceres,eris,europa,haumea,makemake,pluto]; sobran=[]\n- saturn: blocked-missing-complete-pressure-profile — Falta un perfil completo congelado con presión única publicada en cada interfaz; 1–10 Mbar no se convierte en isobara.\n- ceres: pending-independent-absence-interpretation — El snapshot SBDB no contiene un modelo radial único. La ausencia es declarada solo para este snapshot y necesita aprobación independiente de si satisface la matriz Nivel A.\n- pluto: blocked-verified-core-source-unavailable — McGovern & Nguyen quedó metadata-only; McKinnon publica modelos no únicos pero no justifica convertir ≈900 km en el perfil exigido.\n- haumea: pending-independent-absence-interpretation — El snapshot SBDB no contiene un modelo radial único. La ausencia es declarada solo para este snapshot y necesita aprobación independiente de si satisface la matriz Nivel A.\n- makemake: pending-independent-absence-interpretation — El snapshot SBDB no contiene un modelo radial único. La ausencia es declarada solo para este snapshot y necesita aprobación independiente de si satisface la matriz Nivel A.\n- eris: pending-independent-absence-interpretation — El snapshot SBDB no contiene un modelo radial único. La ausencia es declarada solo para este snapshot y necesita aprobación independiente de si satisface la matriz Nivel A.\n- europa: blocked-full-chen-snapshot-unavailable — Chen et al. es metadata-only en este snapshot: Wiley 403, Sinica 404 y ESSO challenge. Howell sí está congelado, pero no basta para el perfil completo exigido.\n- Júpiter/base/Región central uniforme: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Júpiter/base/Transición estable de núcleo diluido: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Júpiter/base/Hidrógeno metálico convectivo: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Júpiter/base/Región de lluvia de helio: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Júpiter/base/Envoltura molecular exterior: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Saturno sigue bloqueado: Falta un perfil completo congelado con presión única publicada en cada interfaz; 1–10 Mbar no se convierte en isobara.\n- Saturno/base/Región central y transición estable agrupadas: pressurePa debe ser numérico >0; texto/rango/null no es una presión de interfaz\n- Saturno/base/Región central y transición estable agrupadas: un rango no puede presentarse como isobara\n- Saturno/base/Región central y transición estable agrupadas: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Saturno/base/Envoltura convectiva exterior hasta 1 bar: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Urano/base/Núcleo rocoso: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Urano/base/C-N-H estable: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Urano/base/Agua/hidrógeno convectivo: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Urano/base/H-He exterior: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Neptuno/base/Núcleo rocoso: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Neptuno/base/C-N-H estable: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Neptuno/base/Agua/hidrógeno convectivo: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Neptuno/base/H-He exterior: falta pressureEvidence con sourceId y locator específicos de esta frontera\n- Ruta A exige cero ausencias; hay 4\n\n28 !== 0\n",
+        "missingNeedles": []
+      }
+    }
+  },
+  "pass": true,
+  "applicationSHA256": "8c91bd877c061851c34c54be3022dbc94119d0c1c8d60c80236ecc70e6edd1aa",
+  "originalSHA256": "168fcab1d1addef1373e4901611f66a0129460de281af5402171d71b3b060c31",
+  "atlas100": false,
+  "realMobileValidated": false,
+  "physicalMemoryCertified": false
+}

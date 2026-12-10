@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="description" content="Atlas interactivo y autocontenido del Sistema Solar con órbitas JPL, escala real y fichas científicas citadas.">
+  <title>Atlas · Sistema Solar</title>
+  <style>/*__STYLES__*/</style>
+</head>
+<body>
+  <div id="loading" role="status" aria-live="polite">
+    <div class="loading-mark" aria-hidden="true"><i></i><b></b></div>
+    <p class="eyebrow">ATLAS / OBSERVATORIO NUMÉRICO</p>
+    <h1>Sistema Solar</h1>
+    <p id="loadingText">Preparando geometría y cartografía científica…</p>
+    <div class="loading-track"><span id="loadingBar"></span></div>
+    <small>Todo se ejecuta localmente. No se requiere conexión. La primera decodificación de más de 320 MiB de efemérides puede tardar alrededor de un minuto.</small>
+  </div>
+
+  <div id="app" class="app" hidden>
+    <header class="topbar">
+      <button id="catalogToggle" class="icon-button mobile-only" aria-label="Abrir catálogo" aria-controls="catalog" aria-expanded="false" title="Catálogo">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16"/></svg>
+      </button>
+      <div class="brand">
+        <svg class="brand-orbit" viewBox="0 0 36 36" aria-hidden="true"><circle cx="18" cy="18" r="3"/><ellipse cx="18" cy="18" rx="16" ry="7" transform="rotate(-32 18 18)"/><circle cx="31" cy="10" r="1.5"/></svg>
+        <div><strong>ATLAS</strong><span>SISTEMA SOLAR</span></div>
+      </div>
+      <div class="top-status">
+        <span class="status-line"><i id="runDot"></i><span id="runStatus">SIMULACIÓN ACTIVA</span></span>
+        <span id="modelBadge" class="model-badge">JPL SPK / CHEBYSHEV</span>
+      </div>
+      <div class="top-actions">
+        <button id="methodButton" class="text-button" aria-label="Abrir metodología"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 11v6M12 7.5v.5"/></svg><span>Metodología</span></button>
+        <button id="fullscreenButton" class="icon-button" aria-label="Pantalla completa" title="Pantalla completa"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M8 21H3v-5M16 21h5v-5"/></svg></button>
+        <button id="inspectorToggle" class="icon-button mobile-only" aria-label="Abrir ficha" aria-controls="inspector" aria-expanded="false" title="Ficha"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14v16H5zM8 8h8M8 12h8M8 16h5"/></svg></button>
+      </div>
+    </header>
+
+    <aside id="catalog" class="catalog" aria-label="Catálogo y visualización">
+      <div class="catalog-scroll">
+        <section class="control-section">
+          <div class="section-heading"><h2>Visualización</h2><span>01</span></div>
+          <label class="field-label" for="scaleMode">Escala espacial</label>
+          <div class="select-wrap"><select id="scaleMode"><option value="educational">Didáctica · comprimida</option><option value="true">Real · radios y distancias</option><option value="galactic">Contexto galáctico · Gaia DR3</option></select><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></div>
+          <p id="scaleNote" class="field-note">Distancias comprimidas y radios realzados para hacer visible todo el sistema.</p>
+          <label class="field-label" for="modelMode">Modelo de movimiento</label>
+          <div class="select-wrap"><select id="modelMode"><option value="ephemeris">JPL SPK · alta precisión</option><option value="kepler">JPL · Kepler aproximado</option><option value="nbody">N-cuerpos · Velocity Verlet</option></select><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></div>
+          <p id="modelNote" class="field-note">Coeficientes SPK oficiales · TDB · 1800-01-02 a 2050-12-31. Validados contra Horizons.</p>
+          <label class="field-label" for="viewMode">Ángulo de cámara</label>
+          <div class="select-wrap"><select id="viewMode"><option value="perspective">Oblicua · sistema completo</option><option value="top">Cenital · sobre la eclíptica</option><option value="edge">Rasante · borde de la eclíptica</option><option value="inner">Sistema interior</option><option value="outer">Sistema exterior</option></select><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></div>
+          <div class="switch-list">
+            <label><span>Órbitas</span><input id="orbitsToggle" type="checkbox" checked><i></i></label>
+            <label><span>Etiquetas</span><input id="labelsToggle" type="checkbox" checked><i></i></label>
+            <label><span>Cielo estelar</span><input id="starsToggle" type="checkbox" checked><i></i></label>
+            <label><span>Malla gravitatoria</span><input id="gravityToggle" type="checkbox"><i></i></label>
+            <label><span>Heliosfera</span><input id="heliosphereToggle" type="checkbox"><i></i></label>
+          </div>
+          <p id="gravityNote" class="field-note" hidden>Potencial newtoniano multiescala, altura logarítmica, no métrica de curvatura. Las masas desconocidas no se convierten en cero físico. La malla se oculta al enfocar un cuerpo y vuelve con la vista del sistema.</p>
+          <p id="heliosphereNote" class="field-note" hidden>Heliosfera: esquema idealizado y animado. Ámbar = viento solar; violeta = rayos cósmicos que se desvían o penetran. La cáscara exterior es la heliopausa; la interior, el choque de terminación; la franja entre ambas es la heliofunda. Modula la radiación; no es un escudo total ni una superficie medida. Se oculta al enfocar un cuerpo; usa «Ver heliosfera completa» para reencuadrarla.</p>
+          <button id="heliosphereViewButton" class="outline-button full-width" type="button" hidden style="margin-top:8px">Ver heliosfera completa</button>
+          <button id="overviewButton" class="outline-button full-width"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="3"/><ellipse cx="12" cy="12" rx="10" ry="4.5" transform="rotate(-30 12 12)"/></svg>Vista del sistema<span>⌂</span></button>
+        </section>
+
+        <section class="objects-section">
+          <div class="section-heading"><h2>Cuerpos</h2><span id="bodyCount">21</span></div>
+          <label class="search-box"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="bodySearch" type="search" placeholder="Buscar objeto" autocomplete="off" aria-label="Buscar objeto"></label>
+          <div id="bodyList" class="body-list"></div>
+        </section>
+
+        <section class="control-section" id="catalogSearchSection">
+          <div class="section-heading"><h2>Búsqueda global</h2><span id="catalogEntityCount">1.595.397</span></div>
+          <p id="catalogSnapshot" class="field-note snapshot-meta">Preparando fecha y unión canónica del snapshot…</p>
+          <p id="catalogUnionCounts" class="field-note snapshot-meta">Preparando cobertura por fuente y solapamientos…</p>
+          <p class="field-note snapshot-meta">Alcance: cuerpos orbitales SBDB, satélites y lluvias IAU MDC. Los meteoritos son muestras terrestres y la tapa de alcantarilla es un objeto cultural sin órbita publicada; no se les inventa una posición en el Sistema Solar.</p>
+          <label class="field-label" for="catalogTypeFilter">Filtrar por categoría</label>
+          <div class="select-wrap"><select id="catalogTypeFilter" aria-describedby="catalogSearchHelp">
+            <option value="">Sin filtro · búsqueda por alias</option>
+            <option value="planeta">Planetas</option>
+            <option value="enano">Planetas enanos</option>
+            <option value="luna">Lunas y satélites naturales</option>
+            <option value="asteroide">Asteroides</option>
+            <option value="cometa">Cometas</option>
+            <option value="tno">Objetos transneptunianos</option>
+            <option value="interestelar">Interestelares</option>
+            <option value="lluvia">Lluvias y flujos IAU MDC</option>
+          </select><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></div>
+          <label class="search-box" for="catalogSearchInput"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 5 5"/></svg><input id="catalogSearchInput" type="search" role="combobox" placeholder="Nombre, designación, alias o ID" autocomplete="off" aria-label="Buscar en todo el catálogo" aria-controls="catalogSearchResults" aria-describedby="catalogSearchHelp catalogSearchStatus" aria-autocomplete="list" aria-haspopup="listbox" aria-expanded="false"></label>
+          <p id="catalogSearchHelp" class="field-note">Calificadores: SBDB:, NAIF:, JPL:, CANONICAL:, TYPE: y PARENT:. La búsqueda por alias es exacta; TYPE: y PARENT: recorren el índice local bajo demanda. Las colisiones se muestran, no se resuelven solas.</p>
+          <p id="catalogSearchStatus" class="catalog-search-status" role="status" aria-live="polite" data-status="idle">Escribe una consulta y pulsa Enter.</p>
+          <div id="catalogSearchResults" class="catalog-search-results" role="listbox" aria-label="Resultados del catálogo" hidden></div>
+          <div id="catalogSearchPagination" class="catalog-search-pagination" hidden>
+            <button id="catalogSearchPrev" class="outline-button" type="button" aria-label="Resultados anteriores">← Anteriores</button>
+            <span id="catalogSearchPage" class="field-note"></span>
+            <button id="catalogSearchNext" class="outline-button" type="button" aria-label="Resultados siguientes">Siguientes →</button>
+          </div>
+        </section>
+
+        <section class="control-section" id="catalogLayerSection">
+          <div class="section-heading"><h2>Catálogo SBDB</h2><span id="catalogVisibleCount">0</span></div>
+          <div class="switch-list"><label><span>Puntos del catálogo</span><input id="catalogEnabled" type="checkbox" checked><i></i></label></div>
+          <label class="field-label" for="catalogLOD">LOD visible</label>
+          <div class="select-wrap"><select id="catalogLOD"><option value="25000">25.000 puntos</option><option value="50000">50.000 puntos</option><option value="100000" selected>100.000 puntos</option></select><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></div>
+          <label class="field-label" for="catalogScale">Escala del catálogo</label>
+          <div class="select-wrap"><select id="catalogScale"><option value="real" selected>Real · distancias científicas</option><option value="log">Logarítmica global opcional</option></select><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4 6 4 4 4-4"/></svg></div>
+          <p id="catalogCounts" class="field-note">visibles 0 / cargados 0 / empaquetados 1.593.317</p>
+          <p id="catalogRange" class="field-note">Preparando índice y bloques orbitales…</p>
+          <p id="catalogScaleNote" class="field-note">Escala real del catálogo: 1 UA = 20 unidades. El encuadre informa del LOD.</p>
+        </section>
+      </div>
+      <div class="catalog-foot"><span class="small-cross">+</span><p>Selecciona cualquier objeto en la escena o en el catálogo para consultar su ficha.</p></div>
+    </aside>
+
+    <main id="stage" class="stage" aria-label="Simulación tridimensional del Sistema Solar">
+      <div id="scene"></div>
+      <div id="labels" class="labels"></div>
+      <div class="scene-readout">
+        <span id="scaleReadout">VISTA DIDÁCTICA</span>
+        <strong id="distanceReadout">30,1 UA · NEPTUNO</strong>
+      </div>
+      <div id="gravityLegend" class="gravity-legend" hidden><span><math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mi>Φ</mi><mo>=</mo><mo>−</mo><munder><mo>∑</mo><mi>i</mi></munder><mfrac><mrow><mi>G</mi><msub><mi>M</mi><mi>i</mi></msub></mrow><mi>r</mi></mfrac></mrow></math></span><small>GLOBAL + POZOS NORMALIZADOS · VISUALIZACIÓN NEWTONIANA</small></div>
+      <canvas id="orientationGizmo" class="axis-key" width="120" height="84" role="img" aria-label="Orientación de cámara en tiempo real"></canvas>
+      <div id="heliosphereLegend" class="heliosphere-legend" hidden>
+        <span><i class="wind"></i>Viento solar</span>
+        <span><i class="cosmic"></i>Rayos cósmicos</span>
+        <span><i class="pause"></i>Heliopausa (esquema)</span>
+        <span><i class="shock"></i>Choque (esquema)</span>
+      </div>
+      <div class="scene-help"><span>Arrastrar · orbitar</span><span>Rueda · zoom</span><span>Doble clic · enfocar</span></div>
+      <div id="focusHint" class="focus-hint" hidden></div>
+      <div id="toast" class="toast" role="status" aria-live="polite"></div>
+      <div id="interiorLayerInfo" class="interior-layer-info" aria-live="polite" hidden></div>
+    </main>
+
+    <aside id="inspector" class="inspector" aria-label="Ficha científica">
+      <div class="inspector-head">
+        <div class="object-index"><span id="objectKind">PLANETA</span><span id="objectCode">03 / 21</span></div>
+        <h1 id="objectName" tabindex="-1">Tierra</h1>
+        <p id="objectType">Planeta terrestre · Sistema interior</p>
+        <div class="object-actions">
+          <button id="focusButton" class="primary-button"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="7"/><path d="M12 2v4M12 18v4M2 12h4M18 12h4"/></svg>Enfocar objeto</button>
+          <button id="closeFocusButton" class="icon-button" aria-label="Volver al sistema" title="Volver al sistema"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg></button>
+          <button id="layersButton" class="outline-button" type="button" hidden aria-expanded="false" aria-controls="interiorControls">Capas</button>
+        </div>
+        <p id="interiorAvailability" class="field-note" hidden></p>
+        <div id="interiorControls" hidden>
+          <label class="field-label" for="interiorSolution" id="interiorSolutionLabel" hidden>Solución de interior publicada</label>
+          <div class="select-wrap" id="interiorSolutionWrap" hidden><select id="interiorSolution" aria-label="Solución de interior publicada"><option value="">Selecciona una solución…</option></select></div>
+          <label class="field-label" for="interiorSeparation">Separación didáctica <output id="interiorSeparationValue" for="interiorSeparation">0%</output></label>
+          <input id="interiorSeparation" type="range" min="0" max="100" value="0" aria-label="Separación didáctica de capas">
+          <p class="field-note">Modelo parcial con fuentes e incertidumbre. Colores funcionales, no albedo. El corte frontal muestra las tapas de las capas; gira 180° para ver la superficie texturizada. Sin datos por capa: «No publicado en este snapshot», nunca cero inferido.</p>
+          <div id="interiorLegend" class="interior-legend" aria-label="Leyenda de capas"></div>
+          <div id="interiorScale" class="interior-scale" aria-label="Escala radial del modelo"></div>
+        </div>
+      </div>
+      <div class="tabs" role="tablist" aria-label="Información del objeto">
+        <button id="tab-overview" class="tab active" data-tab="overview" role="tab" aria-selected="true" aria-controls="inspectorContent" tabindex="0">Resumen</button>
+        <button id="tab-physical" class="tab" data-tab="physical" role="tab" aria-selected="false" aria-controls="inspectorContent" tabindex="-1">Física</button>
+        <button id="tab-layers" class="tab" data-tab="layers" role="tab" aria-selected="false" aria-controls="inspectorContent" tabindex="-1">Capas</button>
+        <button id="tab-orbit" class="tab" data-tab="orbit" role="tab" aria-selected="false" aria-controls="inspectorContent" tabindex="-1">Órbita</button>
+        <button id="tab-sources" class="tab" data-tab="sources" role="tab" aria-selected="false" aria-controls="inspectorContent" tabindex="-1">Fuentes</button>
+      </div>
+      <div id="inspectorContent" class="inspector-content" role="tabpanel" aria-labelledby="tab-overview" tabindex="0"></div>
+      <div class="inspector-foot"><span id="liveDot"></span><span id="inspectorLive">DISTANCIA CALCULADA EN TIEMPO DE SIMULACIÓN</span></div>
+    </aside>
+
+    <footer class="timeline">
+      <div class="transport">
+        <button id="reverseButton" class="icon-button" aria-label="Invertir dirección" title="Invertir dirección"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 7v10l8-5zM5 6v12M19 6v12"/></svg></button>
+        <button id="playButton" class="play-button" aria-label="Pausar" title="Reproducir / pausar (espacio)"><svg id="playIcon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg></button>
+        <button id="nowButton" class="text-button compact" title="Volver a la fecha actual">Ahora</button>
+      </div>
+      <div class="time-main">
+        <div class="time-meta"><label for="dateInput">FECHA DE SIMULACIÓN · TDB</label><input id="dateInput" type="date" min="1800-01-02" max="2050-12-31" value="2000-01-01" aria-label="Fecha de simulación en TDB"><span id="julianDate">JD(TDB) 2451545,0</span></div>
+        <div class="timeline-track"><input id="dateRange" type="range" min="0" max="1000" value="500" aria-label="Fecha entre 1800 y 2050"><div class="timeline-ticks"><span>1800</span><span>J2000</span><span>2050</span></div></div>
+      </div>
+      <div class="speed-control">
+        <div><label for="speedRange">VELOCIDAD</label><output id="speedOutput" for="speedRange">1 mes / s</output></div>
+        <input id="speedRange" type="range" min="0" max="7" step="1" value="4">
+        <div class="speed-ticks"><span>REAL</span><span>10 AÑOS/S</span></div>
+      </div>
+    </footer>
+  </div>
+
+  <dialog id="methodDialog" class="method-dialog" aria-labelledby="methodTitle">
+    <div class="dialog-head"><div><p class="eyebrow">ATLAS / DOCUMENTACIÓN</p><h2 id="methodTitle">Modelo, precisión y fuentes</h2></div><button id="closeMethod" class="icon-button" aria-label="Cerrar"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l16 16M20 4 4 20"/></svg></button></div>
+    <div class="dialog-content">
+      <section><h3>Efemérides SPK predeterminadas</h3><p>El modo predeterminado evalúa coeficientes Chebyshev SPK tipo 2 originales de NASA/JPL NAIF para los 17 objetos SPK. Ceres, Haumea, Makemake y Eris se añaden como cuerpos SBDB con propagación cónica separada, nunca como targets SPK inventados. Usa centros físicos, no el baricentro Tierra-Luna ni propagaciones de dos cuerpos como sustitutos. Los datos proceden de DE440, MAR099, JUP365, SAT441, URA184, NEP098 y PLU060; las ramas de Urano y Neptuno conservan sus referencias DE442 asociadas. Las posiciones y velocidades se calculan en AU y AU/día, ECLIPJ2000, mediante Clenshaw y derivada analítica.</p><p>Cobertura de la interfaz: <strong>1800-01-02 a 2050-12-31 TDB</strong>. PLU060 limita el inicio común y no se extrapola. Son vectores geométricos sin corrección de tiempo de luz, aberración o refracción. La fecha se interpreta como TDB. «Ahora» convierte desde UTC aplicando TAI−UTC, TT−TAI = 32,184 s y una corrección periódica TT→TDB; antes de 1972 se adopta calendario gregoriano proléptico TDB, no una escala UTC histórica inexistente.</p></section>
+      <section><h3>Validación y límites de la precisión</h3><p id="precisionReport"></p><p>Contra los BSP originales leídos con jplephem se verificaron cientos de estados y límites de registros; el máximo en esos límites fue 0,0000256 km. El asset conserva más de 320 MiB de coeficientes float64 sin re-muestreo ni ajuste. La comparación Horizons valida integración, marco, centros y versión, pero no mide el error absoluto del modelo dinámico JPL ni convierte la simulación en un servicio de navegación.</p></section>
+      <section><h3>Modo Kepler aproximado opcional</h3><p>La alternativa ligera propaga la tabla 1 de <em>Approximate Positions of the Planets</em> de JPL mediante la ecuación de Kepler. En ese modo la Tierra sigue el baricentro Tierra–Luna, Plutón utiliza elementos SBDB propagados con dos cuerpos y las lunas usan elementos medios sin precesión secular. Sus resultados no deben confundirse con los vectores SPK predeterminados.</p></section>
+      <section><h3>Modo N-cuerpos opcional</h3><p>Integra Sol, ocho planetas y Plutón como masas puntuales con gravedad newtoniana y Velocity Verlet (paso máximo 0,25 días), empleando parámetros GM de DE440. El estado se reinicia desde los vectores SPK al cambiar de modo o editar la fecha. Las lunas continúan siguiendo SPK y no devuelven gravitación al integrador. No incluye relatividad general, achatamientos, mareas ni asteroides. Sus estados integrados no son efemérides JPL ni deben compararse en precisión con DE440/DE441.</p></section>
+      <section><h3>Escala y apariencia</h3><p><strong>Didáctica:</strong> <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><msub><mi>a</mi><mtext>pantalla</mtext></msub><mo>=</mo><mn>20</mn><mspace width="0.2em"/><msubsup><mi>a</mi><mtext>UA</mtext><mn>0,55</mn></msubsup></mrow></math>, con una compresión independiente para las órbitas satelitales y radios realzados. Las trayectorias conservan su orientación y su fracción r/a, pero no distancias absolutas ni proporciones entre tamaños.</p><p><strong>Real:</strong> una única conversión para posiciones y radios volumétricos medios. Los objetos son muy pequeños en la vista general: usa el catálogo y «Enfocar objeto». Los blancos de selección y las etiquetas son ayudas de interfaz, no geometría física.</p><p>La iluminación conserva la dirección Sol–objeto, pero la exposición se ajusta para visibilidad; no representa flujo radiométrico absoluto. Polos y primeros meridianos dependientes de TDB según NAIF pck00011 / IAU WGCCRE, con términos periódicos y época J2000. Tierra y Luna conservan los modelos anteriores incluidos por NAIF; no se presentan como IERS de alta precisión ni se propaga su incertidumbre. No se simulan meteorología, actividad solar ni evolución de texturas. Plutón usa PIA11707; Plutón y Tritón declaran sus máscaras de cobertura y relleno gris neutro, nunca como terreno observado.</p></section>
+      <section><h3>Malla gravitatoria multiescala y cámaras</h3><p>La malla representa el potencial newtoniano <math xmlns="http://www.w3.org/1998/Math/MathML"><mrow><mo>−</mo><munder><mo>∑</mo><mi>i</mi></munder><mfrac><mrow><mi>G</mi><msub><mi>M</mi><mi>i</mi></msub></mrow><mi>r</mi></mfrac></mrow></math> con suavizado publicado o de resolución, una sola superficie continua con los 35 pozos medidos, 480×480 divisiones y un borde radial desvanecido. <strong>No es una métrica de curvatura</strong> ni una caída física de los cuerpos. Seleccionar o enfocar no cambia la malla ni elimina masas: contribuyen los cuerpos Nivel A con GM publicado y los 18 GM de SBDB, sin duplicar identidades. Los 35 pozos se suman sobre la misma malla con amplitud y ancho normalizados para que todos sean visibles; no comparan profundidades físicas entre cuerpos. Hay 0 masas estimadas y 1.593.299 desconocidas fuera de la suma, no convertidas en cero físico.</p><p>El campo se evalúa en GPU con un octree/Barnes–Hut y θ=0,5 predeclarado. La comparación contra suma directa usa 10.000 puntos estratificados: p99 de potencial y fuerza ≤1 %, máximo de potencial ≤5 %. Estas cotas miden la aproximación numérica, no la exactitud física del modelo dinámico ni de las efemérides.</p><p>Las cámaras cenital, oblicua y rasante se refieren a la eclíptica J2000. Las vistas interior y exterior cambian el encuadre, no la escala ni la posición calculada de los objetos.</p></section>
+      <section><h3>Contexto galáctico</h3><p>El modo separado usa 51.983 posiciones Gaia DR3 con paralaje &gt;20 mas, consulta congelada sin LIMIT y orden random_index verificado. Las transformaciones ECLIPJ2000→ICRS→galáctica se validan con ida/vuelta y vectores publicados. Las 24.260 velocidades radiales ausentes permanecen desconocidas, nunca cero.</p><p>La órbita mostrada es un escenario 3D idealizado con MWPotential2014 (Galpy 1.12.0) y oscilación vertical W=7,25 km/s de Schönrich et al. 2010, no una solución observacional del movimiento solar; la órbita circular previa se conserva como referencia congelada. La componente vertical se exagera ×20 solo en presentación; los datos científicos conservan kpc reales. Su reloj en millones de años es un time-lapse de presentación controlado por play/pausa, dirección y velocidad; no es la fecha TDB local. El HUD muestra ambos valores para evitar confundirlos. La energía se mide durante 250 Myr y se publica junto con los límites. La muestra Gaia es local (pc heliocéntricos, distancia <50 pc) y se traslada como inset con el Sol; no es un mapa de toda la Vía Láctea. La órbita galactocéntrica se convierte de kpc a pc antes de dibujarse. El bulbo y el disco son un esquema del potencial, no una imagen observacional. El pequeño orrery que acompaña al marcador es un esquema no a escala del Sistema Solar; no pretende representar las posiciones planetarias reales a escala galáctica.</p></section>
+      <section><h3>Heliosfera</h3><p>La capa «Heliosfera» es un esquema de presentación de la burbuja solar, ahora animado con viento solar y rayos cósmicos galácticos. La heliopausa real tiene una forma asimétrica y no es una superficie esférica medida; no se usa como dato de frontera. La cáscara exterior representa la heliopausa y la interior el choque de terminación; la franja entre ambas es la heliofunda. Las partículas ámbar representan viento solar; las violetas, rayos cósmicos que se desvían o penetran parcialmente. La heliosfera <strong>modula</strong> el flujo de rayos cósmicos: no es un escudo total ni una capa sólida.</p></section>
+      <section><h3>Fuentes científicas principales</h3><div id="globalSources" class="global-sources"></div><p class="source-note">Datos consultados el 23 de noviembre de 2026. NSSDCA advierte que sus fichas compilan valores redondeados de fuentes heterogéneas. Las constantes nominales IAU no son mediciones instantáneas. Para efemérides de alta fidelidad, utilizar JPL Horizons.</p></section>
+      <section><h3>Atajos</h3><p><kbd>Espacio</kbd> pausa · <kbd>F</kbd> enfoca · <kbd>Inicio</kbd> sistema · <kbd>←</kbd> <kbd>→</kbd> desplaza un día · <kbd>Esc</kbd> cierra paneles.</p></section>
+      <section><h3>Créditos de software</h3><p>Three.js r164 (MIT), empaquetado en este documento. Texturas Solar System Scope (CC BY 4.0), Celestia Project y autores por imagen (licencias indicadas en las fichas), LPI / Paul Schenk / Voyager 2 (CC BY 4.0) y NASA/JHUAPL/SwRI / New Horizons. Se han reducido de tamaño e incrustado; no se implica respaldo institucional.</p></section>
+    </div>
+  </dialog>
+  <script id="jplPayload" type="application/octet-stream">/*__JPL_PAYLOAD__*/</script>
+  <script>/*__SCRIPT__*/</script>
+</body>
+</html>

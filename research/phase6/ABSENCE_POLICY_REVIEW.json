@@ -1,0 +1,28 @@
+{
+  "schema": "atlas-phase6-absence-policy-review/v1",
+  "status": "models-required",
+  "independent": true,
+  "reviewer": "reviewer-session-ses_dbca6d3a0ffeTllQ7Px5avb5I4",
+  "reviewedAt": "2026-12-04T23:00:00.000Z",
+  "decision": {
+    "path": "research/phase6/ABSENCE_POLICY_DECISION.json",
+    "sha256": "35467e6f0e97c0d116b7c206e94b23c6d8eab36c1b20cfc6a7e23abb8fdd9294"
+  },
+  "log": {
+    "path": "logs/phase6-absence-policy/review.log",
+    "sha256": "3429830d4c70254ebe918c7d90e3657ba41aec3c5479cd510c1f1ec5324b8fa6",
+    "bytes": 747
+  },
+  "proceduralIndependence": {
+    "codeEditedByReviewer": false,
+    "dataEditedByReviewer": false,
+    "testsEditedByReviewer": false,
+    "thresholdsChangedByReviewer": false,
+    "implementerApproved": false,
+    "reviewerWroteArtifact": false,
+    "declaration": "La independencia es procedural, no criptográfica."
+  },
+  "artifactCreation": "Transcripción materializada por el implementador de una revisión independiente completada. El revisor era read-only y no escribió ni aprobó este archivo.",
+  "note": "Decisión negativa: se requieren modelos. Los hashes enlazan la transcripción y el log; no prueban identidad, autoría ni independencia criptográfica.",
+  "atlas100": false
+}

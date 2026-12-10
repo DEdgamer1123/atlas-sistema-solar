@@ -1,0 +1,382 @@
+{
+  "schema": "atlas-texture-manifest/v1",
+  "generatedAt": "2026-11-24T03:31:07.153588+00:00",
+  "colorSpace": "sRGB",
+  "projection": "equirectangular 2:1; norte arriba según el producto de origen",
+  "policies": {
+    "albedo": "No se admiten fondos negros de no-datos. El negro físico local puede conservarse.",
+    "partial": "Albedo parcial con máscara de cobertura y relleno neutro declarado; nunca implica observación.",
+    "night": "Se admite fondo oscuro físico o de iluminación nocturna.",
+    "alpha": "El negro representa transparencia, no albedo.",
+    "background": "Panorama de cielo; no es geometría galáctica tridimensional."
+  },
+  "bodies": {
+    "pluto": {
+      "role": "partial",
+      "product": "PIA11707",
+      "title": "Pluto Color Map",
+      "publisher": "NASA/JHUAPL/SwRI — New Horizons Ralph/MVIC",
+      "url": "https://photojournal.jpl.nasa.gov/catalog/PIA11707",
+      "downloadURL": "https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia11/pia11707/PIA11707.jpg",
+      "license": "NASA image use policy; crédito obligatorio conservado",
+      "coverageWarning": "Mosaico global con cobertura y resolución variables. Las zonas no observadas se muestran en gris neutro, no como terreno cartografiado.",
+      "sourceFile": "assets/source/PIA11707.jpg",
+      "sourceSHA256": "e36f3daa1b3b0e911418ff830ddccf8b63e10a082c6ccc96eb7d8170991962d6",
+      "albedoFile": "assets/pluto.jpg",
+      "albedoSHA256": "7d58cd5a5f328f5b0105867a6c59c396d0d43f6b677b37bd3c741d7df9fa72aa",
+      "coverageFile": "assets/pluto-coverage.png",
+      "coverageSHA256": "a6d9401cc306b3c0fefe72361014b7dfc4428b2a60aebd82249b0c89b8f48724",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "blackThresholdMaxRGB": 6,
+      "observedFraction": 0.69765806,
+      "unobservedFraction": 0.30234194,
+      "neutralFillRGB": [
+        116,
+        116,
+        116
+      ],
+      "fillMethod": "Luminancia Rec.709 media de píxeles observados; gris constante solo en componentes negros conectados con el borde. Sin interpolación ni geología sintética."
+    },
+    "triton": {
+      "role": "partial",
+      "product": "Triton global Voyager 2 color mosaic (distribución LPI/Paul Schenk)",
+      "title": "Triton Global Mosaic",
+      "publisher": "NASA Voyager 2 / Paul Schenk / Lunar and Planetary Institute",
+      "url": "https://www.lpi.usra.edu/icy_moons/neptune/triton/",
+      "license": "CC BY 4.0 según la página de distribución; crédito conservado",
+      "coverageWarning": "Voyager 2 no observó gran parte del hemisferio norte. El gris neutro declara ausencia de cobertura; no es albedo medido ni una reconstrucción del norte.",
+      "sourceFile": "assets/source/triton-voyager-lpi.jpg",
+      "sourceSHA256": "ff533af3163f53cc5560cd983cfe0f06b1c2cd0f3db36518d4c5cc5f5ddfeabb",
+      "albedoFile": "assets/triton.jpg",
+      "albedoSHA256": "866161c5b16116df982daebfecd78f24cdd946d466feab65b1ece3197383f0e5",
+      "coverageFile": "assets/triton-coverage.png",
+      "coverageSHA256": "e934ff91d0736061b851e50fd86e2c9b7ad58968a2a24134188e05a72aab7628",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "blackThresholdMaxRGB": 6,
+      "observedFraction": 0.6142869,
+      "unobservedFraction": 0.3857131,
+      "neutralFillRGB": [
+        156,
+        156,
+        156
+      ],
+      "fillMethod": "Luminancia Rec.709 media de píxeles observados; gris constante solo en componentes negros conectados con el borde. Sin interpolación ni geología sintética."
+    }
+  },
+  "activeTextures": {
+    "sun": {
+      "file": "2k_sun.jpg",
+      "role": "albedo",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 822427,
+      "sha256": "ff0f076ba65e03b5ab518451bc96699325be38e3ccbdd5869ee1c00f3a0c8816",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "mercury": {
+      "file": "2k_mercury.jpg",
+      "role": "albedo",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 872555,
+      "sha256": "5a5c80607f643496bac9a631e71957def35ed788895f18b678ac849c2b38e48a",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "venusSurface": {
+      "file": "2k_venus_surface.jpg",
+      "role": "albedo",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 885075,
+      "sha256": "dbe5db1c794a8ab4cbf7dd6bf193540c400fc833ce1e6cc399318aa68026278b",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "venusAtmosphere": {
+      "file": "2k_venus_atmosphere.jpg",
+      "role": "albedo",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 229696,
+      "sha256": "225012ad4911730605c4e189ca2a3bf674fce50cc48aab4102b936b47d6991ac",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "earthDay": {
+      "file": "2k_earth_daymap.jpg",
+      "role": "albedo",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 463087,
+      "sha256": "767ee1dc6eb3802699bfccf6f264880f8acd0b80de3191cd24984fe279b07b7c",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "earthNight": {
+      "file": "2k_earth_nightmap.jpg",
+      "role": "night",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 255287,
+      "sha256": "c16fd1bc096ab91a5c5265c6ff9847c43f489f2e2ee790ccdbcbd03251cf3a5a",
+      "exactBlackFractionMaxRGB2": 1.6689300537109375e-05,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "earthClouds": {
+      "file": "2k_earth_clouds.jpg",
+      "role": "alpha",
+      "sourceKey": "textures",
+      "projection": "equirectangular",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 965676,
+      "sha256": "fffd7f68d41b37274822150e54a6ef605af1d3ec35624d9f628c3b896bfa42ed",
+      "exactBlackFractionMaxRGB2": 0.09893369674682617,
+      "borderBlackFractionMaxRGB6": 0.0009336471557617188
+    },
+    "mars": {
+      "file": "2k_mars.jpg",
+      "role": "albedo",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 750547,
+      "sha256": "2d187f3e77a98eaa8cea5f4cc722f633c122ef170b9e94ace6b5fb6cbc3f8e01",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "jupiter": {
+      "file": "2k_jupiter.jpg",
+      "role": "albedo",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 498976,
+      "sha256": "b0f04d005350252636b0e3396fc592548cbd9e9126b269d32d5c6abd4b0e4f2b",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "saturn": {
+      "file": "2k_saturn.jpg",
+      "role": "albedo",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 199916,
+      "sha256": "54a900ca9bf7ab62e70f862852759abdf342e6d6436a95a2fe9ebdb6bcd3bbac",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "saturnRing": {
+      "file": "2k_saturn_ring_alpha.png",
+      "role": "alpha",
+      "sourceKey": "textures",
+      "projection": "radial-strip",
+      "dimensions": [
+        2048,
+        125
+      ],
+      "bytes": 12119,
+      "sha256": "4b0644b2f3ef259fd0bfaedd9dc52f9e7d9738f65f50363e8c4dd19f650d7334",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "uranus": {
+      "file": "2k_uranus.jpg",
+      "role": "albedo",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 77751,
+      "sha256": "d15239d46f82d3ea13d2b260b5b29b2a382f42f2916dae0694d0387b1204a09d",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "neptune": {
+      "file": "2k_neptune.jpg",
+      "role": "albedo",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 241580,
+      "sha256": "cb42ea82709741d28b0af44d8b283cbc6dbd0c521a7f0e1e1e010ade00977df6",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "pluto": {
+      "file": "pluto.jpg",
+      "role": "partial",
+      "sourceKey": "plutoTexture",
+      "coverageFile": "pluto-coverage.png",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "bytes": 1518488,
+      "sha256": "7d58cd5a5f328f5b0105867a6c59c396d0d43f6b677b37bd3c741d7df9fa72aa",
+      "exactBlackFractionMaxRGB2": 3.0159950256347656e-05,
+      "borderBlackFractionMaxRGB6": 1.1920928955078125e-07,
+      "coverageSHA256": "a6d9401cc306b3c0fefe72361014b7dfc4428b2a60aebd82249b0c89b8f48724",
+      "observedFraction": 0.6976580619812012,
+      "neutralFillMeanAbsoluteError": 0.02089388914035594,
+      "neutralFillP999AbsoluteError": 5.0
+    },
+    "moon": {
+      "file": "2k_moon.jpg",
+      "role": "albedo",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 1053869,
+      "sha256": "2764ba6535ea0481a062846ee033cc7a909dae05b31a8fd13f3e98f3a7fd92bd",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "io": {
+      "file": "io.jpg",
+      "role": "albedo",
+      "sourceKey": "celestia",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 292288,
+      "sha256": "578305aead161c485b5f9a0fdae756689a0f0ae9723e0b4d8df302f084e590e0",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "europa": {
+      "file": "europa.jpg",
+      "role": "albedo",
+      "sourceKey": "celestia",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 316296,
+      "sha256": "2741783c585c54ea7a3b0165aa7a77c4afaa6da5dc36cdc28ffa606fd434532d",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "ganymede": {
+      "file": "ganymede.jpg",
+      "role": "albedo",
+      "sourceKey": "celestia",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 335648,
+      "sha256": "41518ac35c9200475dbef30d59e2d772bcce3f1a626565e1b36c726d161eb852",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "callisto": {
+      "file": "callisto.jpg",
+      "role": "albedo",
+      "sourceKey": "celestia",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 473930,
+      "sha256": "cb1cc13b83cdfcadea3124d6fbbc7b442cf2ac410db463de38cbb83a20a4e764",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "titan": {
+      "file": "titan.jpg",
+      "role": "albedo",
+      "sourceKey": "celestia",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 73914,
+      "sha256": "f45a7a0332e4f8929b09e6873d46db3ef68a03c22aabe942bbdfdaaad7c5e5d2",
+      "exactBlackFractionMaxRGB2": 0.0,
+      "borderBlackFractionMaxRGB6": 0.0
+    },
+    "triton": {
+      "file": "triton.jpg",
+      "role": "partial",
+      "sourceKey": "tritonTexture",
+      "coverageFile": "triton-coverage.png",
+      "dimensions": [
+        4096,
+        2048
+      ],
+      "bytes": 1095425,
+      "sha256": "866161c5b16116df982daebfecd78f24cdd946d466feab65b1ece3197383f0e5",
+      "exactBlackFractionMaxRGB2": 4.5299530029296875e-06,
+      "borderBlackFractionMaxRGB6": 0.0,
+      "coverageSHA256": "e934ff91d0736061b851e50fd86e2c9b7ad58968a2a24134188e05a72aab7628",
+      "observedFraction": 0.6142868995666504,
+      "neutralFillMeanAbsoluteError": 0.013977023089409185,
+      "neutralFillP999AbsoluteError": 4.0
+    },
+    "stars": {
+      "file": "2k_stars_milky_way.jpg",
+      "role": "background",
+      "sourceKey": "textures",
+      "dimensions": [
+        2048,
+        1024
+      ],
+      "bytes": 251454,
+      "sha256": "ec2240e6f3784d962ab81609b228bfd470e87c86d1fed5e99134d4cd3de24239",
+      "exactBlackFractionMaxRGB2": 0.716576099395752,
+      "borderBlackFractionMaxRGB6": 0.8548994064331055
+    }
+  },
+  "legacyExcluded": [
+    {
+      "file": "assets/pluto-color.jpg",
+      "reason": "PIA19956: extensas regiones negras de no-datos; no se usa como albedo activo."
+    },
+    {
+      "file": "assets/triton-full.jpg",
+      "reason": "Original conservado solo como evidencia; no se incrusta sin máscara ni relleno."
+    }
+  ]
+}

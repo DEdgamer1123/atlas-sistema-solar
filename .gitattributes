@@ -1,0 +1,2 @@
+* text=auto
+preview/atlas-v3/packages/** filter=lfs diff=lfs merge=lfs -text

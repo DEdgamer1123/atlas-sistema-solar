@@ -1,0 +1,351 @@
+{
+  "schema": "atlas-phase6-pure-qa/v3",
+  "generatedAt": "2026-12-10T03:17:35.138Z",
+  "mode": "full",
+  "applicationSource": "src/interiors-data.json + src/interior-layer.js",
+  "applicationSHA256": "8c91bd877c061851c34c54be3022dbc94119d0c1c8d60c80236ecc70e6edd1aa",
+  "originalSHA256": "168fcab1d1addef1373e4901611f66a0129460de281af5402171d71b3b060c31",
+  "matrix": {
+    "schema-and-sources": true,
+    "coverage-contract": true,
+    "coverage-order": true,
+    "coverage-level-a": false,
+    "scientific-readiness": false,
+    "oracle-contract": true,
+    "oracle-independent-values": true,
+    "oracle-radial-and-nonnull-coverage": true,
+    "oracle-required-categories": true,
+    "mutation-missing-source": true,
+    "mutation-unknown-render-radius": true,
+    "mutation-required-layer-field": true,
+    "mutation-incomplete-solution": true,
+    "mutation-shared-fixed-layers": true,
+    "mutation-bound-as-measurement": true,
+    "mutation-radial-order": true,
+    "mutation-radius-above-reference": true,
+    "mutation-layer-source-not-in-model": true,
+    "mutation-missing-locator": true,
+    "mutation-metadata-only-value": true,
+    "mutation-pressure-range-scalar": true,
+    "mutation-null-is-not-zero": true,
+    "frozen-source-manifest": true,
+    "historical-html-integrity": true,
+    "pure-geometry": true,
+    "no-forbidden-radius-fallback": true,
+    "manifest-schemas": true
+  },
+  "results": {
+    "schema-and-sources": {
+      "pass": true,
+      "failures": []
+    },
+    "coverage-contract": {
+      "pass": true,
+      "failures": []
+    },
+    "coverage-order": {
+      "pass": true,
+      "failures": []
+    },
+    "coverage-level-a": {
+      "pass": false,
+      "failures": [
+        "modelos interactivos=15/21",
+        "ausencias publicadas=4/0",
+        "modelos=15/21",
+        "sin interactivo=ceres,pluto,haumea,makemake,eris,europa"
+      ]
+    },
+    "scientific-readiness": {
+      "pass": false,
+      "failures": [
+        "saturn: blocked-missing-complete-pressure-profile — Falta un perfil completo congelado con presión única publicada en cada interfaz; 1–10 Mbar no se convierte en isobara.",
+        "ceres: pending-independent-absence-interpretation — El snapshot SBDB no contiene un modelo radial único. La ausencia es declarada solo para este snapshot y necesita aprobación independiente de si satisface la matriz Nivel A.",
+        "pluto: blocked-verified-core-source-unavailable — McGovern & Nguyen quedó metadata-only; McKinnon publica modelos no únicos pero no justifica convertir ≈900 km en el perfil exigido.",
+        "haumea: pending-independent-absence-interpretation — El snapshot SBDB no contiene un modelo radial único. La ausencia es declarada solo para este snapshot y necesita aprobación independiente de si satisface la matriz Nivel A.",
+        "makemake: pending-independent-absence-interpretation — El snapshot SBDB no contiene un modelo radial único. La ausencia es declarada solo para este snapshot y necesita aprobación independiente de si satisface la matriz Nivel A.",
+        "eris: pending-independent-absence-interpretation — El snapshot SBDB no contiene un modelo radial único. La ausencia es declarada solo para este snapshot y necesita aprobación independiente de si satisface la matriz Nivel A.",
+        "europa: blocked-full-chen-snapshot-unavailable — Chen et al. es metadata-only en este snapshot: Wiley 403, Sinica 404 y ESSO challenge. Howell sí está congelado, pero no basta para el perfil completo exigido."
+      ]
+    },
+    "oracle-contract": {
+      "pass": true,
+      "failures": []
+    },
+    "oracle-independent-values": {
+      "pass": true,
+      "failures": []
+    },
+    "oracle-radial-and-nonnull-coverage": {
+      "pass": true,
+      "failures": []
+    },
+    "oracle-required-categories": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-missing-source": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-unknown-render-radius": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-required-layer-field": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-incomplete-solution": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-shared-fixed-layers": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-bound-as-measurement": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-radial-order": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-radius-above-reference": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-layer-source-not-in-model": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-missing-locator": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-metadata-only-value": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-pressure-range-scalar": {
+      "pass": true,
+      "failures": []
+    },
+    "mutation-null-is-not-zero": {
+      "pass": true,
+      "failures": []
+    },
+    "frozen-source-manifest": {
+      "pass": true,
+      "failures": [],
+      "verified": [
+        {
+          "sourceId": "sun-msfc-interior",
+          "snapshot": "data/phase6/sources/sun-msfc-interior.html",
+          "bytes": 27926,
+          "sha256": "1422ed6239cf195851593c5214a01ca419f0cc10fb9fbe09cbd55864b729a61f"
+        },
+        {
+          "sourceId": "sun-msfc-chromosphere",
+          "snapshot": "data/phase6/sources/sun-msfc-chromosphere.html",
+          "bytes": 21594,
+          "sha256": "368b3216ecbaea2e229c652c296f1231a0e3f3a51a22b14efaa54ea096b6936b"
+        },
+        {
+          "sourceId": "sun-msfc-corona",
+          "snapshot": "data/phase6/sources/sun-msfc-corona.html",
+          "bytes": 22507,
+          "sha256": "de636de2327a939313368c9d96d972f1b90aae43325eff77493567392fb06a11"
+        },
+        {
+          "sourceId": "sun-nssdc",
+          "snapshot": "data/phase6/sources/sun-nssdc.html",
+          "bytes": 7232,
+          "sha256": "bcc186a518298636340e7975bf5a32da660cd656b90081f2e7c8aa7ec2b6561a"
+        },
+        {
+          "sourceId": "mercury-genova-2019",
+          "snapshot": "data/phase6/sources/mercury-genova-2019.html",
+          "bytes": 194373,
+          "sha256": "14009e3416da641b8fade6eff0e45a5eb189b85e874dc1824521a7f545ea7cfc"
+        },
+        {
+          "sourceId": "mercury-nssdc",
+          "snapshot": "data/phase6/sources/mercury-nssdc.html",
+          "bytes": 10878,
+          "sha256": "170d9f2d2ba7f7ae322c68d473ccb0b35ab94f4b4aca197bf74fe3b7e4e10f3f"
+        },
+        {
+          "sourceId": "venus-oneill-2021",
+          "snapshot": "data/phase6/sources/venus-oneill-2021.pdf",
+          "bytes": 2068144,
+          "sha256": "62ba41126a8f282bf0aa268522a9e0708e0d0bdf8db7f975cf3562e3c9868b44"
+        },
+        {
+          "sourceId": "earth-nssdc",
+          "snapshot": "data/phase6/sources/earth-nssdc.html",
+          "bytes": 5490,
+          "sha256": "1b06e3ec31249d063d40d1b38837fac89ddcd2f4b25268b38e8a6d5f413e70ef"
+        },
+        {
+          "sourceId": "mars-stahler-2021",
+          "snapshot": "data/phase6/sources/mars-stahler-2021.pdf",
+          "bytes": 9455027,
+          "sha256": "4cc25b1a923a035c7a93d9b2f11c14fc7018ff59ebb09c50ed6ac8b209e578d1"
+        },
+        {
+          "sourceId": "mars-samuel-2023",
+          "snapshot": "data/phase6/sources/mars-samuel-2023.html",
+          "bytes": 245741,
+          "sha256": "a2089326197b50bdbc24f8132fee5b4297b5a28c2e80d2498b380faaa7f35faa"
+        },
+        {
+          "sourceId": "mars-khan-2023",
+          "snapshot": "data/phase6/sources/mars-khan-2023.html",
+          "bytes": 256803,
+          "sha256": "ab58471fde87afe88ed4df44c9bd39bdcf141b5e80679f29f5573c897490c6bb"
+        },
+        {
+          "sourceId": "mars-nssdc",
+          "snapshot": "data/phase6/sources/mars-nssdc.html",
+          "bytes": 13261,
+          "sha256": "366b0ce9b69cbee370be904956748af954468a41b93dc71a796a986519aa8d74"
+        },
+        {
+          "sourceId": "jupiter-militzer-2022",
+          "snapshot": "data/phase6/sources/jupiter-militzer-2022.html",
+          "bytes": 301439,
+          "sha256": "e8bbab2b44905318a80949e163d7afcf343998bd77b6aa35cb39e01f7d036c1d"
+        },
+        {
+          "sourceId": "saturn-mankovich-2021",
+          "snapshot": "data/phase6/sources/saturn-mankovich-2021.html",
+          "bytes": 372233,
+          "sha256": "e81b0954c28e79076d8e4253761e256b324ff55e111835b8746799944f1d6761"
+        },
+        {
+          "sourceId": "ice-giants-militzer-2024",
+          "snapshot": "data/phase6/sources/ice-giants-militzer-2024.html",
+          "bytes": 219438,
+          "sha256": "96097c3595dd985c4e9945524e9e7f2ebe683895354a9173cba1ba579918e1c8"
+        },
+        {
+          "sourceId": "ice-giants-militzer-2024-fig05",
+          "snapshot": "data/phase6/sources/ice-giants-fig05.jpg",
+          "bytes": 77460,
+          "sha256": "f10f62c99191cc3d7b5c1d519b04c55e1d74a85b069707c1d53b57bf295b03ba"
+        },
+        {
+          "sourceId": "moon-weber-2011",
+          "snapshot": "data/phase6/sources/moon-weber-2011.pdf",
+          "bytes": 868415,
+          "sha256": "603dfc776324c3b58851c40109f8c99c69063daeee3b167f0b66e0ac09e464dd"
+        },
+        {
+          "sourceId": "moon-nssdc",
+          "snapshot": "data/phase6/sources/moon-nssdc.html",
+          "bytes": 8980,
+          "sha256": "a468979dfb4179e36a3f6579cd2d1d4a475b5c6da29313fd470fa68ca1aa30c1"
+        },
+        {
+          "sourceId": "io-moore-2007",
+          "snapshot": "data/phase6/sources/io-chapter.pdf",
+          "bytes": 2343849,
+          "sha256": "14c38eecb0c9daa79ed7b25ba87d702daff77d31cf5fe1cc0261d415222abc7c"
+        },
+        {
+          "sourceId": "europa-howell-2021",
+          "snapshot": "data/phase6/sources/europa-howell-2021.pdf",
+          "bytes": 1107903,
+          "sha256": "2547e2395bcd9947e8a327746e162aa4d7b5cae3cb4ff4cd8b96b77f59b043c2"
+        },
+        {
+          "sourceId": "ganymede-schubert-2004",
+          "snapshot": "data/phase6/sources/ganymede-schubert.pdf",
+          "bytes": 3398108,
+          "sha256": "0a3f375cb9eed0908313ed4f14cdede1db061aadd69493097688268384c34140"
+        },
+        {
+          "sourceId": "callisto-anderson-2001",
+          "snapshot": "data/phase6/sources/callisto-anderson-2001.pdf",
+          "bytes": 230164,
+          "sha256": "5607e85e8b30f4d5f9dee5b3cd154d058cde4435834b3d8ee3dee0d61ceb2a06"
+        },
+        {
+          "sourceId": "titan-petricca-2025",
+          "snapshot": "data/phase6/sources/titan-petricca-2025.html",
+          "bytes": 257620,
+          "sha256": "ce76116b0b07de35eb246eab7409f631f068561075a3848191a09198e7b78a2a"
+        },
+        {
+          "sourceId": "titan-goossens-2024",
+          "snapshot": "data/phase6/sources/titan-goossens-2024.pdf",
+          "bytes": 3987343,
+          "sha256": "c1d5d5c330a332e794fde04e9b58fe0cc6268fa2ae1b9f8bc68ba3933b259023"
+        },
+        {
+          "sourceId": "triton-gaeman-2012",
+          "snapshot": "data/phase6/sources/triton-gaeman-2012.pdf",
+          "bytes": 1600808,
+          "sha256": "93daeb05af48e61f886bfe100f01c6d633c58daacf202772b1b7d26c47db1d4d"
+        },
+        {
+          "sourceId": "pluto-mckinnon-2017",
+          "snapshot": "data/phase6/sources/pluto-mckinnon-2017.pdf",
+          "bytes": 1006099,
+          "sha256": "67a047ff22b5b727fc57b7f9752f30d0d67271f6b6c72e639c1cb6739dfea8d7"
+        },
+        {
+          "sourceId": "ceres-sbdb",
+          "snapshot": "data/phase6/sources/ceres-sbdb-20261203.json",
+          "bytes": 2168,
+          "sha256": "aeba780abcae2b8d113058056da34933bc401fe35176c959cf62a8d70074d9a0"
+        },
+        {
+          "sourceId": "haumea-sbdb",
+          "snapshot": "data/phase6/sources/haumea-sbdb-20261203.json",
+          "bytes": 2181,
+          "sha256": "1bd6a23561caf17d4ed8db619bc2f11c79a00d1c484a2df249809da38ff356ce"
+        },
+        {
+          "sourceId": "makemake-sbdb",
+          "snapshot": "data/phase6/sources/makemake-sbdb-20261203.json",
+          "bytes": 2180,
+          "sha256": "7b2b5765caa6ab4522e627da3be96e16e217ff9731300da84d060b24087c91c0"
+        },
+        {
+          "sourceId": "eris-sbdb",
+          "snapshot": "data/phase6/sources/eris-sbdb-20261203.json",
+          "bytes": 2174,
+          "sha256": "c6b991c1e7a0b5887fc827011c560ea126487a1748b75de332b3d1d1296a6ae6"
+        },
+        {
+          "sourceId": "earth-prem-1981",
+          "snapshot": "data/phase6/sources/earth-prem-1981.pdf",
+          "bytes": 5318454,
+          "sha256": "3ed8c90ddcaa356662f569e6ddc53cc0c00e0c81a0bf6c69b0ecc8cacce7e914"
+        }
+      ]
+    },
+    "historical-html-integrity": {
+      "pass": true,
+      "failures": []
+    },
+    "pure-geometry": {
+      "pass": true,
+      "failures": []
+    },
+    "no-forbidden-radius-fallback": {
+      "pass": true,
+      "failures": []
+    },
+    "manifest-schemas": {
+      "pass": true,
+      "failures": []
+    }
+  },
+  "pass": false,
+  "realMobileValidated": false,
+  "physicalMemoryCertified": false
+}

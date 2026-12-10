@@ -1,0 +1,38 @@
+{
+  "schema": "atlas-phase6-interiors-qa/v3",
+  "generatedAt": "2026-12-05T01:33:28.985Z",
+  "applicationSHA256": "8c91bd877c061851c34c54be3022dbc94119d0c1c8d60c80236ecc70e6edd1aa",
+  "originalSHA256": "168fcab1d1addef1373e4901611f66a0129460de281af5402171d71b3b060c31",
+  "matrix": {
+    "coverage21": true,
+    "interactiveRouteTarget": false,
+    "zeroAbsencesRouteA": false,
+    "noScientificBlockers": false,
+    "pureDataAndGeometry": false,
+    "originalUnchanged": true,
+    "baseCapturesRouteTarget": false,
+    "extraStateCaptures": false,
+    "sourcesLegendScaleLabelsPanel": false,
+    "positionScaleAndExteriorRestore": false,
+    "solutionABC": false,
+    "zeroConsoleWorkerPageErrors": false,
+    "zeroNetworkAndBadResponses": false,
+    "zeroNaNAndWebGLErrors": false,
+    "zeroFramesOver500ms": false,
+    "fpsThresholds": false,
+    "axeZeroAndTouch44": false,
+    "capturesVisualReview": false
+  },
+  "results": [],
+  "captures": [],
+  "failures": [
+    "Prerrequisito interactiveRouteTarget",
+    "Prerrequisito zeroAbsencesRouteA",
+    "Prerrequisito noScientificBlockers",
+    "Prerrequisito pureDataAndGeometry"
+  ],
+  "visualReviewPending": true,
+  "realMobileValidated": false,
+  "physicalMemoryCertified": false,
+  "pass": false
+}

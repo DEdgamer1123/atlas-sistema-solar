@@ -1,0 +1,18 @@
+{
+  "schema": "atlas-phase6-absence-policy-decision/v1",
+  "status": "models-required",
+  "independent": true,
+  "reviewer": "reviewer-session-ses_dbca6d3a0ffeTllQ7Px5avb5I4",
+  "reviewedAt": "2026-12-04T23:00:00.000Z",
+  "decision": "model-required",
+  "rationale": "El revisor independiente concluyó que Ceres, Haumea, Makemake y Eris están expresamente en Nivel A y requieren modelos publicados/documentados. La exención de «los demás» no los exime. Los snapshots SBDB contienen identidad y órbita, no evidencia de interior, y no demuestran ausencia de modelos publicados. «Único publicado» tampoco equivale a «ningún modelo publicado». La decisión es negativa y no desbloquea build ni atlas100.",
+  "artifactCreation": "Transcripción materializada por el implementador porque el revisor era estrictamente read-only. El revisor completó la revisión y no escribió ni aprobó este archivo.",
+  "reviewerWroteArtifact": false,
+  "records": [
+    { "id": "ceres", "decision": "model-required", "rationale": "Nivel A exige interior; el snapshot SBDB es exclusivamente orbital y no prueba ausencia publicada." },
+    { "id": "haumea", "decision": "model-required", "rationale": "Nivel A exige interior; el snapshot SBDB es exclusivamente orbital y no prueba ausencia publicada." },
+    { "id": "makemake", "decision": "model-required", "rationale": "Nivel A exige interior; el snapshot SBDB es exclusivamente orbital y no prueba ausencia publicada." },
+    { "id": "eris", "decision": "model-required", "rationale": "Nivel A exige interior; el snapshot SBDB es exclusivamente orbital y no prueba ausencia publicada." }
+  ],
+  "atlas100": false
+}

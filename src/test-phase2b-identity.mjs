@@ -1,0 +1,81 @@
+import assert from 'node:assert/strict';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { IdentityIndexView } from './modular-binary.js';
+import { hashClassicPackage } from './modular-container-writer.mjs';
+import { readJSON } from './phase2-evidence-lib.mjs';
+
+const here = path.dirname(fileURLToPath(import.meta.url));
+const root = path.resolve(here, '..');
+const output = path.join(root, 'research/phase2b-modular');
+const manifest = await readJSON(path.join(output, 'packages/identity/manifest.json'));
+const bytes = await hashClassicPackage(output, manifest);
+const view = new IdentityIndexView(bytes, manifest.schemaSHA256);
+assert.equal(view.entityCount, 1595397);
+assert.equal(view.sourceRecordCount, 1595411);
+assert.equal(view.aliasCount, 4826136);
+assert.equal(view.aliasGroupCount, 4822046);
+assert.equal(view.header.collisionGroupCount, 822);
+assert.equal(view.header.maxCollisionCandidates, 1465);
+assert.equal(view.header.unionSHA256, '3e334f6676c7550eace149045a938bced1b5831ab17a6d83f5b729f56aca88ef');
+const canonical = view.uint32('canonical-id');
+const ids = new Set();
+for (let index = 0; index < view.entityCount; index++) {
+  const id = view.string(canonical[index]);
+  assert(!ids.has(id), `ID duplicado ${id}`);
+  ids.add(id);
+}
+assert.equal(ids.size, view.entityCount);
+const sourceCounts = {};
+const sourceKinds = view.uint8('source-kind');
+for (let index = 0; index < view.sourceRecordCount; index++) sourceCounts[sourceKinds[index]] = (sourceCounts[sourceKinds[index]] ?? 0) + 1;
+assert.deepEqual(sourceCounts, { 0: 1593317, 1: 17, 2: 461, 3: 537, 4: 1079 });
+const collisions = view.uint32('alias-group-count');
+let collisionCount = 0, maximum = 0;
+for (let index = 0; index < collisions.length; index++) {
+  if (collisions[index] > 1) collisionCount++;
+  maximum = Math.max(maximum, collisions[index]);
+}
+assert.equal(collisionCount, 822);
+assert.equal(maximum, 1465);
+const soho = view.search('SOHO');
+assert.equal(soho.status, 'ambiguous');
+assert.equal(soho.candidates.length, 1465);
+assert.equal(view.search('-').status, 'not-found');
+const numeric = view.search('301');
+assert.equal(numeric.status, 'ambiguous');
+assert(numeric.candidates.some(candidate => candidate.canonicalId === 'atlas:moon'));
+assert(numeric.candidates.some(candidate => candidate.canonicalId === 'sbdb:20000301'));
+const moonNAIF = view.search('301', view.header.aliasKinds.NAIF);
+assert.equal(moonNAIF.status, 'unique');
+assert.equal(moonNAIF.candidates[0].canonicalId, 'atlas:moon');
+const moonJPL = view.search('Earth:301', view.header.aliasKinds.JPL_CODE);
+assert.equal(moonJPL.status, 'unique');
+assert.equal(moonJPL.candidates[0].canonicalId, 'atlas:moon');
+const pluto = view.sourceLocator('atlas:pluto');
+assert.equal(pluto.status, 'unique');
+assert.equal(pluto.orbitRow, 138428);
+assert.equal(pluto.orbitBlock, 2);
+assert.equal(pluto.fichaBlock, 2);
+assert.deepEqual(pluto.sources.map(source => source.kind).sort((a, b) => a - b), [0, 1]);
+const puck = view.sourceLocator('natural-satellite:Uranus:715');
+assert.equal(puck.status, 'unique');
+assert.equal(puck.orbitBlock, null);
+assert.equal(puck.sources.length, 2);
+assert.deepEqual(puck.sources.map(source => source.row).sort((a, b) => a - b), [415, 425]);
+const europa = view.search('Europa');
+assert.equal(europa.status, 'ambiguous');
+assert(europa.candidates.some(candidate => candidate.canonicalId === 'atlas:europa'));
+assert(europa.candidates.some(candidate => candidate.canonicalId === 'sbdb:20000052'));
+for (const code of [901, 902, 903, 904, 905]) {
+  const entity = view.sourceLocator(`natural-satellite:Pluto:${code}`);
+  assert.equal(entity.status, 'unique');
+  assert.deepEqual(entity.sources.map(source => source.kind).sort((a, b) => a - b), [2, 3]);
+}
+const last = view.sourceLocator('sbdb:54679355');
+assert.equal(last.orbitRow, 1593316);
+assert.equal(last.orbitBlock, 31);
+const first = view.sourceLocator('sbdb:1000001');
+assert.equal(first.orbitRow, 0);
+assert.equal(first.orbitBlock, 0);
+console.log(JSON.stringify({ schema: 'atlas-modular-identity-tests/v2', entities: view.entityCount, sources: view.sourceRecordCount, aliases: view.aliasCount, collisions: collisionCount, maxCollisionCandidates: maximum, sohoCandidates: soho.candidates.length, numeric301Candidates: numeric.candidates.length, requiredCrosswalks: 14, bytes: bytes.length, sha256: manifest.sha256, pass: true }, null, 2));

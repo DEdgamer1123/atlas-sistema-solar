@@ -1,0 +1,23 @@
+{
+  "schema": "atlas-phase2b-build-session/v1",
+  "generatedAt": "2026-12-02T02:00:31.605Z",
+  "buildInputsSHA256": "a12d917fe58c77789ca789b4d21d33a1b9d98dbf8f3d8075d12f5324fe4074dc",
+  "fullBuildSHA256": "e0f6b16a90a024bf5eb91008c67abfb781bc6ee38c60504e467c1b399ed73544",
+  "completeBuildSHA256": "2c0becdd556d286d495fd9339fc101b64052db53e9ac3c0a47dcf66b1d330b62",
+  "consecutiveBuildsIdentical": true,
+  "generatedArtifactsCompared": 7,
+  "applicationSHA256": "8c91bd877c061851c34c54be3022dbc94119d0c1c8d60c80236ecc70e6edd1aa",
+  "positionWorkerSHA256": "aa2f08ac8738c1f3af9ce247f0f94482df3fdc8278842f66b32964d3832e1f99",
+  "runtimeSHA256": "941a2dbe3fd451cea5ee0b20e4fb6daed0e0b4d48ba7bb6afbf12488fc9272a6",
+  "originalHTML": {
+    "bytes": 468944154,
+    "sha256": "168fcab1d1addef1373e4901611f66a0129460de281af5402171d71b3b060c31"
+  },
+  "environment": {
+    "node": "v24.15.0",
+    "platform": "win32",
+    "arch": "x64"
+  },
+  "realMobileValidated": false,
+  "physicalMemoryCertified": false
+}
