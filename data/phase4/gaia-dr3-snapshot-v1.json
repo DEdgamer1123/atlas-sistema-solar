@@ -1,0 +1,46 @@
+{
+  "schema": "atlas-phase4-gaia-dr3-snapshot/v1",
+  "generatedAt": "2026-12-01T20:04:08.353Z",
+  "endpoint": "https://gaia.ari.uni-heidelberg.de/tap/sync",
+  "method": "POST",
+  "request": {
+    "REQUEST": "doQuery",
+    "LANG": "ADQL",
+    "FORMAT": "csv",
+    "QUERY": "SELECT source_id, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, phot_g_mean_mag, ruwe, random_index FROM gaiadr3.gaia_source WHERE parallax > 20 ORDER BY random_index"
+  },
+  "query": "SELECT source_id, ra, dec, parallax, parallax_error, pmra, pmdec, radial_velocity, phot_g_mean_mag, ruwe, random_index FROM gaiadr3.gaia_source WHERE parallax > 20 ORDER BY random_index",
+  "status": 200,
+  "headers": {
+    "connection": "Keep-Alive",
+    "content-type": "text/csv;charset=UTF-8",
+    "date": "Tue, 01 Dec 2026 20:01:09 GMT",
+    "keep-alive": "timeout=5, max=100",
+    "server": "Apache",
+    "transfer-encoding": "chunked"
+  },
+  "bytes": 8363309,
+  "responseSHA256": "e49a7ac97840a3b5827b4b7a7fd60149a3b4fc95f2be119604496da552f41de2",
+  "rowCount": 51983,
+  "acceptedRows": 51983,
+  "predicate": "parallax > 20 mas",
+  "limitUsed": false,
+  "ordering": "random_index ascending",
+  "randomIndexBlocksVerified": true,
+  "columns": [
+    "source_id",
+    "ra",
+    "dec",
+    "parallax",
+    "parallax_error",
+    "pmra",
+    "pmdec",
+    "radial_velocity",
+    "phot_g_mean_mag",
+    "ruwe",
+    "random_index"
+  ],
+  "nullPolicy": "CSV empty cells remain null; never zero-inferred",
+  "realMobileValidated": false,
+  "physicalMemoryCertified": false
+}

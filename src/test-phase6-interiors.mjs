@@ -16,8 +16,11 @@ import { hashFile, readJSON } from './phase2-evidence-lib.mjs';
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const root = path.resolve(here, '..');
-const applicationSHA256 = await hashFile(path.join(root, 'research/phase2b-modular/atlas-light.html'));
-const originalSHA256 = await hashFile(path.resolve(root, '..', 'sistema_solar.html'));
+async function hashIfExists(file) {
+  try { return await hashFile(file); } catch { return 'not-included'; }
+}
+const applicationSHA256 = await hashIfExists(path.join(root, 'research/phase2b-modular/atlas-light.html'));
+const originalSHA256 = await hashIfExists(path.resolve(root, '..', 'sistema_solar.html'));
 const contractOnly = process.argv.includes('--contract-only');
 const geometryOnly = process.argv.includes('--geometry-only');
 const coverage = await readJSON(path.join(root, 'data/phase6/interior-coverage-v1.json'));

@@ -168,15 +168,16 @@ atlas-sistema-solar/
 ```bash
 npm install
 node scripts/link-packages.ps1   # Windows: enlaza los paquetes del preview
-npm run build:phase2b:modular
+# npm run build:phase2b:modular  # puede requerir insumos históricos no incluidos
 ```
 
 El build modular usa los paquetes actuales de `preview/atlas-v3/packages`. Los
-kernels SPK crudos y los PDF de evidencia científica **no** se incluyen para
-mantener el repositorio dentro de los límites de GitHub; la aplicación
-compilada ya contiene los coeficientes empaquetados. La reconstrucción completa
-del pipeline de investigación requiere esos insumos externos, documentados en
-`research/` y en los manifiestos de `data/phase6/`.
+kernels SPK crudos, los artefactos históricos y los PDF de evidencia científica
+**no** se incluyen para mantener el repositorio dentro de los límites de GitHub;
+la aplicación compilada ya contiene los coeficientes empaquetados. La vía
+soportada para usar el proyecto es la vista previa incluida; la reconstrucción
+completa del pipeline de investigación requiere esos insumos externos,
+documentados en `research/` y en los manifiestos de `data/phase6/`.
 
 En Linux/macOS, crea el enlace equivalente:
 
@@ -187,24 +188,33 @@ ln -s ../../preview/atlas-v3/packages research/phase2b-modular/packages
 ## Pruebas
 
 ```bash
+npm install
 npm run test:features
 node src/test-phase6-interiors.mjs --geometry-only
-node src/test-phase6-build-gate.mjs
 ```
 
 Estado de esta revisión:
 
-- `test:features`: **verde**.
-- `test-phase6-interiors --geometry-only`: **verde** (`pure-geometry`,
-  `no-forbidden-radius-fallback`, `manifest-schemas`).
-- `test-phase6-build-gate`: **18/18**.
+- `npm run test:features`: **verde** en este repositorio.
+- `node src/test-phase6-interiors.mjs --geometry-only`: **verde** en este
+  repositorio (`pure-geometry`, `no-forbidden-radius-fallback`,
+  `manifest-schemas`).
+- `test-phase6-build-gate`: dio **18/18** en el workspace de origen, pero no se
+  incluye aquí porque depende de los artefactos históricos
+  `research/phase2b-modular/atlas-light.html` y `../sistema_solar.html`, que se
+  excluyeron por la regla de no incluir versiones antiguas. No se reclama que
+  sea ejecutable en este clon.
 - `test-phase6-interiors` completo: sigue en `false` por `coverage-level-a`
   (15/21, 4 ausencias) y `scientific-readiness` (Saturno, Ceres, Plutón,
-  Haumea, Makemake, Eris, Europa).
-- `assert-phase6-build-ready`: **`ready:false`** con 28 errores.
+  Haumea, Makemake, Eris, Europa), y además requiere los PDF de evidencia que no
+  se incluyen por tamaño.
+- `assert-phase6-build-ready`: en el workspace de origen devolvía
+  **`ready:false`** con 28 errores; no es ejecutable aquí sin los artefactos
+  históricos.
 - **`atlas100 = false`**; `realMobileValidated = false`;
   `physicalMemoryCertified = false`.
-- Sin errores de consola en la QA visual de escritorio.
+- Sin errores de consola en la QA visual de escritorio de la vista previa
+  incluida.
 
 Las pruebas que verifican los PDF congelados requieren los archivos de
 evidencia, que no se incluyen en este repositorio por tamaño. Los manifiestos
