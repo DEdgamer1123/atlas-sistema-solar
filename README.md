@@ -108,7 +108,7 @@ Las capturas de QA en varios ángulos están en
 ## Cómo abrir la vista previa
 
 El repositorio incluye la aplicación compilada actual en `preview/atlas-v3/`.
-Los paquetes de datos grandes se guardan con **Git LFS** (~931 MB).
+Los paquetes de datos grandes se guardan con **Git LFS** (~976 MB).
 
 ```bash
 git lfs install
