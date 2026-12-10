@@ -4,9 +4,11 @@
 modelos interiores publicados, capas externas esquemáticas, malla gravitatoria
 y contexto galáctico en una sola aplicación web que funciona sin conexión.
 
-> **Repositorio privado.** La licencia permite uso personal educativo y no
-> comercial. No se autoriza clonar, publicar, redistribuir ni reutilizar el
-> proyecto sin permiso escrito. Ver [`LICENSE`](LICENSE).
+> **Repositorio público.** El código y las capturas están disponibles para
+> portafolio y estudio. El uso comercial no está incluido: vender, monetizar o
+> clonar para generar ingresos requiere una licencia comercial con participación
+> de ingresos. Ver [`LICENSE`](LICENSE) y
+> [`COMMERCIAL-LICENSE.md`](COMMERCIAL-LICENSE.md).
 
 ![Tierra en el Atlas del Sistema Solar](docs/screenshots/01-earth-solid.png)
 
@@ -108,7 +110,11 @@ Las capturas de QA en varios ángulos están en
 ## Cómo abrir la vista previa
 
 El repositorio incluye la aplicación compilada actual en `preview/atlas-v3/`.
-Los paquetes de datos grandes se guardan con **Git LFS** (~976 MB).
+Los paquetes de datos grandes se guardan con **Git LFS** (~976 MB). GitHub Free
+incluye 10 GiB de almacenamiento y 10 GiB de ancho de banda LFS al mes; un clon
+completo consume ~976 MB de ese ancho de banda. Para ver el proyecto en el
+portafolio, el README y las capturas son la vía rápida; el clon completo es para
+ejecutar la aplicación.
 
 ```bash
 git lfs install
@@ -158,6 +164,7 @@ atlas-sistema-solar/
 ├─ ephemeris/                 Validación Horizons usada por la fuente
 ├─ docs/screenshots/          Imágenes del README
 ├─ scripts/                   Enlaces de paquetes para reconstruir
+├─ COMMERCIAL-LICENSE.md       Licencia comercial y participación de ingresos
 ├─ LICENSE
 ├─ THIRD_PARTY_NOTICES.md
 └─ README.md
@@ -239,17 +246,24 @@ conservan sus SHA-256 y las URLs de origen.
 
 ## Licencia
 
-**Educational Use Only — No Commercial Use — All Rights Reserved.**
+**Atlas Educational Public License 1.0 — Non-Commercial.**
 
-- Uso permitido: estudio personal, enseñanza y demostración educativa sin ánimo
-  de lucro.
-- Prohibido: uso comercial, clones, forks públicos, redistribución, sublicencia,
-  venta, adaptación o incorporación a otro proyecto sin permiso escrito.
-- El repositorio es privado; el acceso no concede derechos de redistribución.
+- **Permitido:** ver, clonar, estudiar, enseñar, crear forks no comerciales y
+  mostrar el proyecto en un portafolio, manteniendo la atribución y el enlace al
+  repositorio.
+- **Prohibido sin licencia comercial:** vender, revender, cobrar cursos o
+  membresías, operar SaaS o productos de pago, monetizar con publicidad, usar en
+  trabajos de cliente o clonar para generar ingresos.
+- **Uso comercial:** requiere un acuerdo escrito aparte, con una tarifa y/o una
+  **participación de ingresos negociada**. Ver
+  [`COMMERCIAL-LICENSE.md`](COMMERCIAL-LICENSE.md).
+- El repositorio es público: el clonado no comercial es técnicamente posible; el
+  clonado o uso para vender sin acuerdo **no está autorizado**.
 - Los materiales de terceros conservan sus licencias; consulta
   [`THIRD_PARTY_NOTICES.md`](THIRD_PARTY_NOTICES.md).
 
-Para permisos o colaboración: [@DEdgamer1123](https://github.com/DEdgamer1123).
+Para permisos, colaboración o licencia comercial:
+[@DEdgamer1123](https://github.com/DEdgamer1123).
 
 ## Créditos
 
